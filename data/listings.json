@@ -8,14 +8,14 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 13.9,
+    "seconds": 10.4,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 1.7,
     "verified": true
    },
    "dcash": {
@@ -36,35 +36,35 @@
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 1.8,
+    "seconds": 1.6,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 1,
     "samui": 1,
-    "seconds": 19.9,
+    "seconds": 19.7,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 3.2,
+    "seconds": 3.5,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.4,
+    "seconds": 1.4,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 8.8,
+    "seconds": 8.7,
     "verified": true
    },
    "smebank": {
@@ -75,42 +75,42 @@
     "status": "ok",
     "fetched": 18,
     "samui": 18,
-    "seconds": 40.6,
+    "seconds": 41.0,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.1,
+    "seconds": 9.9,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 114,
     "samui": 114,
-    "seconds": 10.7,
+    "seconds": 11.0,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 21.0,
+    "seconds": 17.3,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 16.3,
+    "seconds": 13.9,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.0,
+    "seconds": 2.2,
     "verified": true
    },
    "cimb": {
@@ -121,28 +121,28 @@
     "status": "ok",
     "fetched": 46,
     "samui": 44,
-    "seconds": 64.3,
+    "seconds": 65.0,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.3,
+    "seconds": 1.8,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 540,
     "samui": 513,
-    "seconds": 750.1,
+    "seconds": 851.1,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 822,
     "samui": 803,
-    "seconds": 1230.6,
+    "seconds": 1302.8,
     "verified": true
    }
   },
@@ -4294,7 +4294,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261128108408944714"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261129744148767304"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4539,7 +4539,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261128139485916843"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261129779860612593"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4600,7 +4600,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261128113939513864"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261129748040750864"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6032,7 +6032,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 158,
+    "GAScore": 149,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6122,7 +6122,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 515,
+    "GAScore": 494,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6219,7 +6219,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 153,
+    "GAScore": 137,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6316,7 +6316,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 138,
+    "GAScore": 135,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8035,7 +8035,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4061,
+    "productCountView": 4069,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8164,7 +8164,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3888,
+    "productCountView": 3894,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8291,7 +8291,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2834,
+    "productCountView": 2839,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -28477,7 +28477,7 @@
     "per_rai": "ไร่ละ 4,996,877 บาท",
     "size": "พื้นที่ 4 ไร่ 1 ตร.วา",
     "opts": "ที่ดินเปล่า, ติดภูเขา, วิวสวย",
-    "posted": "3 วัน",
+    "posted": "วันนี้",
     "category": "ที่ดิน",
     "coords_basis": "post",
     "site_pin": [
@@ -28539,7 +28539,7 @@
     "per_rai": "",
     "size": "พื้นที่ 27 ไร่ 43 ตร.วา",
     "opts": "ที่ดินเปล่า, ติดถนน, ติดทะเล, วิวสวย",
-    "posted": "เมื่อวาน",
+    "posted": "วันนี้",
     "category": "ที่ดิน",
     "coords_basis": "post",
     "site_pin": [
@@ -106504,7 +106504,13 @@
     "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "เอกสารสิทธิ นส 4 ครับ \nเนื้อที่ 4 ไร่ 1 งาน หัวถนน ใกล้หาดละไม\nรูปที่ดินเกือบสีเหลี่ยมผืนผ้า หน้ากว้างติดหาด ราว 50 เมตร\nลึกราว 135-140 เมตร หลังที่ดินกว้างราว 55 เมตร\nราคายกแปลง 125,000,000 บาท ค่าโอนทั้งหมดคนละครึ่ง\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
+     "เอกสารสิทธิ นส 4 ครับ \nเนื้อที่ 4 ไร่ 1 งาน หัวถนน ใกล้หาดละไม\nรูปที่ดินเกือบสีเหลี่ยมผืนผ้า หน้ากว้างติดหาด ราว 50 เมตร\nลึกราว 135-140 เมตร หลังที่ดินกว้างราว 55 เมตร\nราคายกแปลง 125,000,000 บาท ค่าโอนทั้งหมดคนละครึ่ง\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
+     "ติดหาด",
+     "ใกล้หาด",
+     "ยกแปลง",
+     "หน้ากว้าง",
+     "เอกสารสิทธิ์",
+     "ค่าโอนคนละครึ่ง"
     ],
     "place": "หาดละไม",
     "frontage": [
@@ -106516,7 +106522,7 @@
     "ptype": "Land",
     "zone": "ขายที่ดิน",
     "price_card": "฿ 125,000,000 บาท",
-    "tags": "",
+    "tags": "ติดหาด, ใกล้หาด, ยกแปลง, หน้ากว้าง, เอกสารสิทธิ์, ค่าโอนคนละครึ่ง",
     "posted": "2026-11-28",
     "description": "เอกสารสิทธิ นส 4 ครับ \nเนื้อที่ 4 ไร่ 1 งาน หัวถนน ใกล้หาดละไม\nรูปที่ดินเกือบสีเหลี่ยมผืนผ้า หน้ากว้างติดหาด ราว 50 เมตร\nลึกราว 135-140 เมตร หลังที่ดินกว้างราว 55 เมตร\nราคายกแปลง 125,000,000 บาท ค่าโอนทั้งหมดคนละครึ่ง\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
