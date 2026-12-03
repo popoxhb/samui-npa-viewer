@@ -1,5 +1,23 @@
 [
 {
+"date": "2026-12-03",
+"id": "led:2186802-34891",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง บ่อผุด (คดี ผบ.56/2564 ลำดับ 7 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-03",
+"id": "led:2215861-41534",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง หน้าเมือง (คดี ผบ.116/2566 ลำดับ 2 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
 "date": "2026-12-02",
 "id": "fin4luck:F4S00391",
 "source": "fin4luck",
