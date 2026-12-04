@@ -8,14 +8,14 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 20.7,
+    "seconds": 11.0,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.0,
+    "seconds": 1.9,
     "verified": true
    },
    "dcash": {
@@ -29,7 +29,7 @@
     "status": "ok",
     "fetched": 27,
     "samui": 27,
-    "seconds": 11.0,
+    "seconds": 9.2,
     "verified": true
    },
    "pamco": {
@@ -43,14 +43,14 @@
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 19.8,
+    "seconds": 19.1,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.5,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
@@ -64,7 +64,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 9.1,
+    "seconds": 8.4,
     "verified": true
    },
    "smebank": {
@@ -75,42 +75,42 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 40.1,
+    "seconds": 65.8,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.5,
+    "seconds": 10.2,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 125,
     "samui": 125,
-    "seconds": 10.8,
+    "seconds": 10.9,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 23.9,
+    "seconds": 18.7,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 15.7,
+    "seconds": 16.2,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.7,
     "verified": true
    },
    "cimb": {
@@ -121,28 +121,28 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.5,
+    "seconds": 1.4,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.0,
+    "seconds": 1.7,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 530,
     "samui": 503,
-    "seconds": 732.6,
+    "seconds": 812.6,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 825,
     "samui": 806,
-    "seconds": 1231.7,
+    "seconds": 1247.5,
     "verified": true
    }
   },
@@ -4427,7 +4427,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261203303694354286"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261204933415975685"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4688,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261203340777013532"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261204967749111786"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4753,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261203312231910436"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261204940471289459"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6186,7 +6186,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 126,
+    "GAScore": 116,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6276,7 +6276,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 428,
+    "GAScore": 440,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6373,7 +6373,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 118,
+    "GAScore": 109,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6470,7 +6470,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 129,
+    "GAScore": 128,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8189,7 +8189,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4109,
+    "productCountView": 4113,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8318,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3939,
+    "productCountView": 3943,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8445,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2891,
+    "productCountView": 2895,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
