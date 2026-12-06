@@ -8,49 +8,49 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 7.3,
+    "seconds": 10.5,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.8,
     "verified": true
    },
    "dcash": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 2.7,
+    "seconds": 2.6,
     "verified": true
    },
    "kbank": {
     "status": "ok",
     "fetched": 27,
     "samui": 27,
-    "seconds": 12.2,
+    "seconds": 9.0,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.2,
+    "seconds": 2.1,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 22.2,
+    "seconds": 20.3,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.7,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
@@ -64,7 +64,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 9.7,
+    "seconds": 8.3,
     "verified": true
    },
    "smebank": {
@@ -75,42 +75,42 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 40.3,
+    "seconds": 39.4,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.4,
+    "seconds": 10.2,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 125,
     "samui": 125,
-    "seconds": 11.2,
+    "seconds": 11.1,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 20.6,
+    "seconds": 20.4,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 17.0,
+    "seconds": 15.0,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 10.8,
+    "seconds": 1.9,
     "verified": true
    },
    "cimb": {
@@ -135,14 +135,14 @@
     "status": "ok",
     "fetched": 528,
     "samui": 501,
-    "seconds": 828.0,
+    "seconds": 814.5,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 826,
     "samui": 807,
-    "seconds": 1223.9,
+    "seconds": 1238.1,
     "verified": true
    }
   },
@@ -4427,7 +4427,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261205590303448420"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261206225401048860"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4688,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261205623020113187"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261206260489575305"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4753,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261205597741222939"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261206230873198018"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6186,7 +6186,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 112,
+    "GAScore": 106,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6276,7 +6276,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 429,
+    "GAScore": 432,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6373,7 +6373,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 111,
+    "GAScore": 109,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6470,7 +6470,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 128,
+    "GAScore": 94,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8189,7 +8189,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4139,
+    "productCountView": 4143,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8318,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3963,
+    "productCountView": 3969,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8445,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2911,
+    "productCountView": 2918,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -59740,7 +59740,7 @@
     "zone": "ขายธุรกิจ",
     "price_card": "฿ 95,000,000 บาท",
     "tags": "ค่าโอนคนละครึ่ง",
-    "posted": "2026-09-27",
+    "posted": "2026-12-06",
     "description": "ขายวิลล่า 250 ตร.ว \nเกาะสมุย\nวิลล่า บางรัก : \nบ่อผุด \nเกาะสมุย\nสุราษฎร์ธานี\nที่ดิน 250 ตร.ว พื้นที่ใช้สอย 600 ตร.ม \n3 ห้องนอน วิลล่า + 1 อพาร์ทเม้นท์ 3 ห้อง\n5 ห้องน้ำ \nสระว่ายน้ำ 14 เมตร\nเดินทาง 10 นาทีจากสนามบิน ใกล้วัดพระใหญ่ที่นักท่องเที่ยวนิยมไปสักการะ ใกล้ร้านอาหารข้าวหอม \nราคาขาย 95,000,000 บาท\nค่าภาษีคนขายออก\nค่าโอนผู้ขายกับผู้ซื้อคนละครึ่งค่ะ\nสนใจติดต่อ \nกุ้ง 089 490 9922 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
@@ -72592,10 +72592,10 @@
      "พื้นที่สีชมพู",
      "ติดถนน",
      "หน้ากว้าง",
+     "สวนฝรั่ง",
      "ลึก60เมตร",
      "หน้ากว้างติดถนน",
-     "เหมาะทำโรงแรม",
-     "ตากอากาศ"
+     "เหมาะทำโรงแรม"
     ],
     "verified": "人工核对 2026-10-14（high）：ขายที่ดิน ถนนทวีราษฎร์ภักดี เกาะสมุย เนื้อที่ 4-0-15.90 ไร่ ... ราคา 20,000 บาท/ตารางวา",
     "place": "หน้าทอน",
@@ -72608,7 +72608,7 @@
     "ptype": "Land",
     "zone": "ขายที่ดิน",
     "price_card": "฿ 32,318,000 บาท",
-    "tags": "พื้นที่สีชมพู, ติดถนน, หน้ากว้าง, ลึก60เมตร, หน้ากว้างติดถนน, เหมาะทำโรงแรม, ตากอากาศ",
+    "tags": "พื้นที่สีชมพู, ติดถนน, หน้ากว้าง, สวนฝรั่ง, ลึก60เมตร, หน้ากว้างติดถนน, เหมาะทำโรงแรม",
     "posted": "2024-05-03",
     "description": "ขายที่ดิน ถนนทวีราษฎร์ภักดี \nเกาะสมุย\nเนื้อที่ 4-0-15.90 ไร่ หน้ากว้างติดถนน 13 เมตร ลึก 60 เมตร ถนนกว้าง 6 เมตร\nพื้นที่สีชมพู\nที่ดินเหมาะทำโรงแรม, บ้านพักตากอากาศ, จัดสรร\nห่างจากถนนทวีราษฎร์ภักดี 870 เมตร ใกล้ท่าเรือหน้าทอน, แหลมใหญ่, โรงเรียนเซนต์โยเซฟ \nเกาะสมุย\n, โรงเรียนบ้านอ่างทอง\nสุราษฎร์ธานี\nราคา 20,000 บาท/ตารางวา \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
