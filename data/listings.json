@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-07",
- "count": 1707,
+ "count": 1708,
  "meta": {
   "last_crawl": "2026-12-07",
   "sources": {
@@ -8,49 +8,49 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 7.2,
+    "seconds": 10.3,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.5,
+    "seconds": 1.8,
     "verified": true
    },
    "dcash": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 2.6,
+    "seconds": 2.7,
     "verified": true
    },
    "kbank": {
     "status": "ok",
     "fetched": 27,
     "samui": 27,
-    "seconds": 11.7,
+    "seconds": 9.2,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.1,
+    "seconds": 2.5,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 21.2,
+    "seconds": 21.1,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.5,
+    "seconds": 2.6,
     "verified": true
    },
    "bbl": {
@@ -64,7 +64,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 8.9,
+    "seconds": 8.5,
     "verified": true
    },
    "smebank": {
@@ -75,42 +75,42 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.7,
+    "seconds": 40.7,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.4,
+    "seconds": 10.2,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 125,
     "samui": 125,
-    "seconds": 10.6,
+    "seconds": 10.7,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 22.0,
+    "seconds": 19.8,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 15.6,
+    "seconds": 15.8,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 7.6,
     "verified": true
    },
    "cimb": {
@@ -128,21 +128,21 @@
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.3,
+    "seconds": 2.1,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 522,
     "samui": 495,
-    "seconds": 807.7,
+    "seconds": 796.1,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
-    "fetched": 826,
-    "samui": 807,
-    "seconds": 1199.7,
+    "fetched": 827,
+    "samui": 808,
+    "seconds": 1219.3,
     "verified": true
    }
   },
@@ -4427,7 +4427,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261206225401048860"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261207866321083498"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4688,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261206260489575305"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261207904513887423"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4753,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261206230873198018"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261207874051273890"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6186,7 +6186,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 106,
+    "GAScore": 102,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6276,7 +6276,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 432,
+    "GAScore": 422,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8189,7 +8189,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4148,
+    "productCountView": 4152,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8318,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3977,
+    "productCountView": 3981,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8445,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2924,
+    "productCountView": 2928,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -102834,6 +102834,67 @@
    ],
    "id": "thaihometown:5091504",
    "price_per_sqwa": 125454.54545454546
+  },
+  {
+   "source": "thaihometown",
+   "source_id": "5097438",
+   "url": "https://www.thaihometown.com/ที่ดินเกาะสมุยสุราษฎร์ธานี-land-5097438",
+   "title": "ติดทะเล ที่นี่ ขายถูกมากๆ กว่า  50 ไร่ ยาวติดหาดกว่า 200 เมตร เกาะสมุย",
+   "property_type": "land",
+   "price_thb": 900000000.0,
+   "area_sqwa": 20000.0,
+   "address": "อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "tambon": null,
+   "amphoe": "เกาะสมุย",
+   "province": "สุราษฎร์ธานี",
+   "lat": 9.512,
+   "lng": 100.013,
+   "geo_precision": "amphoe",
+   "images": [
+    "https://www.thaihometown.com/photo/image_file176/5097438/5097438-1.jpg",
+    "https://www.thaihometown.com/photo/image_file176/5097438/5097438-2.jpg"
+   ],
+   "sale_method": "sale",
+   "auction_date": null,
+   "details": {
+    "deed": "โฉนด",
+    "price_basis": "正文说明：ไร่ละ 18 ล้าน × 50 莱 = 900.00M฿",
+    "site_price": 18000000.0,
+    "note": "私人/中介挂牌（非银行 NPA）",
+    "highlights": [
+     "ที่นี่ บน\nเกาะสมุย\n หาดสวย ลงเล่นน้ำได้ \nขายที่ดิน 50 ไร่ เอกสารสิทธิ นส.4 เป็นที่ดินติดถนน สาธารณะ\nและชายหาด ยาวกว่า 200 เมตร\nหาดทรายขาว ทะเลสีฟ้า สวยมาก\nราคาไร่ละ 18 ล้าน ค่าโอนทั้งหมดคนละครึ่ง\nถุกขนาดนี้ ไม่มีอีกแล้ว\nอยากทราบรายละเอียด\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
+     "มีสนามกอล์ฟ",
+     "แบ่งขาย",
+     "สนามกอล์ฟ",
+     "ติดถนน",
+     "หน้ากว้าง",
+     "ลึก36เมตร"
+    ],
+    "frontage": [
+     "beach",
+     "road"
+    ],
+    "availability": "available",
+    "duplicate_of": "thaihometown:4744713"
+   },
+   "raw": {
+    "ptype": "Land",
+    "zone": "ที่ดิน",
+    "price_card": "฿ 18,000,000 ต่อไร่",
+    "tags": "มีสนามกอล์ฟ, แบ่งขาย, สนามกอล์ฟ, ติดถนน, หน้ากว้าง, ลึก36เมตร",
+    "posted": "2026-12-07",
+    "description": "ที่นี่ บน\nเกาะสมุย\n หาดสวย ลงเล่นน้ำได้ \nขายที่ดิน 50 ไร่ เอกสารสิทธิ นส.4 เป็นที่ดินติดถนน สาธารณะ\nและชายหาด ยาวกว่า 200 เมตร\nหาดทรายขาว ทะเลสีฟ้า สวยมาก\nราคาไร่ละ 18 ล้าน ค่าโอนทั้งหมดคนละครึ่ง\nถุกขนาดนี้ ไม่มีอีกแล้ว\nอยากทราบรายละเอียด\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
+   },
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "price_thb": 900000000.0
+    }
+   ],
+   "id": "thaihometown:5097438",
+   "price_per_sqwa": 45000.0
   },
   {
    "source": "thaihometown",
