@@ -8,20 +8,20 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 8.6,
+    "seconds": 11.0,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 1.7,
     "verified": true
    },
    "dcash": {
     "status": "ok",
-    "fetched": 2,
-    "samui": 2,
+    "fetched": 1,
+    "samui": 1,
     "seconds": 2.7,
     "verified": true
    },
@@ -29,21 +29,21 @@
     "status": "ok",
     "fetched": 27,
     "samui": 27,
-    "seconds": 12.3,
+    "seconds": 9.1,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.2,
+    "seconds": 2.0,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 20.8,
+    "seconds": 20.4,
     "verified": true
    },
    "smartfinn": {
@@ -64,7 +64,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 8.9,
+    "seconds": 9.3,
     "verified": true
    },
    "smebank": {
@@ -75,42 +75,42 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.6,
+    "seconds": 42.2,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.2,
+    "seconds": 14.7,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 125,
     "samui": 125,
-    "seconds": 10.8,
+    "seconds": 11.3,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 23.8,
+    "seconds": 31.5,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 17.2,
+    "seconds": 16.5,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.0,
+    "seconds": 4.3,
     "verified": true
    },
    "cimb": {
@@ -121,28 +121,28 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.2,
+    "seconds": 1.7,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.3,
+    "seconds": 2.2,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 522,
     "samui": 495,
-    "seconds": 801.2,
+    "seconds": 804.8,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 829,
     "samui": 810,
-    "seconds": 1313.9,
+    "seconds": 1391.7,
     "verified": true
    }
   },
@@ -4427,7 +4427,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261207866321083498"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261208504820461931"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4688,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261207904513887423"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261208542538731069"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4753,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261207874051273890"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261208512364249150"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6186,7 +6186,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 102,
+    "GAScore": 96,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6276,7 +6276,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 422,
+    "GAScore": 419,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6470,7 +6470,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 94,
+    "GAScore": 95,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8189,7 +8189,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4156,
+    "productCountView": 4161,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8318,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3984,
+    "productCountView": 3988,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8445,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2936,
+    "productCountView": 2940,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -38141,6 +38141,9 @@
    "auction_date": null,
    "details": {
     "note": "私人/中介挂牌（非银行 NPA）",
+    "highlights": [
+     "คอนโดทำเลสวย บรรยากาศดี เดินทางสะดวกสบาย ขนาด 26 ตร.ม. ใกล้หาดบางรักษ์\n\nใกล้เซนทรัล ตำบลบ่อผุด อำเภอเกาะสมุย จังหวัดสุราษฎร์ธานี\n\n.\n\nอย่าพลาดโอกาสที่ยอดเยี่ยมในการเป็นเจ้าของคอนโดสตูดิโอแบบมุมมองออกแบบ\n\nที่สวยงาม บนพื้นที่ ที่มีความต้องการสูงบนเกาะสมุย สิ่งอำนวยความสะดวกครบครัน\n\nอยู่ใจกลางแหล่งช็อปปิ้ง และแหล่งท่องเที่ยวชื่อดังบนเกาะสมุย\n\n.\n\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาทีเท่านั้น!!\n\n"
+    ],
     "place": "หาดบางรักษ์",
     "availability": "available",
     "duplicate_of": "teedin108:3698637"
@@ -38149,7 +38152,7 @@
     "property_type_code": "C",
     "posted": "2024-12-30 02:59:42",
     "price_list": "1750000",
-    "description": ""
+    "description": "คอนโดทำเลสวย บรรยากาศดี เดินทางสะดวกสบาย ขนาด 26 ตร.ม. ใกล้หาดบางรักษ์\n\nใกล้เซนทรัล ตำบลบ่อผุด อำเภอเกาะสมุย จังหวัดสุราษฎร์ธานี\n\n.\n\nอย่าพลาดโอกาสที่ยอดเยี่ยมในการเป็นเจ้าของคอนโดสตูดิโอแบบมุมมองออกแบบ\n\nที่สวยงาม บนพื้นที่ ที่มีความต้องการสูงบนเกาะสมุย สิ่งอำนวยความสะดวกครบครัน\n\nอยู่ใจกลางแหล่งช็อปปิ้ง และแหล่งท่องเที่ยวชื่อดังบนเกาะสมุย\n\n.\n\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาทีเท่านั้น!!\n\n-เซนทรัลเกาะสมุย,บิ๊กซี,โลตัส,แมคโครเกาะสมุย อยู่ท่ามกลางห้างดังครบครัน\n\n-โคโคแทมส์ คาเฟ่สุดสวยริดหาดชื่อดังบนเกาะสมุย\n\n-ฟิชเชอร์แมนวิลเลจ แหล่งของกินและช็อปปิ้ง\n\n-ถนนคนเดินบ่อผุด \n\n-หาดบางรักษ์,หาดบ่อผุด,หาดเฉวง หาดชื่อดังของเกาะสมุย\n\n-วัดพระใหญ่\n\n-ตลาดสดพระใหญ่ จำหน่ายของสดๆจากทะเลโดยชาวประมงโดยตรง\n\n.\n\nสิ่งอำนวยความสะดวกสบายของคอนโด\n\n-สระว่ายน้ำขนาดใหญ่\n\n-ฟิตเนส\n\n-สนามเทนนิส\n\n-สนามฟุตซอล\n\n-โยคะ\n\n.\n\nราคาขาย 1,750,000 (หนึ่งล้านเจ็ดแสนห้าหมื่นบาท)\n\n.\n\n**สนใจติดต่อด่วน:** 089-633-1978 \n\nWhatsApp: https://wa.me/66896331978 \n\n.\n\n#คอนโดสมุย #ขายคอนโดสมุย #อสังหาริมทรัพย์เกาะสมุย \n\n#บ้านสมุย #ขายบ้านสมุย #คอนโดใหม่สมุย\n\n\n\n\n\n\n\nดูรูปเพิ่มเติม\n\n\n\nhttps://pic.in.th/image/282921pic1.qEe7qy\n\nhttps://pic.in.th/image/282921pic2.qEe3Vt\n\nhttps://pic.in.th/image/282921pic3.qEefkf\n\nhttps://pic.in.th/image/282921pic4.qEeqPM\n\nhttps://pic.in.th/image/282921pic5.qEetb3\n\nhttps://pic.in.th/image/282921pic6.qEeL8C\n\nhttps://pic.in.th/image/282921pic7.qEeSbv\n\nhttps://pic.in.th/image/282921pic8.qEeXtx"
    },
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-08",
@@ -108701,7 +108704,7 @@
     "zone": "ขายที่ดิน",
     "price_card": "฿ 18,000,000 บาท",
     "tags": "วิวทะเล, โอนกรรมสิทธิ์, ยกแปลง, ติดถนน, ติดถนนสาธารณะ, ติดทางถนนสาธารณะ, ทะเล",
-    "posted": "2026-12-07",
+    "posted": "2026-12-08",
     "description": "ขายที่ดินวิวทะเล 6 ไร่ ทางขึ้นเนินเขา ทางเข้าน้ำตก ติดถนนสาธารณะ บรรยากาศดี ทำเลสวย ตำบลลิปะน้อย เกาะสมุย สุราษฎร์ธานี\n.\nข้อมูลเพิ่มเติม\n● ที่ดินวิวทะเล ทางขึ้นเนินเขา ทางเข้าน้ำตก\n● ตำบลลิปะน้อย เกาะสมุย\n● ติดทางถนนสาธารณะ บรรยากาศดี ทำเลสวย\n● ที่เป็นโฉนด พร้อมโอนกรรมสิทธิ์\n.\nใกล้สถานที่ท่องเทียวสำคัญ\n● น้ำตกลาดวานร\n● น้ำตกตานิ่ม\n● หาดลิปะน้อย\n● ตลาดสดศรีฟ้า\n.\nพิกัด : \nhttps://maps.app.goo.gl/9mmbEq7L7LjPc77a7\n.\nขายไร่ละ 3 ล้านบาท\nรวมยกแปลง 18 ล้านบาท\n.\nติดต่อสอบถาม (คุณโบว์)\nCall : 099-359-4236\nLine : Nubow8910 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
     "coords_basis": "post"
    },
