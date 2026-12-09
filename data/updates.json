@@ -1,5 +1,23 @@
 [
 {
+"date": "2026-12-09",
+"id": "led:2185714-11329",
+"source": "led",
+"title": "ที่ดินว่างเปล่า อ่างทอง (คดี ผบ.126/2561 ลำดับ 10 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-09",
+"id": "teedin108:4160150",
+"source": "teedin108",
+"title": "ขายที่ดินจำนวน 23 ไร่ ติดเชิงเขา เอกสารสิทธิ์เป็นโฉนด ถนน สาธารณะ",
+"kind": "new",
+"from": null,
+"to": 80000000.0
+},
+{
 "date": "2026-12-08",
 "id": "thaihometown:4744713",
 "source": "thaihometown",

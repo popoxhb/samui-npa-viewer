@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-09",
- "count": 1710,
+ "count": 1711,
  "meta": {
   "last_crawl": "2026-12-09",
   "sources": {
@@ -8,39 +8,42 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 11.0,
+    "seconds": 10.2,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 1.6,
     "verified": true
    },
    "dcash": {
     "status": "ok",
     "fetched": 1,
     "samui": 1,
-    "seconds": 2.6,
+    "seconds": 2.7,
     "verified": true
    },
    "kbank": {
-    "status": "error",
-    "reason": "RuntimeError: kbank GetProperties error: ไม่สามารถดำเนินการได้ในขณะนี้ โปรดลองใหม่ในภายหลัง"
+    "status": "ok",
+    "fetched": 25,
+    "samui": 25,
+    "seconds": 9.1,
+    "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.0,
+    "seconds": 2.1,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 21.8,
+    "seconds": 21.7,
     "verified": true
    },
    "smartfinn": {
@@ -54,14 +57,14 @@
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.4,
+    "seconds": 1.4,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 10.3,
+    "seconds": 8.7,
     "verified": true
    },
    "smebank": {
@@ -72,42 +75,42 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.8,
+    "seconds": 42.3,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 11.5,
+    "seconds": 10.3,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 125,
     "samui": 125,
-    "seconds": 11.2,
+    "seconds": 11.4,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 24.1,
+    "seconds": 18.5,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 17.9,
+    "seconds": 16.3,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 3.9,
     "verified": true
    },
    "cimb": {
@@ -121,28 +124,28 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.3,
+    "seconds": 2.4,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 1.9,
+    "seconds": 2.5,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
-    "fetched": 522,
-    "samui": 495,
-    "seconds": 817.9,
+    "fetched": 523,
+    "samui": 496,
+    "seconds": 719.7,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
-    "fetched": 417,
-    "samui": 398,
-    "seconds": 700.1,
+    "fetched": 401,
+    "samui": 382,
+    "seconds": 782.7,
     "verified": true
    }
   },
@@ -4427,7 +4430,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261208504820461931"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261209146810078740"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4691,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261208542538731069"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261209181900292720"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4756,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261208512364249150"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261209151824353329"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4874,7 +4877,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-30",
@@ -5382,7 +5385,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-29",
@@ -5468,7 +5471,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5563,7 +5566,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5652,7 +5655,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5741,7 +5744,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5824,7 +5827,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5913,7 +5916,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6004,7 +6007,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6103,7 +6106,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6186,7 +6189,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 96,
+    "GAScore": 94,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6200,7 +6203,7 @@
     "IsSoldOut": true
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6276,7 +6279,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 419,
+    "GAScore": 416,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6290,7 +6293,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6373,7 +6376,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 109,
+    "GAScore": 108,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6387,7 +6390,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6470,7 +6473,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 95,
+    "GAScore": 92,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6484,7 +6487,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6575,7 +6578,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6833,7 +6836,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6928,7 +6931,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7103,7 +7106,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7292,7 +7295,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7389,7 +7392,7 @@
     "IsSoldOut": true
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7479,7 +7482,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7572,7 +7575,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7664,7 +7667,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7756,7 +7759,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7844,7 +7847,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -8189,7 +8192,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4173,
+    "productCountView": 4177,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8321,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3994,
+    "productCountView": 3998,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8448,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2948,
+    "productCountView": 2952,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -24613,9 +24616,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/11329j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2026-12-24",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "งดขาย",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 55,200 บาท"
@@ -24624,19 +24627,19 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดภาระผูกพัน · มัดจำ 3000 บาท · โจทก์ ธนาคารออมสิน",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 งดขาย",
+     "นัดที่ 2 2027-01-14 งดขาย",
+     "นัดที่ 3 2027-02-04 งดขาย",
+     "นัดที่ 4 2027-02-25 งดขาย",
+     "นัดที่ 5 2027-03-18 งดขาย",
+     "นัดที่ 6 2027-04-08 งดขาย"
     ],
     "gov_price_per_sqwa": "2,000",
     "zoning": "commercial",
     "zoning_draft": "residential_medium",
     "dist_coast_m": 368,
     "dist_main_road_m": 249,
-    "availability": "available",
+    "availability": "withdrawn",
     "zoning_draft_alt": "commercial"
    },
    "raw": {
@@ -24695,12 +24698,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "10",
+    "issale2": "10",
+    "issale3": "10",
+    "issale4": "10",
+    "issale5": "10",
+    "issale6": "10",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "ปลอดภาระผูกพัน",
@@ -59697,6 +59700,59 @@
    "price_per_sqwa": 38179.96124733933
   },
   {
+   "source": "teedin108",
+   "source_id": "4160150",
+   "url": "https://www.teedin108.com/land/view/4160150/",
+   "title": "ขายที่ดินจำนวน 23 ไร่ ติดเชิงเขา เอกสารสิทธิ์เป็นโฉนด ถนน สาธารณะ",
+   "property_type": "land",
+   "price_thb": 80000000.0,
+   "area_sqwa": 9200.0,
+   "address": "ต.หน้าเมือง อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "tambon": "หน้าเมือง",
+   "amphoe": "เกาะสมุย",
+   "province": "สุราษฎร์ธานี",
+   "lat": 9.4616,
+   "lng": 99.993355,
+   "geo_precision": "exact",
+   "images": [
+    "https://www.teedin108.com/public/photo/original/20261209002054_4593026b183c76e4d52.jpg"
+   ],
+   "sale_method": "sale",
+   "auction_date": null,
+   "details": {
+    "deed": "โฉนด",
+    "note": "私人/中介挂牌（非银行 NPA） · 坐标取自帖子中的 Google Maps 链接",
+    "highlights": [
+     "ขายที่ดินจำนวน 23 ไร่ ติดเชิงเขา เอกสารสิทธิ์เป็นโฉนด เจ้าของขายเอง\n\nเหมาะแก่การสร้างอสังหาริมทรัพย์ ใกล้กับน้ำตกหน้าเมือง ทางเข้าถนนสาธารณะ ชีวิว ส่วนนึงดูตำแหน่งบนแผนที่"
+    ],
+    "zoning": "residential_low",
+    "zoning_draft": "rural",
+    "frontage": [
+     "road"
+    ],
+    "dist_coast_m": 3943,
+    "dist_main_road_m": 550,
+    "availability": "available"
+   },
+   "raw": {
+    "property_type_code": "L",
+    "posted": "2026-12-09 00:12:08",
+    "price_list": "80000000",
+    "description": "ขายที่ดินจำนวน 23 ไร่ ติดเชิงเขา เอกสารสิทธิ์เป็นโฉนด เจ้าของขายเอง\n\nเหมาะแก่การสร้างอสังหาริมทรัพย์ ใกล้กับน้ำตกหน้าเมือง ทางเข้าถนนสาธารณะ ชีวิว ส่วนนึงดูตำแหน่งบนแผนที่",
+    "coords_basis": "post"
+   },
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "price_thb": 80000000.0
+    }
+   ],
+   "id": "teedin108:4160150",
+   "price_per_sqwa": 8695.652173913044
+  },
+  {
    "source": "thaihometown",
    "source_id": "3327787",
    "url": "https://www.thaihometown.com/ธุรกิจเกาะสมุยสุราษฎร์ธานี-business-3327787",
@@ -59803,7 +59859,7 @@
     "description": "ขายที่ดินเปล่า ติดถนน พื้นที่กว้าง สวย ราคาไม่เเพง คุ้มค่าการลงทุน\nขายตารางวาละเเค่ 10,000 บาท รวม 9 โฉนด เป็นจำนวน 2 ไร่ 2 งาน 1,000 ตร.วา\nราคา 9,990,000 บาท ❗️❗️\nที่ดินบน\nเกาะสมุย\n ถนน บ้านตลิ่งงาม ตำบล ตลิ่งงาม อำเภอ \nเกาะสมุย\nจังหวัด \nสุราษฎร์ธานี\nสนใจติดต่อ 089-2033349 (เเชมป์)\n 084-7351488 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -59915,7 +59971,7 @@
     "description": "ขายที่ดิน 5 ไร่ 42 ตร.ว \nเกาะสมุย\nเนื้อที่ 5 ไร่ 42 ตารางวา\nตำบล มอร์เซ็ต \nอำเภอ\nเกาะสมุย\nจังหวัด\nสุราษฎร์ธานี\nที่ดินมีถนนเข้าส่วนตัว\nที่ดินสวยงามค่ะ\nราคาขาย 30,630,000 บาท\nไร่ละ 6,000,000 บาท\nค่าโอนออกคนละครึ่งค่ะ\nสนใจติดต่อ \nกุ้ง 089 490 9922 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -59982,7 +60038,7 @@
     "description": "For Sale: Exclusive 1 Rai (400 Square Wah) Plot on Koh Samui's Prime Location \nLocation : Koh Samui prestigious Ring Road (Highway No. 4169, between kilometer markers 22-23), Maret Subdistrict, Koh Samui District, Surat Thani Province. Only 50 meters from Cinnamon Beach Villas Hotel!\nSpecial offered price : 16,000,000 THB\nInvestment Potential:\nThis prime land offers endless possibilities for development, whether for personal use or margin investing. The following are benefits you can take from the land.\n- Luxury Resort Development : Located in the midst of Koh Samui’s most luxurious resorts, this plot is ideal for building an upscale boutique hotel or resort, capitalizing on the area’s thriving tourism.\n- Private Villas : Build luxury villas for sale or rent, attracting high-end clientele looking for exclusive stays in a tropical paradise.\n- Wellness Retreat : The serene surroundings and proximity to nature make it the perfect location to develop a wellness retreat, spa, or yoga center.\n- Vacation Rental Properties : Given its prime location and tourist appeal, this land is perfect for constructing vacation homes or Airbnb properties, ensuring a steady stream of rental income.\n- Land added value : Koh Samui's land value is steadily increasing, especially in premium locations like this one. Whether you build now or hold for future resale, this plot is a solid long-term investment.\n Key Highlights:\n- Cinnamon Beach Villas Hotel : Only 50 meters away\n- Silavadee Pool Spa Resort "
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60105,7 +60161,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60226,7 +60282,7 @@
     "description": "ขายที่ดินบนภูเขา \nเกาะสมุย\n วิวทะเลที่ดินแบ่งขาย ไร่ละ 3,000,000 บาท\nสามารถรวมโฉนดได้ ทั้งหมด4แปลง 10ไร่ 3งาน 32,250,00 บาท ราคาคุยกันได้ เจ้าของที่ดินขายเอง\nสถานที่ตั้ง ซ.พิทักษ์ทอง ม.5 ต.ลิปะน้อย\nสถานที่ใกล้เคียง\n- IDA B DOMAIN\n- Samui Elephant Spa \n- SafeZone Samui\nติดต่อ 0994899590 Call หรือ WhatsApp (TH/EN) (คุณปิ่น)\n0828148836 (คุณแตงโม) Call หรือ Line (TH)\n#ที่ดินติดทะเล #ที่ดินบนภูเขา #ที่ดิน\nเกาะสมุย\n #ที่ดิน\nสุราษฎร์ธานี\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60352,7 +60408,7 @@
     "description": "ขายที่ดินบนภูเขา \nเกาะสมุย\n วิวทะเลที่ดินแบ่งขาย ไร่ละ 3,000,000 บาท\nสามารถรวมโฉนดได้ ทั้งหมด4แปลง 10ไร่ 3งาน 32,250,00 บาท ราคาคุยกันได้ เจ้าของที่ดินขายเอง\nสถานที่ตั้ง ซ.พิทักษ์ทอง ม.5 ต.ลิปะน้อย\nสถานที่ใกล้เคียง\n- IDA B DOMAIN\n- Samui Elephant Spa \n- SafeZone Samui\nติดต่อ 0994899590 Call หรือ WhatsApp (TH/EN) (คุณปิ่น)\n0828148836 (คุณแตงโม) Call หรือ Line (TH)\n#ที่ดินติดทะเล #ที่ดินบนภูเขา #ที่ดิน\nเกาะสมุย\n #ที่ดิน\nสุราษฎร์ธานี\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60410,7 +60466,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60632,7 +60688,7 @@
     "description": "ขายที่ดิน\nเกาะสมุย\n(บนภูเขา) ตำบลแม่น้ำ มีโฉนดครุฑแดง \nพื้นที่สวยวิวภูเขา มองเห็นทะเล ทำเลดี ไฟฟ้าเข้าถึง บรรยากาศดี เงียบสงบ เหมาะสำหรับบ้านพักตากอากาศ เนื้อที่ 5 ไร่ \nLand for sale on Koh Samui (on the mountain), Mae Nam Subdistrict, with Red Garuda title deed.\nBeautiful area, mountain view, sea view, good location, access to electricity, good atmosphere, quiet, suitable for a vacation home, area 5 rai. \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60688,7 +60744,7 @@
     "description": "ขายที่ดิน\nเกาะสมุย\n(บนภูเขา) ตำบลแม่น้ำ มีโฉนดครุฑแดง \nพื้นที่สวยวิวภูเขา มองเห็นทะเล ทำเลดี ไฟฟ้าเข้าถึง บรรยากาศดี เงียบสงบ เหมาะสำหรับบ้านพักตากอากาศ เนื้อที่ 5 ไร่ \nLand for sale on Koh Samui (on the mountain), Mae Nam Subdistrict, with Red Garuda title deed.\nBeautiful area, mountain view, sea view, good location, access to electricity, good atmosphere, quiet, suitable for a vacation home, area 5 rai \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -60747,7 +60803,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-09",
    "price_history": [
     {
      "date": "2026-10-14",
