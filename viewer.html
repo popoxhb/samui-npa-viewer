@@ -459,7 +459,7 @@
   fetch('data/listings.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status + ' ' + r.statusText); return r.json(); })
     .then(load)
     .catch(e => {
-      $('err').innerHTML = `Could not load data/listings.json (${esc(e.message)}).\nServe this folder over HTTP, e.g. <code>python3 -m http.server 8765</code> in tools/samui-npa and open http://localhost:8765/viewer.html — or pick the file: `;
+      $('err').innerHTML = `Could not load data/listings.json (${esc(e.message)}).\nServe this folder over HTTP, e.g. <code>python3 -m http.server 8765</code> in the samui-npa folder and open http://localhost:8765/viewer.html — or pick the file: `;
       const inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.json';
       inp.onchange = () => inp.files[0].text().then(t => { $('err').textContent = ''; load(JSON.parse(t)); });
       $('err').appendChild(inp);
