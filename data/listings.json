@@ -8,7 +8,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 22.8,
+    "seconds": 10.6,
     "verified": true
    },
    "gsb": {
@@ -26,42 +26,45 @@
     "verified": true
    },
    "kbank": {
-    "status": "error",
-    "reason": "TargetClosedError: Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"https://www.kasikornbank.com/th/propertyforsale/search/?province=84&district=8404\", waiting until \"domcontentloaded\"\n"
+    "status": "ok",
+    "fetched": 24,
+    "samui": 24,
+    "seconds": 8.8,
+    "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.4,
+    "seconds": 2.1,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 17.4,
+    "seconds": 21.3,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.8,
+    "seconds": 3.4,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 1.7,
+    "seconds": 1.5,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 10.6,
+    "seconds": 10.2,
     "verified": true
    },
    "smebank": {
@@ -72,49 +75,49 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 37.5,
+    "seconds": 40.8,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 9.7,
+    "seconds": 10.1,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 107,
     "samui": 107,
-    "seconds": 10.5,
+    "seconds": 10.7,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 21.8,
+    "seconds": 18.2,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 14.6,
+    "seconds": 16.4,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 5.1,
+    "seconds": 1.9,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.6,
     "verified": true
    },
    "meezub": {
@@ -128,21 +131,21 @@
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.4,
+    "seconds": 1.7,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 515,
     "samui": 488,
-    "seconds": 661.8,
+    "seconds": 813.8,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
-    "fetched": 422,
-    "samui": 403,
-    "seconds": 833.5,
+    "fetched": 489,
+    "samui": 470,
+    "seconds": 866.1,
     "verified": true
    }
   },
@@ -4427,7 +4430,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261211419719321501"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261212067724968130"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4688,7 +4691,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261211450995999746"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261212102602059168"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4753,7 +4756,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261211422831141012"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261212073590316988"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4874,7 +4877,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-30",
@@ -5382,7 +5385,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-29",
@@ -5468,7 +5471,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5563,7 +5566,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5652,7 +5655,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5741,7 +5744,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5824,7 +5827,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -5913,7 +5916,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6004,7 +6007,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6103,7 +6106,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6186,7 +6189,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 84,
+    "GAScore": 76,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6200,7 +6203,7 @@
     "IsSoldOut": true
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6276,7 +6279,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 395,
+    "GAScore": 397,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6290,7 +6293,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6387,7 +6390,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6470,7 +6473,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 86,
+    "GAScore": 85,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6484,7 +6487,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6575,7 +6578,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6833,7 +6836,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -6928,7 +6931,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7103,7 +7106,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7292,7 +7295,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7479,7 +7482,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7572,7 +7575,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7664,7 +7667,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7756,7 +7759,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -7844,7 +7847,7 @@
     "IsSoldOut": false
    },
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-10-13",
@@ -8189,7 +8192,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4197,
+    "productCountView": 4200,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8318,7 +8321,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4019,
+    "productCountView": 4022,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8445,7 +8448,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 2977,
+    "productCountView": 2980,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -87413,7 +87416,7 @@
     "description": "# Exceptional 3-House Vacation Property with Pool Near Chaweng Beach \n**For Sale: 3 Detached Houses with Pool - 15 Million Baht** \nDiscover your ideal vacation home in Koh Samui with this exceptional property: \n- **3 Detached Houses** featuring a large swimming pool \n- Set on **2 Rai of land** \n- **5-6 Bedrooms** \n- Prime location just minutes from Chaweng Beach, Central Samui, and Rajabhat Samui University \n- Close to ISS International School Samui \n**Price: 15 Million Baht** – Move-in ready! \nFor inquiries, contact **089-633-1978**. \nFollow us for updates: [Winner Estate South Thailand](m.me/Winner.Estate.South.Thailand). \n**#KohSamuiRealEstate #VacationHome #PoolVillaSamui #ChawengBeach #LuxuryProperty** \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87477,7 +87480,7 @@
     "description": "ขายด่วน! บ้านเดี่ยว 3 ชั้น พร้อมวิวทะเลสุดตระการตา \n**ที่ตั้ง:** บนเนื้อที่ 44 ตร.ว. ติดถนนหลัก ใกล้สนามบินสมุย ทำเลทองในบ่อผุด \nเกาะสมุย\nสุราษฎร์ธานี\nรายละเอียดบ้าน \n- 6 ห้องนอน 5 ห้องน้ำ พร้อมอ่างอาบน้ำ \n- ห้องโถงรับแขกกว้างขวาง เหมาะกับครอบครัวใหญ่ \n- ห้องครัวและห้องอาหารครบครัน \n- พื้นที่จอดรถรองรับหลายคัน \n- น้ำประปา-ไฟฟ้าหลวง พร้อมเข้าอยู่ \n ทำเลและจุดเด่น \n- ชมวิวทะเลจากตัวบ้าน พร้อมบรรยากาศสดชื่นทั้งปี \n- ใกล้สนามบินสมุย เดินทางสะดวก \n- ใกล้ท่าเรือซีทรานบางรักษ์ และวัดพระใหญ่ \n- ใกล้แหล่งท่องเที่ยว หาดเฉวงและหาดบ่อผุด \n- ช้อปปิ้งสะดวกที่เซ็นทรัลสมุย \n ราคาพิเศษ \nเพียง **6 ล้านบาท** (จากปกติ 6.5 ล้านบาท) \n**สนใจติดต่อ:** 089-633-1978 \n#บ้านสมุยวิวทะเล #ขายบ้านสมุย #บ้านใกล้สนามบิน #บ้านทำเลดี #ลงทุนอสังหาฯ \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87536,7 +87539,7 @@
     "description": "**URGENT SALE! 3-Story Sea View House in a Prime Location** \n**Bo Phut, Koh Samui | Now Only 6 Million Baht** \n **Property Overview** \n- 6 bedrooms | 5 bathrooms (includes a bathtub for a touch of luxury) \n- Spacious living room — perfect for family gatherings and entertaining \n- Parking for multiple vehicles \n- Fully equipped kitchen and dining area — designed for comfort and functionality \n- Ready to move in with government water and electricity \n **Stunning Location & Accessibility** \n- Bo Phut, Koh Samui — on a 44 sq. wah plot, directly on the main road near Samui Airport \n- Unmatched sea views with refreshing ocean breezes all year long \n- Conveniently close to key attractions: \n - Samui Airport – minutes away for easy access \n - Seatran Pier, Bang Rak, and Big Buddha Temple \n - Chaweng Beach and Bo Phut Beach \n - Central Samui for convenient shopping \n---\n**Limited-Time Offer: Now Only 6 Million Baht** \n*(Reduced from 6.5 million baht — don't miss this incredible deal!)* \n**Interested? Contact Now:** 089-633-1978 \n---\n#SeaViewHouseSamui #InvestmentOpportunity #LuxuryLivingSamui #HouseForSaleKohSamui #BeachsideLiving** \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87661,7 +87664,7 @@
     "description": "**Spacious 3-Bedroom Detached House in Viraya Soi 2, Lipa Noi**\n.\nAre you ready to embrace the island life? This stunning 3-bedroom, 2-bathroom detached house in Lipa Noi offers the perfect blend of comfort, style, and investment potential.\n.\n* **Generous Land Area:** 56 sq. wah of prime land\n* **Fully Furnished:** Move-in ready with modern amenities\n* **Private Water Source:** Well water\n* **Spacious Living Areas:** Ideal for family gatherings and relaxation\n* **Prime Location:** Close to beaches Just 3.5Km., markets, and international schools\n.\nTo sweeten the deal, we're including:\n* 4 Air Conditioners\n* Bedroom Sets\n* Sofa\n* Smart TV\n* Water Filter System\n.\nSale : 3.2 MB.\n- € 89,015\n- $ 96,217\n.\n**Contact us today to schedule a viewing:**\nhttps://wa.me/66896331978\n089-633-1978\n.\n**#KohSamuiRealEstate #LuxuryVilla #InvestmentProperty #BeachfrontLiving #TropicalParadise #ThailandRealEstate #PropertyForSale #DreamHome** \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87724,7 +87727,7 @@
     "description": "**ขายบ้าน พร้อมฟรี ของตกแต่งหลายรายการ!\n**บ้านพร้อมอยู่ 3 ห้องนอน 2 ห้องน้ำ ใน Viraya Soi 2, ลิปะน้อย อ.\nเกาะสมุย\n**\nคุณพร้อมจะสนุกสนานกับชีวิตบนเกาะแล้วหรือยัง? \nบ้านสวย 3 ห้องนอน 2 ห้องน้ำ ในลิปะน้อยนี้มอบความสบาย สไตล์ \nและศักยภาพการลงทุนที่สมบูรณ์แบบ \n รายละเอียดเพิ่มเติม :\n* **พื้นที่ที่กว้างขวาง:** 56 ตารางวาของที่ดิน\n* **เฟอร์นิเจอร์ครบชุด:** พร้อมเข้าอยู่ด้วยสิ่งอำนวยความสะดวก\n* **แหล่งน้ำส่วนตัว:** น้ำบ่อบาดาล\n* **พื้นที่ใช้สอยที่กว้างขวาง:** ใช้เพื่อสร้างความสุขสำหรับการรวมตัวของครอบครัวและผ่อนคลาย\n.\n* **สถานที่ที่ตั้งที่ดี:** ใกล้ชายหาดเพียง 3.5 กม., ตลาด และโรงเรียนนานาชาติ\n>> ตลาดสีฟ้า - ท่าเรือราชา - สำนักงานขนส่งสมุย\n>> โรงเรียน\nเกาะสมุย\n - หาดลิปะน้อย -หาดตลิ่งงาม\nฯลฯ\n.\n**สิ่งสำคัญที่อยู่ภายในบ้าน แถมฟรี !!:**\n* 4 เครื่องปรับอากาศ\n* เตียง ตู้เสื้อผ้า\n* โซฟา\n* ทีวีสมาร์ท\n* ระบบกรองน้ำ แท้งเก็บน้ำ ปั้มน้ำ\nคุ้มค่ามากๆ \n.\n**อย่าพลาดโอกาสพิเศษนี้!**\nราคาขาย: 3.2 ล้านบาท (ค่าโอน 50/50)\n.\n**ติดต่อเราวันนี้เพื่อนัดชมบ้าน:**\n ส่งข้อความทาง WhatsApp: \nhttps://wa.me/66896331978\n 089-633-1978\n.\n**#KohSamuiRealEstate #LuxuryVilla #InvestmentProperty #BeachfrontLiving #TropicalParadise #ThailandRealEstate #PropertyForSale #DreamHome** \n.\n บ้านดี คุ้มค่า ทุกการลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87782,7 +87785,7 @@
     "description": "**Spacious 3-Bedroom Detached House in Viraya Soi 2, Lipa Noi**\n.\nAre you ready to embrace the island life? This stunning 3-bedroom, 2-bathroom detached house in Lipa Noi offers the perfect blend of comfort, style, and investment potential.\n.\n* **Generous Land Area:** 56 sq. wah of prime land\n* **Fully Furnished:** Move-in ready with modern amenities\n* **Private Water Source:** Well water\n* **Spacious Living Areas:** Ideal for family gatherings and relaxation\n* **Prime Location:** Close to beaches Just 3.5Km., markets, and international schools\n.\nTo sweeten the deal, we're including:\n* 4 Air Conditioners\n* Bedroom Sets\n* Sofa\n* Smart TV\n* Water Filter System\n.\nSale : 3.2 MB.\n- € 89,015\n- $ 96,217\n.\n**Contact us today to schedule a viewing:**\nhttps://wa.me/66896331978\n089-633-1978\n.\n**#KohSamuiRealEstate #LuxuryVilla #InvestmentProperty #BeachfrontLiving #TropicalParadise #ThailandRealEstate #PropertyForSale #DreamHome** \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -87845,7 +87848,7 @@
     "description": "**ขายบ้าน พร้อมฟรี ของตกแต่งหลายรายการ!\n**บ้านพร้อมอยู่ 3 ห้องนอน 2 ห้องน้ำ ใน Viraya Soi 2, ลิปะน้อย อ.\nเกาะสมุย\n**\nคุณพร้อมจะสนุกสนานกับชีวิตบนเกาะแล้วหรือยัง? \nบ้านสวย 3 ห้องนอน 2 ห้องน้ำ ในลิปะน้อยนี้มอบความสบาย สไตล์ \nและศักยภาพการลงทุนที่สมบูรณ์แบบ \n รายละเอียดเพิ่มเติม :\n* **พื้นที่ที่กว้างขวาง:** 56 ตารางวาของที่ดิน\n* **เฟอร์นิเจอร์ครบชุด:** พร้อมเข้าอยู่ด้วยสิ่งอำนวยความสะดวก\n* **แหล่งน้ำส่วนตัว:** น้ำบ่อบาดาล\n* **พื้นที่ใช้สอยที่กว้างขวาง:** ใช้เพื่อสร้างความสุขสำหรับการรวมตัวของครอบครัวและผ่อนคลาย\n.\n* **สถานที่ที่ตั้งที่ดี:** ใกล้ชายหาดเพียง 3.5 กม., ตลาด และโรงเรียนนานาชาติ\n>> ตลาดสีฟ้า - ท่าเรือราชา - สำนักงานขนส่งสมุย\n>> โรงเรียน\nเกาะสมุย\n - หาดลิปะน้อย -หาดตลิ่งงาม\nฯลฯ\n.\n**สิ่งสำคัญที่อยู่ภายในบ้าน แถมฟรี !!:**\n* 4 เครื่องปรับอากาศ\n* เตียง ตู้เสื้อผ้า\n* โซฟา\n* ทีวีสมาร์ท\n* ระบบกรองน้ำ แท้งเก็บน้ำ ปั้มน้ำ\nคุ้มค่ามากๆ \n.\n**อย่าพลาดโอกาสพิเศษนี้!**\nราคาขาย: 3.2 ล้านบาท (ค่าโอน 50/50)\n.\n**ติดต่อเราวันนี้เพื่อนัดชมบ้าน:**\n ส่งข้อความทาง WhatsApp: \nhttps://wa.me/66896331978\n 089-633-1978\n.\n**#KohSamuiRealEstate #LuxuryVilla #InvestmentProperty #BeachfrontLiving #TropicalParadise #ThailandRealEstate #PropertyForSale #DreamHome** \n.\n บ้านดี คุ้มค่า ทุกการลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88273,7 +88276,7 @@
     "description": "บ้านพร้อมอยู่ 3 หลัง พร้อมสระว่ายน้ำส่วนตัว เพียง 3 กม. ถึงหาดเฉวง!\nบ้านหลังนี้ตอบโจทย์ทุกความต้องการของคุณ!\n.\n ไฮไลท์เด็ด:\n.\n- บ้าน 3 หลัง พร้อมสระว่ายน้ำใหญ่จุใจ\n- เนื้อที่ 2 งาน กว้างขวาง บรรยากาศร่มรื่น\n️-5-6 ห้องนอน เหมาะสำหรับครอบครัวใหญ่ หรือทำเป็นบ้านพักตากอากาศให้เช่า\n- ทำเลทอง! ใกล้หาดเฉวง, เซ็นทรัลสมุย, มหาวิทยาลัยราชภัฏสมุย และโรงเรียนนานาชาติ ISS สมุย\n.\n ราคาพิเศษเพียง 15 ล้านบาทเท่านั้น! \nพร้อมเข้าอยู่ได้เลย\n.\n** เหมาะสำหรับ:**\n- ครอบครัวใหญ่ที่ต้องการบ้านพักอาศัยที่กว้างขวาง\n- นักลงทุนที่มองหาอสังหาริมทรัพย์เพื่อปล่อยเช่า\n- ผู้ที่ชื่นชอบความเป็นส่วนตัว และต้องการพักผ่อนใกล้ธรรมชาติ\n.\n» » สนใจติดต่อ: \n-. WhatsApp: \nhttps://wa.me/66896331978\n- 089-633-1978\n.\n#ขายบ้านสมุย #อสังหาฯสมุย #บ้านพักตากอากาศ #บ้านพร้อมอยู่ #บ้านใกล้ทะเล #หาดเฉวง #สระว่ายน้ำ #บ้านเดี่ยว #ขายด่วน #ราคาดี #ทำเลทอง #สมุย #\nเกาะสมุย\n #investmentsamuai #samuivilla #samuiproperty \n.\n#บ้านสวย #สระว่ายน้ำ #บ้านใกล้ทะเล #มีความสุข \n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88329,7 +88332,7 @@
     "description": "Modern single house, comfortable living in the heart of Koh Samui\nAre you looking for a new home in a convenient location? This modern single house is the perfect choice for you!\nHouse details:\n- Modern single house 30 square wah\n- 2 bedrooms, 2 bathrooms\n- Spacious living space, suitable for a small family\n- Price: 2,790,000 baht (excluding furniture)\n- Near Central Festival Samui and other amenities such as shops, restaurants and beautiful beaches\n- Convenient transportation in every way\n- Prime location on Koh Samui. This house is suitable for living or investing because the location on Koh Samui is in high demand.\n- It is an area with high potential for generating income, providing stable returns from renting or reselling in the future. - Average monthly income: 1xxxx baht\nWhat you will receive from buying this house:\n- Convenient transportation, close to amenities\n- Excellent environment, suitable for relaxation\n- Opportunity to increase value in the future\nFor more information\nContact: Tel: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n#Land with buildings #Samui house #Samui house with land #Prime location of Samui #Tourist land for sale #Beautiful house Samui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88389,7 +88392,7 @@
     "description": "บ้านเดี่ยวสไตล์โมเดิร์น สะดวกสบาย ใจกลาง\nเกาะสมุย\nกำลังมองหาบ้านใหม่ในทำเลที่สะดวกสบาย? บ้านเดี่ยวสไตล์โมเดิร์นนี้ตอบโจทย์คุณได้อย่างดี!\nรายละเอียดบ้าน:\n- บ้านเดี่ยวสไตล์โมเดิร์น ทันสมัย ขนาด 30 ตารางวา\n- 2 ห้องนอน 2 ห้องน้ำ\n- พื้นที่ใช้สอยกว้างขวาง เหมาะสำหรับครอบครัวเล็ก\n-ราคาเพียง 2,790,000 บาท (ไม่รวมเฟอร์นิเจอร์)\n- ใกล้กับ เซ็นทรัลเฟสติวัลสมุย และสิ่งอำนวยความสะดวกอื่นๆ เช่น ร้านค้า ร้านอาหาร หาดสวยๆ\n- สะดวกในการเดินทางทุกทิศทาง\nทำเลทองในสมุย\nบ้านหลังนี้เหมาะสำหรับการพักอาศัยหรือการลงทุน เนื่องจากทำเลที่ตั้งใน\nเกาะสมุย\nมีความต้องการสูง \nและเป็นพื้นที่ที่มีศักยภาพในการสร้างรายได้ต่อเดือน ด้วยรายได้ที่มั่นคงจากการเช่าหรือการขายในอนาคต\nรายได้เฉลี่ยต่อเดือน: 1xxxx บาท\nคุณจะได้อะไรจากการซื้อบ้านหลังนี้:\nความสะดวกสบายในการเข้าถึงสิ่งอำนวยความสะดวก\nสภาพแวดล้อมที่ดีเยี่ยม เหมาะแก่การพักผ่อน\nมีโอกาสในการเพิ่มมูลค่าในอนาคต\nสนใจติดต่อ\nโทร 089-633-1978\nWhatsapp >> \nhttps://wa.me/66896331978\n#ที่ดินพร้อมสิ่งปลูกสร้าง #บ้านสมุย #บ้านพร้อมที่ดินสมุย #บ้านทำเลทองสมุย\n#ขายที่ดินแหล่งท่องเที่ยว #บ้านสวยสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88506,7 +88509,7 @@
     "description": "Special Offer: House and Land for Sale! Only 23 Million Baht\nProperty Details\n- 2 Large Land Plots\n- 7 Houses\n- 7 Bedrooms\n- 7 Bathrooms\nQuiet and Nature Surrounded\nHighlights\nMonthly Income Potential: Ideal for investors looking for long-term returns or rental business opportunities\nPrime Location: Near the beach, great atmosphere, easy access\nNear the main road: Easy access and access to key areas\nInvestor Opportunity\nThis property is ideal for:\nVacation Home\nRenovation into a homestay or small resort\nPrivate residence with rental income potential\nPrime location, close to major amenities\nJust minutes from the beach\nClose to shops, restaurants and essential amenities\nWhether for investment or future income generation, this is the best value!\nContact us\n Tel: 089-633-1978\n Whatsapp: \nhttps://wa.me/66896331978\n#Land with Buildings #Land Samui #House with Land Samui #Prime Land Samui\n#Tourist Land for Sale #Beautiful Land Samui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88632,7 +88635,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดคุ้ม! ราคาเพียง 23 ล้านบาท\nรายละเอียดทรัพย์\n- ที่ดิน 2 แปลงใหญ่\n- บ้านพัก 7 หลัง\n- ห้องนอน 7 ห้อง\n- ห้องน้ำ 7 ห้อง\n- บรรยากาศเงียบสงบร่มรื่น ใกล้ชิดธรรมชาติ\n จุดเด่น\n - มีรายได้ทุกเดือน: เหมาะสำหรับนักลงทุนที่มองหารายได้ระยะยาวหรือทำธุรกิจปล่อยเช่าที่พัก\n - ทำเลทอง: ใกล้หาด บรรยากาศดี เดินทางสะดวก\n - ใกล้ถนนใหญ่: เชื่อมต่อการเดินทางได้ง่าย ทั้งขนส่งและการเข้าถึงพื้นที่สำคัญ\n โอกาสสำหรับนักลงทุน\nพื้นที่นี้เหมาะสำหรับ:\n- ทำบ้านพักตากอากาศ\n- รีโนเวทเป็นโฮมสเตย์หรือรีสอร์ทขนาดเล็ก\n- อยู่อาศัยรับรายได้จากการปล่อยเช่า\n พิกัดดี ใกล้สถานที่สำคัญ\n- เพียงไม่กี่นาทีถึงชายหาด\n- ใกล้ร้านค้า ร้านอาหาร และสิ่งอำนวยความสะดวก\n- ไม่ว่าจะซื้อเพื่อการลงทุนหรือสร้างรายได้ในอนาคต คุ้มค่าที่สุด!\n สนใจติดต่อ\n โทร 089-633-1978\n Whatsapp >> \nhttps://wa.me/66896331978\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88806,7 +88809,7 @@
     "description": "บ้านพร้อมอยู่ 3 หลัง พร้อมสระว่ายน้ำส่วนตัว เพียง 3 กม. ถึงหาดเฉวง!\nบ้านหลังนี้ตอบโจทย์ทุกความต้องการของคุณ!\n.\n ไฮไลท์เด็ด:\n.\n- บ้าน 3 หลัง พร้อมสระว่ายน้ำใหญ่จุใจ\n- เนื้อที่ 2 งาน กว้างขวาง บรรยากาศร่มรื่น\n️-5-6 ห้องนอน เหมาะสำหรับครอบครัวใหญ่ หรือทำเป็นบ้านพักตากอากาศให้เช่า\n- ทำเลทอง! ใกล้หาดเฉวง, เซ็นทรัลสมุย, มหาวิทยาลัยราชภัฏสมุย และโรงเรียนนานาชาติ ISS สมุย\n.\n ราคาพิเศษเพียง 15 ล้านบาทเท่านั้น! \nพร้อมเข้าอยู่ได้เลย\n.\n** เหมาะสำหรับ:**\n- ครอบครัวใหญ่ที่ต้องการบ้านพักอาศัยที่กว้างขวาง\n- นักลงทุนที่มองหาอสังหาริมทรัพย์เพื่อปล่อยเช่า\n- ผู้ที่ชื่นชอบความเป็นส่วนตัว และต้องการพักผ่อนใกล้ธรรมชาติ\n.\n» » สนใจติดต่อ: \n-. WhatsApp: \nhttps://wa.me/66896331978\n- 089-633-1978\n.\n#ขายบ้านสมุย #อสังหาฯสมุย #บ้านพักตากอากาศ #บ้านพร้อมอยู่ #บ้านใกล้ทะเล #หาดเฉวง #สระว่ายน้ำ #บ้านเดี่ยว #ขายด่วน #ราคาดี #ทำเลทอง #สมุย #\nเกาะสมุย\n #investmentsamuai #samuivilla #samuiproperty \n.\n#บ้านสวย #สระว่ายน้ำ #บ้านใกล้ทะเล #มีความสุข \n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88862,7 +88865,7 @@
     "description": "Modern single house, comfortable living in the heart of Koh Samui\nAre you looking for a new home in a convenient location? This modern single house is the perfect choice for you!\nHouse details:\n- Modern single house 30 square wah\n- 2 bedrooms, 2 bathrooms\n- Spacious living space, suitable for a small family\n- Price: 2,790,000 baht (excluding furniture)\n- Near Central Festival Samui and other amenities such as shops, restaurants and beautiful beaches\n- Convenient transportation in every way\n- Prime location on Koh Samui. This house is suitable for living or investing because the location on Koh Samui is in high demand.\n- It is an area with high potential for generating income, providing stable returns from renting or reselling in the future. - Average monthly income: 1xxxx baht\nWhat you will receive from buying this house:\n- Convenient transportation, close to amenities\n- Excellent environment, suitable for relaxation\n- Opportunity to increase value in the future\nFor more information\nContact: Tel: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n#Land with buildings #Samui house #Samui house with land #Prime location of Samui #Tourist land for sale #Beautiful house Samui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -88922,7 +88925,7 @@
     "description": "บ้านเดี่ยวสไตล์โมเดิร์น สะดวกสบาย ใจกลาง\nเกาะสมุย\nกำลังมองหาบ้านใหม่ในทำเลที่สะดวกสบาย? บ้านเดี่ยวสไตล์โมเดิร์นนี้ตอบโจทย์คุณได้อย่างดี!\nรายละเอียดบ้าน:\n- บ้านเดี่ยวสไตล์โมเดิร์น ทันสมัย ขนาด 30 ตารางวา\n- 2 ห้องนอน 2 ห้องน้ำ\n- พื้นที่ใช้สอยกว้างขวาง เหมาะสำหรับครอบครัวเล็ก\n-ราคาเพียง 2,790,000 บาท (ไม่รวมเฟอร์นิเจอร์)\n- ใกล้กับ เซ็นทรัลเฟสติวัลสมุย และสิ่งอำนวยความสะดวกอื่นๆ เช่น ร้านค้า ร้านอาหาร หาดสวยๆ\n- สะดวกในการเดินทางทุกทิศทาง\nทำเลทองในสมุย\nบ้านหลังนี้เหมาะสำหรับการพักอาศัยหรือการลงทุน เนื่องจากทำเลที่ตั้งใน\nเกาะสมุย\nมีความต้องการสูง \nและเป็นพื้นที่ที่มีศักยภาพในการสร้างรายได้ต่อเดือน ด้วยรายได้ที่มั่นคงจากการเช่าหรือการขายในอนาคต\nรายได้เฉลี่ยต่อเดือน: 1xxxx บาท\nคุณจะได้อะไรจากการซื้อบ้านหลังนี้:\nความสะดวกสบายในการเข้าถึงสิ่งอำนวยความสะดวก\nสภาพแวดล้อมที่ดีเยี่ยม เหมาะแก่การพักผ่อน\nมีโอกาสในการเพิ่มมูลค่าในอนาคต\nสนใจติดต่อ\nโทร 089-633-1978\nWhatsapp >> \nhttps://wa.me/66896331978\n#ที่ดินพร้อมสิ่งปลูกสร้าง #บ้านสมุย #บ้านพร้อมที่ดินสมุย #บ้านทำเลทองสมุย\n#ขายที่ดินแหล่งท่องเที่ยว #บ้านสวยสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89039,7 +89042,7 @@
     "description": "Special Offer: House and Land for Sale! Only 23 Million Baht\nProperty Details\n- 2 Large Land Plots\n- 7 Houses\n- 7 Bedrooms\n- 7 Bathrooms\nQuiet and Nature Surrounded\nHighlights\nMonthly Income Potential: Ideal for investors looking for long-term returns or rental business opportunities\nPrime Location: Near the beach, great atmosphere, easy access\nNear the main road: Easy access and access to key areas\nInvestor Opportunity\nThis property is ideal for:\nVacation Home\nRenovation into a homestay or small resort\nPrivate residence with rental income potential\nPrime location, close to major amenities\nJust minutes from the beach\nClose to shops, restaurants and essential amenities\nWhether for investment or future income generation, this is the best value!\nContact us\n Tel: 089-633-1978\n Whatsapp: \nhttps://wa.me/66896331978\n#Land with Buildings #Land Samui #House with Land Samui #Prime Land Samui\n#Tourist Land for Sale #Beautiful Land Samui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89165,7 +89168,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดคุ้ม! ราคาเพียง 23 ล้านบาท\nรายละเอียดทรัพย์\n- ที่ดิน 2 แปลงใหญ่\n- บ้านพัก 7 หลัง\n- ห้องนอน 7 ห้อง\n- ห้องน้ำ 7 ห้อง\n- บรรยากาศเงียบสงบร่มรื่น ใกล้ชิดธรรมชาติ\n จุดเด่น\n - มีรายได้ทุกเดือน: เหมาะสำหรับนักลงทุนที่มองหารายได้ระยะยาวหรือทำธุรกิจปล่อยเช่าที่พัก\n - ทำเลทอง: ใกล้หาด บรรยากาศดี เดินทางสะดวก\n - ใกล้ถนนใหญ่: เชื่อมต่อการเดินทางได้ง่าย ทั้งขนส่งและการเข้าถึงพื้นที่สำคัญ\n โอกาสสำหรับนักลงทุน\nพื้นที่นี้เหมาะสำหรับ:\n- ทำบ้านพักตากอากาศ\n- รีโนเวทเป็นโฮมสเตย์หรือรีสอร์ทขนาดเล็ก\n- อยู่อาศัยรับรายได้จากการปล่อยเช่า\n พิกัดดี ใกล้สถานที่สำคัญ\n- เพียงไม่กี่นาทีถึงชายหาด\n- ใกล้ร้านค้า ร้านอาหาร และสิ่งอำนวยความสะดวก\n- ไม่ว่าจะซื้อเพื่อการลงทุนหรือสร้างรายได้ในอนาคต คุ้มค่าที่สุด!\n สนใจติดต่อ\n โทร 089-633-1978\n Whatsapp >> \nhttps://wa.me/66896331978\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89397,7 +89400,7 @@
     "description": "For Sale: Luxury House with Land for 15 Million Baht\nWho can afford this property?\nIf you're a business owner, investor, or someone with a stable and high income, such as a financial expert, senior executive, or doctor, you can easily own this luxurious home. With strong earnings and good financial management, investing in real estate is an excellent option that can provide long-term returns.\nProperty Details:\nPrice: 15 million Baht\nType: 3 Houses with Land\nMain House (1 large house): Spacious living area with complete amenities\n2 Smaller Houses: Ideal for extended family or rental purposes\nLand Size: 2 Ngan 1.7 Square Wah (ample space with versatile use)\nAmenities: Private swimming pool for privacy and relaxation\nLocation: Convenient, accessible area, catering to every lifestyle\nPerfect For:\nFamilies seeking a peaceful living environment with expansive space\nInvestors looking for a property with potential to appreciate in value\nThose desiring a luxurious lifestyle in a prime location with easy access to business and leisure areas\nWhy Choose This Home?\nLuxuriously designed and modern, with all necessary functions\nPrivate swimming pool ensuring high levels of privacy\nSpacious and comfortable living areas\nHigh-value location with easy access to business districts and tourist attractions\nIf you're looking for a home that meets your family's needs while offering a stable investment opportunity, this property is the best choice! Contact us today to schedule a viewing and get more "
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89456,7 +89459,7 @@
     "description": "ขายบ้านพร้อมที่ดินราคา 15 ล้านบาท\nทำอาชีพอะไรถึงสามารถซื้อได้:\nหากคุณเป็นเจ้าของธุรกิจ, นักลงทุน, หรือผู้ที่มีการเงินมั่นคงในระดับสูง เช่น นักการเงิน, ผู้บริหารระดับสูง หรือแพทย์,\n คุณจะสามารถเป็นเจ้าของบ้านสุดหรูนี้ได้ไม่ยาก โดยมีรายได้ที่สูงและการบริหารการเงินที่ดี \nการลงทุนในอสังหาริมทรัพย์ก็เป็นอีกทางเลือกหนึ่งที่สามารถสร้างผลตอบแทนในระยะยาวได้อย่างดีเยี่ยม\nรายละเอียดทรัพย์สิน:\nราคา: 15 ล้านบาท\nประเภทบ้าน: บ้านพร้อมที่ดิน 3 หลัง\n- หลังใหญ่ 1 หลัง: พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n- หลังเล็ก 2 หลัง: เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n- ขนาดที่ดิน: 2 งาน 1.7 ตารางวา (พื้นที่กว้างขวางสามารถใช้ประโยชน์ได้หลากหลาย)\n- สิ่งอำนวยความสะดวก: สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและความสะดวกสบายในวันพักผ่อน\n- ทำเลที่ตั้ง: ทำเลที่เข้าถึงได้ง่าย สะดวกสบาย ตอบโจทย์ทุกไลฟ์สไตล์\nเหมาะสำหรับ:\n- ครอบครัวที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่กว้างขวาง\n- นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n- ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและสิ่งอำนวยความสะดวก\nทำไมต้องเลือกบ้านหลังนี้?\n- บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n- สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n- พื้นที่กว้างขวาง สะดวกสบาย\n- ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ และแหล่งท่องเที่ยว\nหากคุณกำลังมองหาบ้านที่ตอบโจทย์ความต้องการของคุณและครอบครัว พร้อมโอกาสในการลงทุนที่มั่นคง บ้านหลังนี้คือทางเลือกที่ดีที่สุด! ติดต่อเราเพื่อดูบ้านและสอบถามรายละเอียดเพิ่มเติมได้แล้ววันนี้ค่ะ\nข้อความด่วน \nhttps://wa.me/66896331978\n089-633-1978 คุณพัน\n#บ้านพร้อ"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89623,7 +89626,7 @@
     "description": "Incredible Opportunity! Only 6 Million Baht!\nYour Dream Home with Sea View in Koh Samui Awaits!\nFor Sale: Spacious 3-Story House in Prime Location\nLocated on Bang Rak Road, near Samui Airport, this stunning property offers unmatched value and breathtaking sea views.\nKey Features:\nLand Area: 44 sq.wah (176 sqm)\n6 Bedrooms and 5 Bathrooms, fully air-conditioned in every room\nBeautiful balconies with panoramic views\nVersatile Use: Ideal for residence or business, with parking space in front\nGovernment water and electricity already connected\nWhy Choose This Property?\nLocated in the highly sought-after Bo Phut area, where properties like this are rare\nEasy access to beaches, markets, and key amenities\nElevated design with stunning views and a peaceful atmosphere\nSpecial Price: Only 6,000,000 Baht — includes all fixtures and air-conditioning units throughout the house.\nContact Now: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\nMessage us: m.me/Winner.Estate.South.Thailand\nDon't miss this rare chance to own a 3-story home with endless possibilities in paradise.\n#SeaViewHomeKohSamui #LuxuryLivingSamui #RealEstateSamui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89686,7 +89689,7 @@
     "description": "ขายบ้านเดี่ยว 3 ชั้น วิวทะเล ราคา 6 ล้านบาท\nที่ตั้ง: ติดถนนบางรักษ์ - สนามบินสมุย ตำบลบ่อผุด \nเกาะสมุย\nขนาดที่ดิน: 44 ตร.ว.\nรายละเอียด:\n6 ห้องนอน\n5 ห้องน้ำ\nมีระเบียงชมวิว\nพร้อมแอร์ทุกห้อง\nน้ำประปาและไฟฟ้าหลวง\nจุดเด่น:\nทำเลดี ใกล้ทะเล เหมาะสำหรับทำการค้าหรือพักอาศัย\nมีพื้นที่จอดรถด้านหน้า\nราคา: 6,000,000 บาท\nสนใจติดต่อ:\nโทร: 089-633-1978\nส่งข้อความ: m.me/Winner.Estate.South.Thailand\n#ขายบ้านสมุย #ขายบ้านวิวทะเล #ขายบ้าน\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89743,7 +89746,7 @@
     "description": "ขายบ้านพร้อมที่ดิน 7 หลัง บน\nเกาะสมุย\nโอกาสการลงทุนพร้อมรายได้มั่นคง พร้อมผู้เช่า\nทำเลทอง: ตำบลบ่อผุด จังหวัด\nสุราษฎร์ธานี\nรายละเอียดทรัพย์สิน:\n- บ้านพร้อมที่ดิน 7 หลัง\n- สภาพดี พร้อมตกแต่งและใช้งาน\n- มีผู้เช่าอยู่แล้ว สร้างรายได้อย่างต่อเนื่อง\nจุดเด่นของทรัพย์สิน:\n- ตั้งอยู่ในแหล่งท่องเที่ยวชื่อดังของ\nเกาะสมุย\n- ใกล้ชายหาดและสถานที่สำคัญ เช่น ท่าเรือ ร้านอาหาร และตลาด\n-เหมาะสำหรับการลงทุนระยะยาวและสร้างรายได้ทันที\nราคาและเงื่อนไขการขาย:\nราคาอยู่ที่ 23,000,000 บาท\nพร้อมเจรจาและให้คำปรึกษาด้านการลงทุน\nสนใจติดต่อ:\nข้อความด่วน: \nhttps://wa.me/66896331978\nโทร: 089-633-1978 คุณพัน\n#บ้านพร้อมที่ดินสมุย #บ้านสวยสมุย #ที่ดินพร้อมสิ่งปลูกสร้างสมุย\n#ขายบ้านสมุย #ทำเลทองสมุย\nโอกาสดีแบบนี้ อย่ารอช้า!\nลงทุนในทรัพย์สินที่มีศักยภาพ พร้อมสร้างผลตอบแทนที่คุ้มค่า! \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -89988,7 +89991,7 @@
     "description": "ขายด่วน บ้านทำเลดีติดถนน ใกล้ชายหาด เดินทางสะดวก\n3ชั้น พื้นที่กว้าง ชั้น3เห็นวิวทะเล ตำบลบ่อผุด\nอำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านใหญ่ทำเลดีติดถนน ใกล้ชายหาด ใกล้เซนทรัล ใกล้ถนนคนเดิน\nสูง3ชั้น ชั้น3เห็นวิวทะเล พื้นที่กว้าง เหมาะกับครอบครัวใหญ่\nสำนักงาน หรือแบ่งห้องให้เช่าก็ได้\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น !\n-เซนทรัลสมุย\n-สนามบินนานาชาติสมุย\n-หาดบ่อผุด\n-หาดบางรักษ์\n-ถนนคนเดินบ่อผุด\n-โรงแรมชั้นนำ อาทิเช่น \nโรงแรมเดอะริทซ์ คาร์ลตัน\nโรงแรมสมุยเมอร์เมด สมุย\n-คาเฟ่โคโคแทมส์\n-ห้างแมคโคร ห้างโลตัส ห้างบิ๊กซี\n.\nเนื้อที่ทั้งหมด44ตารางวา\n.\nราคาขาย 6,000,000 (หกล้านบาท)\n.\nสนใจโทรเลย! 089-633-1978 คุณพัน\nhttps://wa.me/66896331978\n.\n#บ้านสมุย #ขายบ้านสมุย #ขายตึกสมุย #ขายที่ดินสมุย\n#อาคารพาณิชย์\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90052,7 +90055,7 @@
     "description": "ขายด่วน บ้านพร้อมที่ดิน บ้าน7หลัง ใกล้ชายหาดบางรักษ์ พร้อมสิ่งปลูกสร้างทั้งหมด\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด \nสุราษฎร์ธานี\n.\nที่ดินสวยใกล้ทะเล ติดแหล่งท่องเที่ยวสำคัญๆและร้านอาหารดัง\nถนนตัดผ่านง่ายต่อการสัญจร เหมาะแก่การนำไปลงทุนพัฒนาที่ดิน\nเพื่อการปล่อยเช่าหลักแสนสบายๆ\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาทีเท่านั้น!!\n-Fisherman\"s Village Night Market\n-ร้านโคโค แทมส์\n-หาดบ่อผุด\n-หาดบางรักษ์\n-ถนนคนเดินเดอะวอฟบ่อผุด\nเกาะสมุย\n-ตลาดสดพระใหญ่\n-วัดพระใหญ่\n-ค่าเฟ่ K.O.B By The Sea\n-โรงแรมชั้นนำ อาทิเช่น\nโรงแรมพรานา รีสอร์ท นันดานา\nโรงแรมCultuer Samui\n.\nเนื้อที่ทั้งหมด\n2งาน28ตารางวา\n.\nสนใจโทรเลย! 089-633-1978 คุณพัน\nhttps://wa.me/66896331978\n#ที่ดินสมุย #ที่ดินมีรายได้ #ลงทุนที่ดินสมุย #ที่ดินติดชายหาด\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90248,7 +90251,7 @@
     "description": "ขายด่วน บ้านพักตากอากาศ สระว่ายน้ำส่วนตัว พร้อมบ้าน3หลัง \nต.บ่อผุด อ.\nเกาะสมุย\n จ.สุราษฎ์ธานี\n.\nบ้านใหญ่อากาศดี อยู่ได้ทั้งครอบครัว สระน้ำขนาดใหญ่ วิวสวยทุกหลังมองเห็นสระว่ายน้ำ\nมีศาลานั้งพักผ่อน ครัวบิ้วอิน มีสวนสนามหญ้า เหมาะสำหรับการพักผ่อน \nซื้อเพื่ออยู่อาศัยเองก็ได้ หรือต้องการนำไปลงทุนปล่อยเช่าหลักแสนสบายๆ\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที ! ! เท่านั้น !\n- เซนทรัลสมุย\n - สนามบินนานาชาติ\n - หาดเฉวง\n- โรงเรียนนานาชาติ\nเกาะสมุย\n-International School of Samui\n-สถานพยาบาลชั้นนำ อาทิเช่น รพ.กรุงเทพสมุย\nรพ.บ้านดอนอินเตอร์สมุย\nรพ.วัฒนแพทย์ และรพ.ไทยอินเตอร์\n-มหาวิทยาลัยราชภัฏ\nเกาะสมุย\n.\nราคาขาย 15,000,000 (สิบห้าล้านบาท)\n.\n**สนใจติดต่อดูบ้าน สอบถามข้อมูลเพิ่มเติม**\n089-6331978 คุณพัน\nhttps://wa.me/66896331978\n#ขายบ้านสมุย #ขายบ้านบ่อผุด #วิลล่าใกล้หาด #ขายบ้านและที่ดิน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90496,7 +90499,7 @@
     "description": "ขายด่วน บ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวก ใกล้หาดแม่น้ำ ใกล้เซเว่น\nพื้นที่ใช้สอยครบครัน เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่า\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น!\n-โรงเรียนอุ่นรัก\nเกาะสมุย\n-หาดแม่น้ำ\n-เซเว่น\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีปราษฏร์พิทยา\n-ตลาดสดแม่น้ำ\n.\n-2ห้องนอน 1ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้3ตัว\n-ห้องโถงใหญ่\n-มีโรงจอดรถยนต์\n-พื้นที่23ตารางวา\n.\n#ขายบ้านสมุย #บ้านสมุย #ขายที่ดินสมุย\n#ทาวเฮาส์สมุย #ขายทาวเฮาส์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90679,7 +90682,7 @@
     "description": "ขายด่วน บ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวก ใกล้หาดแม่น้ำ ใกล้เซเว่น\nพื้นที่ใช้สอยครบครัน เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่า\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น!\n-โรงเรียนอุ่นรัก\nเกาะสมุย\n-หาดแม่น้ำ\n-เซเว่น\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีปราษฏร์พิทยา\n-ตลาดสดแม่น้ำ\n.\n-2ห้องนอน 1ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้3ตัว\n-ห้องโถงใหญ่\n-มีโรงจอดรถยนต์\n-พื้นที่23ตารางวา\n.\n#ขายบ้านสมุย #บ้านสมุย #ขายที่ดินสมุย\n#ทาวเฮาส์สมุย #ขายทาวเฮาส์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90803,7 +90806,7 @@
     "description": "ขายบ้านพร้อมที่ดิน\nเกาะสมุย\nราคา 15 ล้านบาท\n.\nขายบ้านพร้อมที่ดินบน\nเกาะสมุย\n ทำเลทองใจกลางเมือง\nเกาะสมุย\n มีวิวภูเขา สระน้ำส่วนตัว \nเงียบสงบ เดินทางสะดวก ใกล้แหล่งท่องเที่ยว ใกล้แหล่งช็อปปิ้ง\nรายละเอียดทรัพย์สิน:\nราคา: 15 ล้านบาท (สิบห้าล้านบาท)\nประเภทบ้าน: บ้านพร้อมที่ดิน 3 หลัง\n- หลังใหญ่ 1 หลัง: พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n- หลังเล็ก 2 หลัง: เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n- ขนาดที่ดิน: 2 งาน 1.7 ตารางวา (พื้นที่กว้างขวางสามารถใช้ประโยชน์ได้หลากหลาย)\n- สิ่งอำนวยความสะดวก: สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและความสะดวกสบายในวันพักผ่อน\n-7ห้องนอน 5 ห้องน้ำ (รวมทั้งหมด)\n.\nเหมาะสำหรับ:\n- ครอบครัวที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่กว้างขวาง\n- นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n- ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและสิ่งอำนวยความสะดวก\nทำไมต้องเลือกบ้านหลังนี้?\n- บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n- สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n- พื้นที่กว้างขวาง สะดวกสบาย\n- ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ และแหล่งท่องเที่ยว\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาทีเท่านั้น!!\n-เซนทรัลสมุย\n-มหาลัยนานาชาติการท่องเที่ยวสมุย\n-โลตัสสมุย\n-ชายหาดเฉวง\n-บิ๊กซีสมุย\n-โรงพยาบาลบ้านดอนอินเตอร์สมุย\n.\n**สนใจสอบถาม:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n.\n#บ้านพร้อมที่ดินสมุย #บ้านสวยสมุย #ที่ดินพร้อมสิ่งปลูกสร้างสมุย\n#ขายบ้านสมุย #ทำเลทองสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -90931,7 +90934,7 @@
     "description": "ขายด่วน บ้านทำเลติดถนน ใกล้ชายหาด เดินทางสะดวก\n2ชั้นครึ่ง พื้นที่กว้างขวาง เหมาะสำหรับอยู่อาศัยหรือทำธุรกิจก็ดี\nตำบลลิปะน้อย อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านใหญ่ทำเลติดถนน ใกล้ชายหาด เดินทางสะดวก\nพื้นที่กว้าง เหมาะสำหรับอยู่อาศัยหรือสำนักงานก็ได้\nหรือประกอบธุรกิจค้าขายก็ดี\n.\n-2ห้องนอน 2ห้องน้ำ\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง10-15นาทีเท่านั้น!!\n-ชายหาดลิปะน้อย\n -สำนักงานขนส่งสมุย\n-โรงเรียน\nเกาะสมุย\n-ท่าเรือราชาเฟอร์รี่\nเกาะสมุย\n-7-Eleven\n-ค้าไม้สมุย\n-ฮอนด้าสมุย\n-โรงพยาบาล\nเกาะสมุย\n.\nเนื้อที่ทั้งหมด 15.7ตารางวา\n.\nราคาขาย 2,900,000\n.\nสนใจนัดชมบ้าน โทรเลย 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n.\n#ขายบ้านสมุย #บ้านใกล้หาด #ลงทุนสมุย\n#ทาวน์เฮ้าส์สมุย #อาคารพาณิชย์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91112,7 +91115,7 @@
     "description": "ขายด่วน บ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวก ใกล้หาดแม่น้ำ ใกล้เซเว่น\nพื้นที่ใช้สอยครบครัน เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่า\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น!\n-โรงเรียนอุ่นรัก\nเกาะสมุย\n-หาดแม่น้ำ\n-เซเว่น\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีปราษฏร์พิทยา\n-ตลาดสดแม่น้ำ\n.\n-2ห้องนอน 1ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้3ตัว\n-ห้องโถงใหญ่\n-มีโรงจอดรถยนต์\n-พื้นที่23ตารางวา\n.\n#ขายบ้านสมุย #บ้านสมุย #ขายที่ดินสมุย\n#ทาวเฮาส์สมุย #ขายทาวเฮาส์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91167,7 +91170,7 @@
     "description": "ขายด่วนบ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nขายด่วน บ้านทำเลดี เดินทางสะดวกสบาย ติดแหล่งชุมชน \nใกล้หาดแม่น้ำ ใกล้เซเว่น พื้นที่ใช้สอยในบ้านครบครัน มีเฟอร์นิเจอร์ให้\nเหมาะสำหรับอยู่เองหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่า\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาทีเท่านั้น!!\n-โรงเรียนอุ่นรักษ์\nเกาะสมุย\n-หาดแม่น้ำสมุย\n-เซเว่น และร้านค้าใกล้เคียงต่างๆ\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีราษฎร์พิทยา\n-ตลาดสดแม่น้ำ\n.\nรายละเอียดบ้าน\n-2ห้องนอน 1 ห้องน้ำ\n-มีพื้นที่สำหรับซักผ้า\n-น้ำไฟหลวง\n-แอร์มีให้ 3 ตัว\n-ห้องโถงขนาดใหญ่ 1\n-มีโรงจอดรถยนต์ \n-พื้นที่ 23 ตารางวา\n.\n#ขายบ้านแม่น้ำสมุย #ขายบ้านสมุย #ขายที่ดิน\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ลงทุนสมุย\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91290,7 +91293,7 @@
     "description": "ขายบ้านพร้อมที่ดิน\nเกาะสมุย\nราคา 15 ล้านบาท\n.\nขายบ้านพร้อมที่ดินบน\nเกาะสมุย\n ทำเลทองใจกลางเมือง\nเกาะสมุย\n มีวิวภูเขา สระน้ำส่วนตัว \nเงียบสงบ เดินทางสะดวก ใกล้แหล่งท่องเที่ยว ใกล้แหล่งช็อปปิ้ง\nรายละเอียดทรัพย์สิน:\nราคา: 15 ล้านบาท (สิบห้าล้านบาท)\nประเภทบ้าน: บ้านพร้อมที่ดิน 3 หลัง\n- หลังใหญ่ 1 หลัง: พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n- หลังเล็ก 2 หลัง: เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n- ขนาดที่ดิน: 2 งาน 1.7 ตารางวา (พื้นที่กว้างขวางสามารถใช้ประโยชน์ได้หลากหลาย)\n- สิ่งอำนวยความสะดวก: สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและความสะดวกสบายในวันพักผ่อน\n-7ห้องนอน 5 ห้องน้ำ (รวมทั้งหมด)\n.\nเหมาะสำหรับ:\n- ครอบครัวที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่กว้างขวาง\n- นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n- ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและสิ่งอำนวยความสะดวก\nทำไมต้องเลือกบ้านหลังนี้?\n- บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n- สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n- พื้นที่กว้างขวาง สะดวกสบาย\n- ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ และแหล่งท่องเที่ยว\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาทีเท่านั้น!!\n-เซนทรัลสมุย\n-มหาลัยนานาชาติการท่องเที่ยวสมุย\n-โลตัสสมุย\n-ชายหาดเฉวง\n-บิ๊กซีสมุย\n-โรงพยาบาลบ้านดอนอินเตอร์สมุย\n.\n**สนใจสอบถาม:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n.\n#บ้านพร้อมที่ดินสมุย #บ้านสวยสมุย #ที่ดินพร้อมสิ่งปลูกสร้างสมุย\n#ขายบ้านสมุย #ทำเลทองสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91418,7 +91421,7 @@
     "description": "ขายด่วน บ้านทำเลติดถนน ใกล้ชายหาด เดินทางสะดวก\n2ชั้นครึ่ง พื้นที่กว้างขวาง เหมาะสำหรับอยู่อาศัยหรือทำธุรกิจก็ดี\nตำบลลิปะน้อย อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านใหญ่ทำเลติดถนน ใกล้ชายหาด เดินทางสะดวก\nพื้นที่กว้าง เหมาะสำหรับอยู่อาศัยหรือสำนักงานก็ได้\nหรือประกอบธุรกิจค้าขายก็ดี\n.\n-2ห้องนอน 2ห้องน้ำ\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง10-15นาทีเท่านั้น!!\n-ชายหาดลิปะน้อย\n -สำนักงานขนส่งสมุย\n-โรงเรียน\nเกาะสมุย\n-ท่าเรือราชาเฟอร์รี่\nเกาะสมุย\n-7-Eleven\n-ค้าไม้สมุย\n-ฮอนด้าสมุย\n-โรงพยาบาล\nเกาะสมุย\n.\nเนื้อที่ทั้งหมด 15.7ตารางวา\n.\nราคาขาย 2,900,000\n.\nสนใจนัดชมบ้าน โทรเลย 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n.\n#ขายบ้านสมุย #บ้านใกล้หาด #ลงทุนสมุย\n#ทาวน์เฮ้าส์สมุย #อาคารพาณิชย์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91601,7 +91604,7 @@
     "description": "ขายด่วน บ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวก ใกล้หาดแม่น้ำ ใกล้เซเว่น\nพื้นที่ใช้สอยครบครัน เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่า\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น!\n-โรงเรียนอุ่นรัก\nเกาะสมุย\n-หาดแม่น้ำ\n-เซเว่น\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีปราษฏร์พิทยา\n-ตลาดสดแม่น้ำ\n.\n-2ห้องนอน 1ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้3ตัว\n-ห้องโถงใหญ่\n-มีโรงจอดรถยนต์\n-พื้นที่23ตารางวา\n.\n#ขายบ้านสมุย #บ้านสมุย #ขายที่ดินสมุย\n#ทาวเฮาส์สมุย #ขายทาวเฮาส์สมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -91661,7 +91664,7 @@
     "description": "ขายด่วนบ้านทำเลดี เดินทางสะดวกสบาย 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยต์ 2 คัน\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวกสบาย ใกล้หาดแม่น้ำ ใกล้เซเว่น \nพื้นที่ใช้สอยเยอะ เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่าทันที\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาที!!\n-ตลาดสดแม่น้ำ\n-โรงเรียนทีปราษฎร์พิทยา\n-โรงแรม W Koh Samui\n-โรงพิมพ์เทพอักษร\n-ร้านสะดวกซื้อ เซเว่น\n-หาดแม่น้ำ \n-โรงเรียนอุ่นรักษ์\n.\nรายละเอียดบ้าน\n-2 ห้องนอน 1 ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้ 3 ตัว\n-ห้องโถงใหญ่ \n-มีที่จอดรถยนต์\n-พื้นที่ขนาด 23 ตาราวา\n.\nสนใจติดต่อเพิ่มเติม✍นัดชม✍\n 082-517-4959 (คุณ มด)\n089-633-1978 (คุณ พัน)\nhttps://line.me/ti/p/J_fLjq54v3\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92032,7 +92035,7 @@
     "description": "ขายบ้านพร้อมที่ดินราคา 15 ล้านบาท วิวภูเขา \nใจกลางสถานที่สัญต่างๆ เดินทางสะดวก\nตำบล บ่อผุด อำเภอ \nเกาะสมุย\n จังหวัด \nสุราษฎร์ธานี\n .\n บ้านทำเลดีใจกลางเมือง แต่ยังให้ฟิลธรรมชาติอยู่\nสระน้ำขนาดใหญ่ พื้นที่วิ่งเล่นสำหรับเด็กๆกว้างขวาง\nเหมาะกับการพักผ่อนและการลงทุนเพื่อปล่อยเช่าก็ได้\n.\nรายละเอียดทรัพย์สิน\n-ราคา 15 ล้านบาท\n-บ้านพร้อมที่ดิน 3 หลัง\n-บ้านหลังใหญ่ 1 หลัง พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n-บ้านหลังเล็ก 2 หลัง เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n-ขนาดที่ดิน 2 งาน 1.7 ตารางวา \n(พื้นที่กว้างขวางสามารถใช้ได้หลากหลาย) \n-สิ่งอำนวยความสะดวก:สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและ\nความสะดวกสบายในวันพักผ่อน\n-ทำเลที่ตั้ง:ทำเลที่เข้าถึงได้ง่าย สะดวกสบาย ตอบโจทย์ทุกไลฟ์สไตล์\n.\nเหมาะสำหรับ:\n-ครอบครัวใหญ่ที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่ที่กว้างขวาง\n-นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n-ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและ\nสิ่งอำนวยความสะดวกครบครัน\n.\nทำไมบ้านหลังนี้ถึงน่าซื้อ\n-บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n-สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n-พื้นที่กว้างขวาง สะดวกสบาย ไม่อึดอัด\n-ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ \nและสถานที่ท่องเที่ยวกับแหล่งช็อปปิ้งมากมาย\n.\nหากคุณกำลังมองหาบ้านที่ตอบโจทย์ความต้องการของคุณและครอบครัว\nพร้อมโอกาสในการลงทุนที่มั่นคง บ้านหลังนี้คือทางเลือกที่ดีที่สุด!! ติดต่อเราเพื่อดูบ้าน\nและสอบถามรายละเอียดเพิ่มเติมได้แล้ววันนี้\n.\n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92092,7 +92095,7 @@
     "description": "ขายด่วนบ้านทำเลดี เดินทางสะดวกสบาย 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยต์ 2 คัน\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวกสบาย ใกล้หาดแม่น้ำ ใกล้เซเว่น \nพื้นที่ใช้สอยเยอะ เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่าทันที\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาที!!\n-ตลาดสดแม่น้ำ\n-โรงเรียนทีปราษฎร์พิทยา\n-โรงแรม W Koh Samui\n-โรงพิมพ์เทพอักษร\n-ร้านสะดวกซื้อ เซเว่น\n-หาดแม่น้ำ \n-โรงเรียนอุ่นรักษ์\n.\nรายละเอียดบ้าน\n-2 ห้องนอน 1 ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้ 3 ตัว\n-ห้องโถงใหญ่ \n-มีที่จอดรถยนต์\n-พื้นที่ขนาด 23 ตาราวา\n.\nสนใจติดต่อเพิ่มเติม✍นัดชม✍\n 082-517-4959 (คุณ มด)\n089-633-1978 (คุณ พัน)\nhttps://line.me/ti/p/J_fLjq54v3\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92217,7 +92220,7 @@
     "description": "ขายบ้านพร้อมที่ดินราคา 15 ล้านบาท วิวภูเขา \nใจกลางสถานที่สัญต่างๆ เดินทางสะดวก\nตำบล บ่อผุด อำเภอ \nเกาะสมุย\n จังหวัด \nสุราษฎร์ธานี\n .\n บ้านทำเลดีใจกลางเมือง แต่ยังให้ฟิลธรรมชาติอยู่\nสระน้ำขนาดใหญ่ พื้นที่วิ่งเล่นสำหรับเด็กๆกว้างขวาง\nเหมาะกับการพักผ่อนและการลงทุนเพื่อปล่อยเช่าก็ได้\n.\nรายละเอียดทรัพย์สิน\n-ราคา 15 ล้านบาท\n-บ้านพร้อมที่ดิน 3 หลัง\n-บ้านหลังใหญ่ 1 หลัง พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n-บ้านหลังเล็ก 2 หลัง เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n-ขนาดที่ดิน 2 งาน 1.7 ตารางวา \n(พื้นที่กว้างขวางสามารถใช้ได้หลากหลาย) \n-สิ่งอำนวยความสะดวก:สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและ\nความสะดวกสบายในวันพักผ่อน\n-ทำเลที่ตั้ง:ทำเลที่เข้าถึงได้ง่าย สะดวกสบาย ตอบโจทย์ทุกไลฟ์สไตล์\n.\nเหมาะสำหรับ:\n-ครอบครัวใหญ่ที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่ที่กว้างขวาง\n-นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n-ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและ\nสิ่งอำนวยความสะดวกครบครัน\n.\nทำไมบ้านหลังนี้ถึงน่าซื้อ\n-บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n-สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n-พื้นที่กว้างขวาง สะดวกสบาย ไม่อึดอัด\n-ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ \nและสถานที่ท่องเที่ยวกับแหล่งช็อปปิ้งมากมาย\n.\nหากคุณกำลังมองหาบ้านที่ตอบโจทย์ความต้องการของคุณและครอบครัว\nพร้อมโอกาสในการลงทุนที่มั่นคง บ้านหลังนี้คือทางเลือกที่ดีที่สุด!! ติดต่อเราเพื่อดูบ้าน\nและสอบถามรายละเอียดเพิ่มเติมได้แล้ววันนี้\n.\n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92277,7 +92280,7 @@
     "description": "ขายด่วนบ้านทำเลดี เดินทางสะดวกสบาย 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยต์ 2 คัน\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวกสบาย ใกล้หาดแม่น้ำ ใกล้เซเว่น \nพื้นที่ใช้สอยเยอะ เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่าทันที\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาที!!\n-ตลาดสดแม่น้ำ\n-โรงเรียนทีปราษฎร์พิทยา\n-โรงแรม W Koh Samui\n-โรงพิมพ์เทพอักษร\n-ร้านสะดวกซื้อ เซเว่น\n-หาดแม่น้ำ \n-โรงเรียนอุ่นรักษ์\n.\nรายละเอียดบ้าน\n-2 ห้องนอน 1 ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้ 3 ตัว\n-ห้องโถงใหญ่ \n-มีที่จอดรถยนต์\n-พื้นที่ขนาด 23 ตาราวา\n.\nสนใจติดต่อเพิ่มเติม✍นัดชม✍\n 082-517-4959 (คุณ มด)\n089-633-1978 (คุณ พัน)\nhttps://line.me/ti/p/J_fLjq54v3\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92401,7 +92404,7 @@
     "description": "**ขายบ้านพร้อมที่ดินสุดหรู วิวภูเขา ใจกลาง\nเกาะสมุย\n*\n.\n**ราคาเพียง 15 ล้านบาท** \nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก \n **จุดเด่นของบ้าน:** \n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง \n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู \n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า \n- ทำเลศักยภาพสูง การันตีความคุ้มค่า \n ตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:** \n-ครอบครัวใหญ่ \n -นักลงทุนปล่อยเช่า \n -ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ \n.\n **สนใจติดต่อด่วน:** 089-633-1978 \n WhatsApp: \nhttps://wa.me/66896331978\n **อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!** \n สนใจ inbox มาคุยได้เลย! \n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92461,7 +92464,7 @@
     "description": "** ขายด่วน! ทาวน์เฮ้าส์ทำเลดี ใกล้หาดแม่น้ำ! **\n.\n **ทาวน์เฮ้าส์ 1 ชั้น** สะดวกทุกการเดินทาง พร้อมที่จอดรถ \n **ตำบลแม่น้ำ, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n**\n.\n**พื้นที่ใช้สอยเยอะ** เหมาะกับการอยู่อาศัยเองหรือปล่อยเช่าได้ทันที! มีเฟอร์นิเจอร์บางส่วนพร้อมใช้งาน \n.\n** สิ่งอำนวยความสะดวกใกล้เคียง**\n- หาดแม่น้ำ\n- เซเว่น\n- ตลาดสดแม่น้ำ\n- โรงเรียนอุ่นรัก\nเกาะสมุย\n- โรงพิมพ์เทพอักษร\n- โรงแรม W Koh Samui\n- โรงเรียนทีปราษฏร์พิทยา\n.\n**รายละเอียดบ้าน**\n- 2 ห้องนอน \n- 1 ห้องน้ำ \n- แอร์ 3 ตัว \n- ห้องโถงใหญ่ \n- พื้นที่ซักผ้า \n- น้ำ-ไฟหลวง \n- มีโรงจอดรถ \n- ขนาดพื้นที่ 23 ตร.ว. \n-ราคาขายอยู่ที่ 2,100,000\n.\n**พลาดไม่ได้! ทาวน์เฮ้าส์ทำเลทอง ราคาดี ใกล้ทุกสิ่งที่คุณต้องการ!** \n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\n#ทาวน์เฮ้าสมุย #ขายทาวน์เฮ้าส์สมุย #ขายที่ดินสมุย #บ้านสมุย #ขายบ้านสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92580,7 +92583,7 @@
     "description": "ขายบ้านพร้อมที่ดินราคา 15 ล้านบาท วิวภูเขา \nใจกลางสถานที่สัญต่างๆ เดินทางสะดวก\nตำบล บ่อผุด อำเภอ \nเกาะสมุย\n จังหวัด \nสุราษฎร์ธานี\n .\n บ้านทำเลดีใจกลางเมือง แต่ยังให้ฟิลธรรมชาติอยู่\nสระน้ำขนาดใหญ่ พื้นที่วิ่งเล่นสำหรับเด็กๆกว้างขวาง\nเหมาะกับการพักผ่อนและการลงทุนเพื่อปล่อยเช่าก็ได้\n.\nรายละเอียดทรัพย์สิน\n-ราคา 15 ล้านบาท\n-บ้านพร้อมที่ดิน 3 หลัง\n-บ้านหลังใหญ่ 1 หลัง พื้นที่ใช้สอยกว้างขวาง ฟังก์ชั่นครบครัน\n-บ้านหลังเล็ก 2 หลัง เหมาะสำหรับครอบครัวขยาย หรือให้เช่า\n-ขนาดที่ดิน 2 งาน 1.7 ตารางวา \n(พื้นที่กว้างขวางสามารถใช้ได้หลากหลาย) \n-สิ่งอำนวยความสะดวก:สระว่ายน้ำส่วนตัว เพื่อความเป็นส่วนตัวและ\nความสะดวกสบายในวันพักผ่อน\n-ทำเลที่ตั้ง:ทำเลที่เข้าถึงได้ง่าย สะดวกสบาย ตอบโจทย์ทุกไลฟ์สไตล์\n.\nเหมาะสำหรับ:\n-ครอบครัวใหญ่ที่ต้องการที่อยู่อาศัยในบรรยากาศสงบ พร้อมพื้นที่ที่กว้างขวาง\n-นักลงทุนที่มองหาทรัพย์สินที่มีศักยภาพในการเพิ่มมูลค่า\n-ผู้ที่ต้องการชีวิตหรูหราในทำเลที่สะดวกสบาย ทั้งการเดินทางและ\nสิ่งอำนวยความสะดวกครบครัน\n.\nทำไมบ้านหลังนี้ถึงน่าซื้อ\n-บ้านที่มีการออกแบบหรูหรา ทันสมัย และฟังก์ชั่นครบครัน\n-สระว่ายน้ำส่วนตัวที่ให้ความเป็นส่วนตัวสูง\n-พื้นที่กว้างขวาง สะดวกสบาย ไม่อึดอัด\n-ทำเลที่ตั้งที่มีมูลค่าตลาดสูง สะดวกต่อการเดินทางสู่ย่านธุรกิจ \nและสถานที่ท่องเที่ยวกับแหล่งช็อปปิ้งมากมาย\n.\nหากคุณกำลังมองหาบ้านที่ตอบโจทย์ความต้องการของคุณและครอบครัว\nพร้อมโอกาสในการลงทุนที่มั่นคง บ้านหลังนี้คือทางเลือกที่ดีที่สุด!! ติดต่อเราเพื่อดูบ้าน\nและสอบถามรายละเอียดเพิ่มเติมได้แล้ววันนี้\n.\n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92640,7 +92643,7 @@
     "description": "ขายด่วนบ้านทำเลดี เดินทางสะดวกสบาย 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยต์ 2 คัน\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวกสบาย ใกล้หาดแม่น้ำ ใกล้เซเว่น \nพื้นที่ใช้สอยเยอะ เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ พร้อมผู้เช่าทันที\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15 นาที!!\n-ตลาดสดแม่น้ำ\n-โรงเรียนทีปราษฎร์พิทยา\n-โรงแรม W Koh Samui\n-โรงพิมพ์เทพอักษร\n-ร้านสะดวกซื้อ เซเว่น\n-หาดแม่น้ำ \n-โรงเรียนอุ่นรักษ์\n.\nรายละเอียดบ้าน\n-2 ห้องนอน 1 ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-แอร์ให้ 3 ตัว\n-ห้องโถงใหญ่ \n-มีที่จอดรถยนต์\n-พื้นที่ขนาด 23 ตาราวา\n.\nสนใจติดต่อเพิ่มเติม✍นัดชม✍\n 082-517-4959 (คุณ มด)\n089-633-1978 (คุณ พัน)\nhttps://line.me/ti/p/J_fLjq54v3\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92765,7 +92768,7 @@
     "description": "**ขายบ้านพร้อมที่ดินสุดหรู วิวภูเขา ใจกลาง\nเกาะสมุย\n*\n.\n**ราคาเพียง 15 ล้านบาท** \nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก \n **จุดเด่นของบ้าน:** \n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง \n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู \n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า \n- ทำเลศักยภาพสูง การันตีความคุ้มค่า \n ตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:** \n-ครอบครัวใหญ่ \n -นักลงทุนปล่อยเช่า \n -ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ \n.\n **สนใจติดต่อด่วน:** 089-633-1978 \n WhatsApp: \nhttps://wa.me/66896331978\n **อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!** \n สนใจ inbox มาคุยได้เลย! \n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92825,7 +92828,7 @@
     "description": "** ขายด่วน! ทาวน์เฮ้าส์ทำเลดี ใกล้หาดแม่น้ำ! **\n.\n **ทาวน์เฮ้าส์ 1 ชั้น** สะดวกทุกการเดินทาง พร้อมที่จอดรถ \n **ตำบลแม่น้ำ, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n**\n.\n**พื้นที่ใช้สอยเยอะ** เหมาะกับการอยู่อาศัยเองหรือปล่อยเช่าได้ทันที! มีเฟอร์นิเจอร์บางส่วนพร้อมใช้งาน \n.\n** สิ่งอำนวยความสะดวกใกล้เคียง**\n- หาดแม่น้ำ\n- เซเว่น\n- ตลาดสดแม่น้ำ\n- โรงเรียนอุ่นรัก\nเกาะสมุย\n- โรงพิมพ์เทพอักษร\n- โรงแรม W Koh Samui\n- โรงเรียนทีปราษฏร์พิทยา\n.\n**รายละเอียดบ้าน**\n- 2 ห้องนอน \n- 1 ห้องน้ำ \n- แอร์ 3 ตัว \n- ห้องโถงใหญ่ \n- พื้นที่ซักผ้า \n- น้ำ-ไฟหลวง \n- มีโรงจอดรถ \n- ขนาดพื้นที่ 23 ตร.ว. \n-ราคาขายอยู่ที่ 2,100,000\n.\n**พลาดไม่ได้! ทาวน์เฮ้าส์ทำเลทอง ราคาดี ใกล้ทุกสิ่งที่คุณต้องการ!** \n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\n#ทาวน์เฮ้าสมุย #ขายทาวน์เฮ้าส์สมุย #ขายที่ดินสมุย #บ้านสมุย #ขายบ้านสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -92944,7 +92947,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nร่มรื่น พร้อมสระว่ายน้ำ พื้นที่เยอะให้ใช้สอย เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับพักผ่อนและลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93196,7 +93199,7 @@
     "description": "**ขายบ้านพร้อมที่ดินสุดหรู วิวภูเขา ใจกลาง\nเกาะสมุย\n*\n.\n**ราคาเพียง 15 ล้านบาท** \nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก \n **จุดเด่นของบ้าน:** \n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง \n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู \n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า \n- ทำเลศักยภาพสูง การันตีความคุ้มค่า \n ตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:** \n-ครอบครัวใหญ่ \n -นักลงทุนปล่อยเช่า \n -ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ \n.\n **สนใจติดต่อด่วน:** 089-633-1978 \n WhatsApp: \nhttps://wa.me/66896331978\n **อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!** \n สนใจ inbox มาคุยได้เลย! \n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93256,7 +93259,7 @@
     "description": "** ขายด่วน! ทาวน์เฮ้าส์ทำเลดี ใกล้หาดแม่น้ำ! **\n.\n **ทาวน์เฮ้าส์ 1 ชั้น** สะดวกทุกการเดินทาง พร้อมที่จอดรถ \n **ตำบลแม่น้ำ, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n**\n.\n**พื้นที่ใช้สอยเยอะ** เหมาะกับการอยู่อาศัยเองหรือปล่อยเช่าได้ทันที! มีเฟอร์นิเจอร์บางส่วนพร้อมใช้งาน \n.\n** สิ่งอำนวยความสะดวกใกล้เคียง**\n- หาดแม่น้ำ\n- เซเว่น\n- ตลาดสดแม่น้ำ\n- โรงเรียนอุ่นรัก\nเกาะสมุย\n- โรงพิมพ์เทพอักษร\n- โรงแรม W Koh Samui\n- โรงเรียนทีปราษฏร์พิทยา\n.\n**รายละเอียดบ้าน**\n- 2 ห้องนอน \n- 1 ห้องน้ำ \n- แอร์ 3 ตัว \n- ห้องโถงใหญ่ \n- พื้นที่ซักผ้า \n- น้ำ-ไฟหลวง \n- มีโรงจอดรถ \n- ขนาดพื้นที่ 23 ตร.ว. \n-ราคาขายอยู่ที่ 2,100,000\n.\n**พลาดไม่ได้! ทาวน์เฮ้าส์ทำเลทอง ราคาดี ใกล้ทุกสิ่งที่คุณต้องการ!** \n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\n#ทาวน์เฮ้าสมุย #ขายทาวน์เฮ้าส์สมุย #ขายที่ดินสมุย #บ้านสมุย #ขายบ้านสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93492,7 +93495,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nร่มรื่น พร้อมสระว่ายน้ำ พื้นที่เยอะให้ใช้สอย เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับพักผ่อนและลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93743,7 +93746,7 @@
     "description": "** ขายด่วน! ทาวน์เฮ้าส์ทำเลดี ใกล้หาดแม่น้ำ! **\n.\n **ทาวน์เฮ้าส์ 1 ชั้น** สะดวกทุกการเดินทาง พร้อมที่จอดรถ \n **ตำบลแม่น้ำ, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n**\n.\n**พื้นที่ใช้สอยเยอะ** เหมาะกับการอยู่อาศัยเองหรือปล่อยเช่าได้ทันที! มีเฟอร์นิเจอร์บางส่วนพร้อมใช้งาน \n.\n** สิ่งอำนวยความสะดวกใกล้เคียง**\n- หาดแม่น้ำ\n- เซเว่น\n- ตลาดสดแม่น้ำ\n- โรงเรียนอุ่นรัก\nเกาะสมุย\n- โรงพิมพ์เทพอักษร\n- โรงแรม W Koh Samui\n- โรงเรียนทีปราษฏร์พิทยา\n.\n**รายละเอียดบ้าน**\n- 2 ห้องนอน \n- 1 ห้องน้ำ \n- แอร์ 3 ตัว \n- ห้องโถงใหญ่ \n- พื้นที่ซักผ้า \n- น้ำ-ไฟหลวง \n- มีโรงจอดรถ \n- ขนาดพื้นที่ 23 ตร.ว. \n-ราคาขายอยู่ที่ 2,100,000\n.\n**พลาดไม่ได้! ทาวน์เฮ้าส์ทำเลทอง ราคาดี ใกล้ทุกสิ่งที่คุณต้องการ!** \n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\n#ทาวน์เฮ้าสมุย #ขายทาวน์เฮ้าส์สมุย #ขายที่ดินสมุย #บ้านสมุย #ขายบ้านสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93864,7 +93867,7 @@
     "description": "ขายด่วน บ้านทำเลดี เดินทางสะดวก 1 ชั้น\nพื้นที่ใช้สอยเยอะ มีที่จอดรถยนต์\nตำบลแม่น้ำ อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านทำเลดี เดินทางสะดวก ใกล้หาดแม่น้ำ ใกล้เซเว่น\nพื้นที่ใช้สอยครบครัน เฟอร์นิเจอร์บางส่วน เหมาะกับอยู่เอง\nหรือจะปล่อยให้เช่าก็ได้ แถมผู้เช่าให้เลย กำไรสุดๆ\n.\nพิกัดสถานที่ใกล้เคียง สำคัญๆเพียง 10-15นาที!! เท่านั้น!\n-โรงเรียนอุ่นรัก\nเกาะสมุย\n-หาดแม่น้ำ\n-เซเว่น\n-โรงพิมพ์เทพอักษร\n-โรงแรม W Koh Samui\n-โรงเรียนทีปราษฏร์พิทยา\n-ตลาดสดแม่น้ำ\n.\nรายละเอียดตัวบ้าน\n-2ห้องนอน 1ห้องน้ำ\n-มีพื้นที่ซักผ้า\n-น้ำไฟหลวง\n-มีแอร์ให้3ตัว\n-ห้องโถงขนาดใหญ่ เหมาะกับครอบครัว\n-มีโรงจอดรถยนต์\n-พื้นที่23ตารางวา\n.\n สนใจติดต่อสอบถามเพิ่มเติม อินบ็อกซ์มาเลย! \nWhatsApp: \nhttps://wa.me/66896331978\nโทร: 089-633-1978\n.\n#ขายบ้านสมุย #บ้านสมุย #ขายที่ดินสมุย\n#ทาวเฮาส์สมุย #ขายทาวเฮาส์สมุย #บ้านพร้อมที่ดินสมุย\n#ขายบ้านพร้อมที่ดินสมุย #ลงทุนสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -93923,7 +93926,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nร่มรื่น พร้อมสระว่ายน้ำ พื้นที่เยอะให้ใช้สอย เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับพักผ่อนและลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวก\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่า\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -94173,7 +94176,7 @@
     "description": "** ขายด่วน! ทาวน์เฮ้าส์ทำเลดี ใกล้หาดแม่น้ำ! **\n.\n **ทาวน์เฮ้าส์ 1 ชั้น** สะดวกทุกการเดินทาง พร้อมที่จอดรถ \n **ตำบลแม่น้ำ, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n**\n.\n**พื้นที่ใช้สอยเยอะ** เหมาะกับการอยู่อาศัยเองหรือปล่อยเช่าได้ทันที! มีเฟอร์นิเจอร์บางส่วนพร้อมใช้งาน \n.\n** สิ่งอำนวยความสะดวกใกล้เคียง**\n- หาดแม่น้ำ\n- เซเว่น\n- ตลาดสดแม่น้ำ\n- โรงเรียนอุ่นรัก\nเกาะสมุย\n- โรงพิมพ์เทพอักษร\n- โรงแรม W Koh Samui\n- โรงเรียนทีปราษฏร์พิทยา\n.\n**รายละเอียดบ้าน**\n- 2 ห้องนอน \n- 1 ห้องน้ำ \n- แอร์ 3 ตัว \n- ห้องโถงใหญ่ \n- พื้นที่ซักผ้า \n- น้ำ-ไฟหลวง \n- มีโรงจอดรถ \n- ขนาดพื้นที่ 23 ตร.ว. \n-ราคาขายอยู่ที่ 2,100,000\n.\n**พลาดไม่ได้! ทาวน์เฮ้าส์ทำเลทอง ราคาดี ใกล้ทุกสิ่งที่คุณต้องการ!** \n**สนใจโทรด่วน:** 089-633-1978 \nWhatsApp : \nhttps://wa.me/66896331978\n#ทาวน์เฮ้าสมุย #ขายทาวน์เฮ้าส์สมุย #ขายที่ดินสมุย #บ้านสมุย #ขายบ้านสมุย \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -94294,7 +94297,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -94416,7 +94419,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -94667,7 +94670,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -94918,7 +94921,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -95039,7 +95042,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -95290,7 +95293,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -95412,7 +95415,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -95663,7 +95666,7 @@
     "description": "ขายบ้านพร้อมที่ดินสุดหรู มีสระว่ายน้ำ วิวภูเขา ทำเลสวย\nใจกลางเฉวง ตำบลบ่อผุด อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\n.\nบ้านพักตากอากาศ ใจกลางเมือง แต่ยังมีความเงียบสงบ\nบรรยากาศร่มรื่น พร้อมสระว่ายน้ำ พื้นที่ใช้สอยเยอะ เหมาะสำหรับครอบครัวใหญ่\nที่มีลูกๆให้วิ่งเล่น เดินทางสะดวกสบาย เหมาะสำหรับการพักผ่อนและการลงทุน\n.\n**ราคาเพียง 15 ล้านบาท**\n(สิบห้าล้านบาทถ้วน)\n.\nทำเลทอง ใกล้แหล่งท่องเที่ยวและสถานที่สำคัญ เดินทางสะดวกสบาย\n**จุดเด่นของบ้าน:**\n- บ้าน 3 หลัง พร้อมพื้นที่กว้างขวาง\n- สระว่ายน้ำส่วนตัว ฟีลธรรมชาติสุดหรู\n- เหมาะสำหรับพักผ่อนหรือปล่อยเช่าก็รายได้ดี\n- ทำเลศักยภาพสูง การันตีความคุ้มค่า\nตำบลบ่อผุด อำเภอ\nเกาะสมุย\nสุราษฎร์ธานี\n.\n**เหมาะสำหรับ:**\n-ครอบครัวใหญ่\n-นักลงทุนปล่อยเช่า\n-ผู้ที่มองหาชีวิตหรูหราในบรรยากาศธรรมชาติ\n.\n**สนใจติดต่อด่วน:** 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\n**อย่าพลาด! โอกาสเป็นเจ้าของบ้านหรูพร้อมวิวภูเขาและความสะดวกสบายรอบด้าน กำลังรอคุณอยู่!**\nสนใจ inbox มาคุยได้เลย!\n.\n#บ้าน\nเกาะสมุย\n #ขายบ้าน\nเกาะสมุย\n #วิลล่า\nเกาะสมุย\n#อสังหาริมทรัพย์\nเกาะสมุย\n #ขายที่ดิน\nเกาะสมุย\n#ลุงทุนบ้านเช่า\nเกาะสมุย\n #บ้านพร้อมที่ดิน\nเกาะสมุย\n#ขายวิลล่า\nเกาะสมุย\nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -97936,7 +97939,7 @@
     "description": "Investment-Ready 2-Storey Semi-Detached Home with Tenant – Bangrak, Koh Samui\nLive or Invest – Earn Rental Income from Day One!\n Property Details:\nType: 2-storey semi-detached house\nLand size: 140 sqm (35 sq. wah)\n2 Bedrooms | 2 Bathrooms\n Spacious living room\n Separated kitchen with dining area\n Private workspace/home office\n Gated garden & private parking area\nFully furnished with AC, TV, refrigerator, and all appliances\nRental income: THB 20,000/month\nSelling price: THB 2,950,000\n Estimated ROI: 8.1% annually (based on rental income)\nCurrent tenant lease valid until: 9 June 2026\n Ideal for:\nFamilies seeking a cozy island home\nFirst-time property investors\nDigital nomads or remote workers\n Great Location:\nJust 5 minutes to Bangrak Beach\nNear Rajabhat University, international schools, Central Samui, Chaweng, Choeng Mon, and Bophut beaches\nConcrete road access, government water and electricity, high-speed internet\n Sale Condition:\nTransfer fees split 50/50 between buyer and seller\n For inquiries or private viewing, contact us directly:\nPhone: 089-633-1978\nLine: \nhttps://line.me/ti/p/0iGj9Uhi2g\nWhatsapp: \nhttps://wa.me/66896331978\nWebsite: \nhttps://winnerestate-souththailand.com\nFacebook Page: \nhttps://www.facebook.com/winnerestate.souththailand\n#บ้านสมุย #ขายบ้านสมุย #บ้านพร้อมผู้เช่า #บ้าน\nเกาะสมุย\n #บ้านแฝดสมุย #KohSamuiProperty #SamuiRealEstate #ลงทุนอสังหาสมุย #HouseForSaleSamui #PassiveIncomeThailand #\nเกาะสมุย\nน่าลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -97999,7 +98002,7 @@
     "description": "บ้านแฝด 2 ชั้น พร้อมผู้เช่า เก็บค่าเช่าทันที ใกล้หาดบางรักษ์ \nเกาะสมุย\nคุ้มทั้งอยู่อาศัย และลงทุน! พร้อมผลตอบแทนทันที\n รายละเอียดทรัพย์\nบ้านแฝด 2 ชั้น พื้นที่ 35 ตร.ว.\n2 ห้องนอน | 2 ห้องน้ำ\n ห้องนั่งเล่นรับแขกขนาดใหญ่\n ครัวแยกเป็นสัดส่วน พร้อมมุมรับประทานอาหาร\n มีมุมทำงานในบ้าน\n พื้นที่สวนหน้าบ้าน และลานจอดรถส่วนตัว มีรั้วรอบขอบชิด\nเฟอร์นิเจอร์ครบชุด: แอร์ ทีวี ตู้เย็น เครื่องใช้ไฟฟ้าพร้อมเข้าอยู่\nรายได้ค่าเช่า: 20,000 บาท/เดือน\nราคาขาย: 2,950,000 บาท\n ROI ประมาณ 8.1% ต่อปี\nสัญญาเช่าถึง: 9 มิ.ย. 2569\n เหมาะสำหรับ:\nคนหาบ้านพักอาศัยบนเกาะ\nนักลงทุนปล่อยเช่าระยะยาว\nกลุ่มทำงานออนไลน์หรือครอบครัวเล็ก\n ทำเลศักยภาพสูง\nใกล้หาดบางรักษ์เพียง 5 นาที\nม.ราชภัฏสมุย | ร.ร.นานาชาติ | เซ็นทรัลสมุย | หาดเฉวง | หาดบ่อผุด\nถนนคอนกรีต | น้ำโครงการ | ไฟฟ้าหลวง | อินเทอร์เน็ตครบ\n โอนคนละครึ่ง | ได้บ้าน + ผู้เช่าทันที\n ติดต่อสอบถาม / นัดดูบ้าน:\n โทร: 089-633-1978\n Line: คลิกที่นี่\n Whatsapp: คลิกที่นี่\n Website: \nhttps://winnerestate-souththailand.com\n Facebook Page: Winner Estate South Thailand\n#บ้านสมุย #บ้านเช่าสมุย #ขายบ้านพร้อมผู้เช่า #\nเกาะสมุย\n #บ้านใกล้หาด #KohSamuiProperty #HouseForSaleSamui #SamuiRealEstate #ลงทุนอสังหา #PassiveIncome #บ้านน่าลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -98118,7 +98121,7 @@
     "description": "บ้านพัก 2 ห้องนอน ใกล้ทะเล – หน้าทอน \nเกาะสมุย\nทำเลดี เดินทางสะดวก ใกล้ตลาดและท่าเรือซีทราน\nบ้านพัก 2 ห้องนอน 2 ห้องน้ำ\nเฟอร์นิเจอร์ครบ พร้อมเครื่องปรับอากาศ ห้องครัว และอุปกรณ์ต่างๆ\nสระว่ายน้ำส่วนกลางขนาดใหญ่\nสนามหญ้าและที่จอดรถส่วนกลาง ร่มรื่น เงียบสงบ เหมาะสำหรับพักผ่อนหรือทำงานระยะยาว\nใกล้สถานที่สำคัญ:\nตลาดหน้าทอน\n7-Eleven\nเทศบาล\nที่ว่าการอำเภอสมุย\nท่าเรือซีทราน\nน้ำตกหินลาด / หาดลิปะน้อย / หาดบางมะขาม\nค่าเช่าเริ่มต้นเพียง 25,000 – 29,000 บาท/เดือน\nไม่อนุญาตให้เลี้ยงสัตว์\nพักได้สูงสุด 4 ท่าน\nว่างแล้ววันนี้ พร้อมเข้าอยู่ทันที\nติดต่อสอบถามหรือจอง:\nโทร: 089-633-1978\nLINE: \nhttps://line.me/ti/p/74e4-0550s\nWhatsApp: \nhttps://wa.me/66896331978\nเว็บไซต์: \nhttps://www.winnerestate-souththailand.com\nFacebook Page: \nhttps://www.facebook.com/WinnerEstateSouthThailand\nสนใจฝากขายหรือปล่อยเช่าอสังหาฯ ใน\nเกาะสมุย\nให้ทีม Winner Estate ช่วยดูแล ตั้งราคา และปิดการขาย/เช่าให้แบบมืออาชีพ\n#บ้านพักสมุย #บ้านเช่าสมุย #วิลล่า\nเกาะสมุย\n #บ้านใกล้ทะเล #บ้านพักระยะยาว #WinnerEstate\n- \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [],
    "id": "thaihometown:4902891",
    "price_per_sqwa": null
@@ -98299,7 +98302,7 @@
     "description": "Investment-Ready 2-Storey Semi-Detached Home with Tenant – Bangrak, Koh Samui\nLive or Invest – Earn Rental Income from Day One!\n Property Details:\nType: 2-storey semi-detached house\nLand size: 140 sqm (35 sq. wah)\n2 Bedrooms | 2 Bathrooms\n Spacious living room\n Separated kitchen with dining area\n Private workspace/home office\n Gated garden & private parking area\nFully furnished with AC, TV, refrigerator, and all appliances\nRental income: THB 20,000/month\nSelling price: THB 2,950,000\n Estimated ROI: 8.1% annually (based on rental income)\nCurrent tenant lease valid until: 9 June 2026\n Ideal for:\nFamilies seeking a cozy island home\nFirst-time property investors\nDigital nomads or remote workers\n Great Location:\nJust 5 minutes to Bangrak Beach\nNear Rajabhat University, international schools, Central Samui, Chaweng, Choeng Mon, and Bophut beaches\nConcrete road access, government water and electricity, high-speed internet\n Sale Condition:\nTransfer fees split 50/50 between buyer and seller\n For inquiries or private viewing, contact us directly:\nPhone: 089-633-1978\nLine: \nhttps://line.me/ti/p/0iGj9Uhi2g\nWhatsapp: \nhttps://wa.me/66896331978\nWebsite: \nhttps://winnerestate-souththailand.com\nFacebook Page: \nhttps://www.facebook.com/winnerestate.souththailand\n#บ้านสมุย #ขายบ้านสมุย #บ้านพร้อมผู้เช่า #บ้าน\nเกาะสมุย\n #บ้านแฝดสมุย #KohSamuiProperty #SamuiRealEstate #ลงทุนอสังหาสมุย #HouseForSaleSamui #PassiveIncomeThailand #\nเกาะสมุย\nน่าลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -98362,7 +98365,7 @@
     "description": "บ้านแฝด 2 ชั้น พร้อมผู้เช่า เก็บค่าเช่าทันที ใกล้หาดบางรักษ์ \nเกาะสมุย\nคุ้มทั้งอยู่อาศัย และลงทุน! พร้อมผลตอบแทนทันที\n รายละเอียดทรัพย์\nบ้านแฝด 2 ชั้น พื้นที่ 35 ตร.ว.\n2 ห้องนอน | 2 ห้องน้ำ\n ห้องนั่งเล่นรับแขกขนาดใหญ่\n ครัวแยกเป็นสัดส่วน พร้อมมุมรับประทานอาหาร\n มีมุมทำงานในบ้าน\n พื้นที่สวนหน้าบ้าน และลานจอดรถส่วนตัว มีรั้วรอบขอบชิด\nเฟอร์นิเจอร์ครบชุด: แอร์ ทีวี ตู้เย็น เครื่องใช้ไฟฟ้าพร้อมเข้าอยู่\nรายได้ค่าเช่า: 20,000 บาท/เดือน\nราคาขาย: 2,950,000 บาท\n ROI ประมาณ 8.1% ต่อปี\nสัญญาเช่าถึง: 9 มิ.ย. 2569\n เหมาะสำหรับ:\nคนหาบ้านพักอาศัยบนเกาะ\nนักลงทุนปล่อยเช่าระยะยาว\nกลุ่มทำงานออนไลน์หรือครอบครัวเล็ก\n ทำเลศักยภาพสูง\nใกล้หาดบางรักษ์เพียง 5 นาที\nม.ราชภัฏสมุย | ร.ร.นานาชาติ | เซ็นทรัลสมุย | หาดเฉวง | หาดบ่อผุด\nถนนคอนกรีต | น้ำโครงการ | ไฟฟ้าหลวง | อินเทอร์เน็ตครบ\n โอนคนละครึ่ง | ได้บ้าน + ผู้เช่าทันที\n ติดต่อสอบถาม / นัดดูบ้าน:\n โทร: 089-633-1978\n Line: คลิกที่นี่\n Whatsapp: คลิกที่นี่\n Website: \nhttps://winnerestate-souththailand.com\n Facebook Page: Winner Estate South Thailand\n#บ้านสมุย #บ้านเช่าสมุย #ขายบ้านพร้อมผู้เช่า #\nเกาะสมุย\n #บ้านใกล้หาด #KohSamuiProperty #HouseForSaleSamui #SamuiRealEstate #ลงทุนอสังหา #PassiveIncome #บ้านน่าลงทุน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -98418,7 +98421,7 @@
     "description": "For SALE SP POOL VILLA (NATHON TOWN) 3 Pool Villas, 210 sq.m., 80 sq.wah, Near Nathon Market & Samui Pier\n—--------------------------------------------------\nBrand new single pool villas for sale in SP POOL VILLA (NATHON TOWN) project, prime location in the heart of Nathon, Koh Samui. Each house comes with a private swimming pool, spacious living area, and is close to business \n—--------------------------------------------------\ncenters and tourist attractions.\n Project Highlights: SP POOL VILLA (NATHON TOWN)\n- Prime Location: Close to Nathon Market, only 500 meters from Nathon Pier, near Koh Samui Hospital, government offices, and major tourist attractions.\n- Complete Facilities: Wide project roads, security system, peaceful and private atmosphere—perfect for living or \ninvestment.\n—--------------------------------------------------\n- Modern Design: Single pool villa, modern style, private swimming pool for every house, spacious usable area.\n House Details\n- House A (Ready to move in): 210 sq.m. on 80.5 sq.wah land \n - 3 bedrooms, 2 bathrooms, 1 living room + kitchen \n - Private swimming pool (37 m.) \n - Private parking \n - Price: 5,990,000 Baht\n—--------------------------------------------------\n- House B & C (Built to order, 7 months construction): 210 sq.m. on 79.6 and 79.5 sq.wah land \n - 3 bedrooms, 2 bathrooms, 1 living room + kitchen \n - Private swimming pool \n - Private parking \n - Price: 4,990,000 Baht\n—--------------------------------------------------\n Price & Pay"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -99233,7 +99236,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -99608,7 +99611,7 @@
     "description": "ใหม่! วิลล่าหรูพร้อมสระส่วนตัว – วิวเขา ใกล้หาดละไม \nเกาะสมุย\nราคาเพียง 6.9 ล้านบาท พร้อมเฟอร์นิเจอร์ และของแถมครบทุกชิ้น!\nบ้านเดี่ยวสร้างใหม่ บนที่ดิน 70 ตร.ว. ตั้งอยู่บนเนินเขาเงียบสงบในโซนละไม แค่ 2.1 กม.จากชายหาด\nเหมาะทั้งอยู่อาศัยและลงทุนปล่อยเช่ารายวัน-รายเดือน รายได้ดีตลอดปี\nรายละเอียดบ้าน:\n2 ห้องนอน\n2 ห้องน้ำ\nห้องนั่งเล่นขนาดใหญ่ พร้อมวิวสระว่ายน้ำ\nครัวแยกเป็นสัดส่วน\nห้องเก็บของ\nสระว่ายน้ำส่วนตัว\nสนามหญ้า พื้นที่พักผ่อน รั้วรอบบ้าน เป็นส่วนตัว\nฟรีของแถมทั้งหลัง!\nเฟอร์นิเจอร์ตกแต่งครบทุกชิ้น พร้อมเข้าอยู่ทันที\nไม่ต้องเสียเงินเพิ่มแม้แต่บาทเดียว!\nโฉนดครุฑแดง (น.ส.4จ) ถูกต้องตามกฎหมาย พร้อมโอน\nสนใจนัดชม – ติดต่อเราโดยตรง:\nโทร: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\nLINE: \nhttps://wa.me/66896331978\nFacebook: \nhttps://m.me/Winner.Estate.South.Thailand\nเว็บไซต์: \nhttps://www.winnerestate-souththailand.com\n#บ้านพักสมุย\n#วิลล่าสมุย\n#ขายบ้านสมุย\n#\nเกาะสมุย\n#บ้านพร้อมอยู่\n#บ้านพร้อมสระว่ายน้ำ\n#บ้านวิวเขา\n#ลงทุนอสังหา\n#บ้านพักตากอากาศ\n#บ้านในฝัน \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -99665,7 +99668,7 @@
     "description": "Modern Private Pool Villa for Sale – Near Lamai Beach, Koh Samui\nOnly 6.9 Million THB – Fully Furnished with Free Extras!\nDiscover your dream villa just 2.1 km from Lamai Beach, nestled on a peaceful hillside in the heart of Maret, Koh Samui. Whether you’re looking for a relaxing home or a high-return rental investment — this villa is a rare find.\nProperty Highlights:\n2 Bedrooms\n2 Bathrooms\nSpacious Living Room with Pool View\nFully Equipped Kitchen\nStorage Room\nPrivate Swimming Pool\nLandscaped Garden with Lawn\nFully Fenced for Privacy\nNewly Built – Modern & Stylish\nAll furniture and decorations included – Move in ready!\nLocation:\nJust a short drive to restaurants, shops, and Koh Samui’s famous Lamai Beach.\nOwnership:\nFreehold (Chanote title – Nor Sor 4 Jor) – Clean title ready for transfer.\nContact Us to Schedule a Viewing:\nPhone: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\nLINE: \nhttps://wa.me/66896331978\nFacebook: \nhttps://m.me/Winner.Estate.South.Thailand\nWebsite: \nhttps://www.winnerestate-souththailand.com\nPerfect for personal living or holiday rental income.\nSafe, quiet, and close to everything!\nDon’t miss this amazing opportunity – Call us today!\n#KohSamuiVilla #LamaiBeachProperty #ThailandRealEstate #SamuiPropertyForSale #LuxuryVillaThailand #PrivatePoolVilla #IslandLiving #RetireInThailand #InvestmentProperty #SamuiDreamHome \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -99726,7 +99729,7 @@
     "description": "ประกาศขายวิลล่า 2 ชั้น 4 ห้องนอน พร้อมสระว่ายน้ำส่วนตัว – ทำเลดี ใกล้สนามกีฬา\nเกาะสมุย\nราคาเพียง 8.9 ล้านบาท\nทำเล: ตำบลมะเร็ต อำเภอ\nเกาะสมุย\n จังหวัด\nสุราษฎร์ธานี\nบ้านสวยสร้างใหม่ พร้อมอยู่ อยู่เองก็อบอุ่น ปล่อยเช่าก็สร้างรายได้!\nตกแต่งครบ ฟรีของแถมหลายรายการ บรรยากาศร่มรื่น พร้อมความเป็นส่วนตัวเต็มที่\nรายละเอียดบ้าน:\nพื้นที่ใช้สอย 210 ตร.ม.\nขนาดที่ดิน 53 ตร.วา\n4 ห้องนอน | 3 ห้องน้ำ\nสระว่ายน้ำส่วนตัว ขนาด 3×6 เมตร\nห้องนั่งเล่นขนาดใหญ่ พร้อมโซฟา\nห้องครัว พร้อมโต๊ะรับประทานอาหาร\nระเบียง – เฉลียงพักผ่อน วิวสระว่ายน้ำ\nสนามหญ้า และพื้นที่รอบบ้านร่มรื่น\nแท้งค์น้ำ + ปั๊มน้ำ\nประตูรั้วเปิด-ปิดอัตโนมัติ\nที่จอดรถในบ้าน\nเอกสารสิทธิ์: โฉนด น.ส.4จ. (ครุฑแดง)\nสถานที่ใกล้เคียง:\nสนามกีฬาอำเภอ\nเกาะสมุย\n – 550 เมตร\nSamui Aquarium & Tiger Zoo – 1.4 กม.\nหาดแหลมเส็ด – 2.4 กม.\nหาดบางเก่า – 3.9 กม.\nตลาดหัวถนน – 2.7 กม.\nหินตาหินยาย – 5.3 กม.\nหาดละไม – 7.8 กม.\nสอบถามหรือนัดชมบ้าน/สนใจวิลล่า ติดต่อ\nโทร: 089-633-1978\nLINE: \nhttps://wa.me/66896331978\nWhatsApp: \nhttps://wa.me/66896331978\nFacebook Messenger: \nhttps://m.me/Winner.Estate.South.Thailand\nบ้านหลังนี้เหมาะกับใคร?\nคนที่อยากมีบ้านพักตากอากาศในสมุย\nนักลงทุนที่มองหาอสังหาปล่อยเช่ารายวัน-รายเดือน\nครอบครัวที่มองหาบ้านหลังใหญ่ พร้อมสระว่ายน้ำ\nคนที่อยากใช้ชีวิตสงบ ร่มรื่น แต่เดินทางสะดวก\n#ขายวิลล่าสมุย\n#บ้านพร้อมสระสมุย\n#บ้านพักตากอากาศ\n#วิลล่า\nเกาะสมุย\n#บ้านสำหรับปล่อยเช่า\n#ลงทุนอสังหา\n#บ้านพักครอบครัว\n#บ้านในฝันสมุย\n#บ้านใหม่พร้อมอยู่\n#บ้านใกล้ทะเล \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -99784,7 +99787,7 @@
     "description": "Spacious 4-Bedroom Villa with Private Pool – Maret, Koh Samui\nFor Sale: 8,900,000 THB\nPrime Location near Koh Samui Stadium & South Island Attractions\nLooking for the perfect family home or a high-yield investment on Koh Samui?\nThis brand-new 2-storey villa is fully furnished and move-in ready, located in a peaceful area of Maret, close to major beaches and attractions.\nProperty Features\n4 Bedrooms | 3 Bathrooms\nLiving area: 210 sq.m. | Land size: 53 sq.wah\nPrivate Pool (3x6 meters)\nAdditional Details\nAutomatic Gate | Fully Fenced – Great Privacy\nLarge Living Room + Sofa\nDining Area + Kitchen\nGarden & Lawn Area\nStorage Room | Car Parking\nCovered Terrace with Pool View\nWater Tank + Pump System Included\nChanote Title Deed (Nor Sor 4 Jor) – Secure Freehold Ownership\nComes Fully Furnished – Lots of Free Extras Included!\nNearby Attractions\nKoh Samui District Stadium – 550 m\nSamui Aquarium & Tiger Zoo – 1.4 km\nLaem Set Beach – 2.4 km\nBang Kao Beach – 3.9 km\nHua Thanon Market – 2.7 km\nHin Ta Hin Yai Rocks – 5.3 km\nLamai Beach – 7.8 km\nSchedule a Viewing Today\nCall: 089-633-1978\nWhatsApp: \nhttps://wa.me/66896331978\nFacebook Messenger: \nhttps://m.me/Winner.Estate.South.Thailand\n#KohSamuiVilla\n#SamuiRealEstate\n#ThailandVillaForSale\n#PrivatePoolVilla\n#LuxuryHomeThailand\n#RetireInSamui\n#SamuiInvestmentProperty\n#BuyVillaThailand\n#SamuiBeachLife\n#HouseForSaleSamui \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -100114,7 +100117,7 @@
     "description": "ที่ดินติดถนนหลัก + 7 หน่วยให้เช่า ใกล้หาดบางรัก \nเกาะสมุย\nสร้างรายได้ทั้งปีจากทำเลทองที่มีศักยภาพสูง ใกล้หาดบางรักอันสวยงามของ\nเกาะสมุย\nราคาเสนอขาย: 23 ล้านบาท\nจุดเด่นของทรัพย์สิน:\nพื้นที่ดิน: 2 งาน 28 ตารางวา (912 ตร.ม.)\nด้านหน้า: 13 เมตร | ความลึก: 64 เมตร\nรวมทั้งหมด 7 หน่วย:\n→ 5 บ้านให้เช่า (มีผู้เช่าอยู่เต็ม)\n→ 2 อาคารพาณิชย์พร้อมทำธุรกิจ\nทำเล: ติดถนนสายหลัก 4171 \nเกาะสมุย\nเดินเพียง 200 เมตรถึงหาดบางรัก\nข้อได้เปรียบของทำเล:\nหาดบางรัก - ใกล้เพียง 2 นาที\nสนามบินนานาชาติสมุย - ระยะทางสะดวก\nวัดพระใหญ่, เซ็นทรัลสมุย, ตลาดเชิงมน - อยู่ไม่ไกล\nถนนหนทางสัญจรหนาแน่น เหมาะสำหรับธุรกิจ\nพร้อมสาธารณูปโภคและโซนธุรกิจ\nสนใจดูรายละเอียดหรือต่อรองราคาได้:\nโทร: 089-633-1978\nLine: \nhttps://line.me/ti/p/0iGj9Uhi2g\nWhatsapp: \nhttps://wa.me/66896331978\nเว็บไซต์: \nhttps://winnerestate-souththailand.com/property/land-7-rental-units-near-bangrak-beach-koh-samui/\nFacebook: \nhttps://www.facebook.com/WinnerEstateSouthThailand\n#ที่ดิน\nเกาะสมุย\n #ทำเลทอง #ลงทุนถูก #บ้านให้เช่า #ธุรกิจ\nเกาะสมุย\n #หาดบางรัก #โซนธุรกิจ #ทำเลดี #ต่อรองได้ \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -100173,7 +100176,7 @@
     "description": "Great Opportunity! Prime Main Road Land + 7 Rental Units Near Bangrak Beach, Koh Samui\nGenerate annual income from this prime location with high potential, close to beautiful Bangrak Beach.\nAsking price: 23 million THB\nProperty Highlights:\nLand Area: 2 Ngan 28 Sq.Wah (912 sqm)\nFrontage: 13m | Depth: 64m\nTotal Units: 7\n→ 5 fully occupied rental houses\n→ 2 commercial buildings for business\nLocation: On Route 4171 - Koh Samui's main road\nJust 200m to Bangrak Beach\nLocation Advantages:\nBangrak Beach - 2-minute walk\nSamui International Airport - Convenient access\nBig Buddha Temple, Central Samui, Choeng Mon Market - All nearby\nHigh-traffic main road - Ideal for business\nReady utilities & business zoning\nContact for Viewing/Negotiation:\nPhone: 089-633-1978\nLine: \nhttps://line.me/ti/p/0iGj9Uhi2g\nWhatsapp: \nhttps://wa.me/66896331978\nWebsite: \nhttps://winnerestate-souththailand.com/property/land-7-rental-units-near-bangrak-beach-koh-samui/\nFacebook: \nhttps://www.facebook.com/WinnerEstateSouthThailand\n#KohSamuiLand #PrimeLocation #InvestmentOpportunity #RentalBusiness #BangrakBeach #CommercialProperty #Negotiable \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -101257,7 +101260,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -101381,7 +101384,7 @@
     "coords_basis": "post"
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "price_history": [
     {
      "date": "2026-11-03",
