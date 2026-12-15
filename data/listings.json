@@ -8,28 +8,28 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 12.5,
+    "seconds": 9.5,
     "verified": true
    },
    "gsb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 1.9,
     "verified": true
    },
    "dcash": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 2.8,
+    "seconds": 3.8,
     "verified": true
    },
    "kbank": {
     "status": "ok",
     "fetched": 24,
     "samui": 24,
-    "seconds": 11.2,
+    "seconds": 9.1,
     "verified": true
    },
    "pamco": {
@@ -43,28 +43,28 @@
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 20.0,
+    "seconds": 20.7,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 4.4,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.5,
+    "seconds": 1.4,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 10.2,
+    "seconds": 8.6,
     "verified": true
    },
    "smebank": {
@@ -75,77 +75,77 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 42.6,
+    "seconds": 41.5,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.6,
+    "seconds": 9.9,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 107,
     "samui": 107,
-    "seconds": 11.1,
+    "seconds": 11.0,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 23.7,
+    "seconds": 18.6,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 17.5,
+    "seconds": 14.1,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 3.0,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.0,
+    "seconds": 1.7,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.3,
+    "seconds": 2.6,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 3.4,
+    "seconds": 3.0,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 504,
     "samui": 477,
-    "seconds": 812.0,
+    "seconds": 692.3,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 833,
     "samui": 814,
-    "seconds": 1401.3,
+    "seconds": 1265.6,
     "verified": true
    }
   },
@@ -4430,7 +4430,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261214350047998033"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261215992348511030"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4691,7 +4691,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261214381443450548"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261215023575018154"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4756,7 +4756,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261214351985049044"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261215001949492567"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6189,7 +6189,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 69,
+    "GAScore": 65,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6279,7 +6279,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 384,
+    "GAScore": 352,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6376,7 +6376,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 86,
+    "GAScore": 78,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6473,7 +6473,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 86,
+    "GAScore": 85,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8192,7 +8192,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4222,
+    "productCountView": 4230,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8321,7 +8321,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4058,
+    "productCountView": 4062,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8448,7 +8448,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3005,
+    "productCountView": 3009,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -13198,7 +13198,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -13269,7 +13269,7 @@
     "landdesc": "ตามโฉนด",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -16727,7 +16727,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -16797,7 +16797,7 @@
     "landdesc": "ตามโฉนด",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -16862,7 +16862,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -16932,7 +16932,7 @@
     "landdesc": "ตามโฉนด",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -17135,7 +17135,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -17206,7 +17206,7 @@
     "landdesc": "ตามโฉนด",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -17271,7 +17271,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -17341,7 +17341,7 @@
     "landdesc": "",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -19263,7 +19263,7 @@
     "highlights": [
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 3 2026-12-09 รอขาย",
+     "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 4 2026-12-30 รอขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
@@ -19333,7 +19333,7 @@
     "landdesc": "ตามโฉนด",
     "issale1": "3",
     "issale2": "3",
-    "issale3": "0",
+    "issale3": "3",
     "issale4": "0",
     "issale5": "0",
     "issale6": "0",
@@ -60011,7 +60011,7 @@
     "zone": "ขายธุรกิจ",
     "price_card": "฿ 145,000,000 บาท",
     "tags": "มองเห็นทะเล",
-    "posted": "2026-10-06",
+    "posted": "2026-12-15",
     "description": "ขายวิลล่า 1 ไร่ \nเกาะสมุย\nสุราษฎร์ธานี\nที่ดินพร้อมวิลล่า 1 ไร่\nต.บ่อผุด อ.\nเกาะสมุย\nจ.\nสุราษฎร์ธานี\nห่างจากสนามบิน 30 นาที\nมองเห็นทะเลสวยงามคะ\nราคาขาย 145,000,000 บาท\nสนใจติดต่อ \nกุ้ง 089 490 9922\nถ้าสนใจข้อมูลเพิ่มเติม\nสอบถามกุ้งได้ 24 ช.ม\nเรายินดีร่วมงานกับทีมติดเงินทุนนะคะ\nที่ดินพร้อมวิลล่า 1 ไร่\nต.บ่อผุด อ.\nเกาะสมุย\nจ.\nสุราษฎร์ธานี\nห่างจากสนามบิน 30 นาที\nมองเห็นทะเลสวยงามคะ\nราคาขาย 145,000,000 บาท\nสนใจติดต่อ \nกุ้ง 089 490 9922\nถ้าสนใจข้อมูลเพิ่มเติม\nสอบถามกุ้งได้ 24 ช.ม\nเรายินดีร่วมงานกับทีมติดเงินทุนนะคะ \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
    },
    "first_seen": "2026-10-14",
