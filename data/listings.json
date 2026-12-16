@@ -8,7 +8,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 7.1,
+    "seconds": 9.6,
     "verified": true
    },
    "gsb": {
@@ -20,8 +20,8 @@
    },
    "dcash": {
     "status": "ok",
-    "fetched": 2,
-    "samui": 2,
+    "fetched": 1,
+    "samui": 1,
     "seconds": 2.8,
     "verified": true
    },
@@ -29,42 +29,42 @@
     "status": "ok",
     "fetched": 24,
     "samui": 24,
-    "seconds": 20.2,
+    "seconds": 9.4,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.2,
+    "seconds": 2.3,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 20.9,
+    "seconds": 21.3,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.8,
+    "seconds": 3.0,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.6,
+    "seconds": 2.7,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 4.7,
+    "seconds": 4.8,
     "verified": true
    },
    "smebank": {
@@ -75,56 +75,56 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 38.5,
+    "seconds": 41.1,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.0,
+    "seconds": 12.0,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 107,
     "samui": 107,
-    "seconds": 10.4,
+    "seconds": 11.3,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 7,
     "samui": 7,
-    "seconds": 22.2,
+    "seconds": 20.7,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 14.1,
+    "seconds": 16.9,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.0,
+    "seconds": 1.9,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.5,
+    "seconds": 1.4,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.6,
+    "seconds": 2.7,
     "verified": true
    },
    "baania": {
@@ -138,14 +138,14 @@
     "status": "ok",
     "fetched": 504,
     "samui": 477,
-    "seconds": 705.1,
+    "seconds": 785.2,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
-    "fetched": 833,
-    "samui": 814,
-    "seconds": 1562.8,
+    "fetched": 39,
+    "samui": 39,
+    "seconds": 84.0,
     "verified": true
    }
   },
@@ -4430,7 +4430,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261215992348511030"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261216629237154393"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4691,7 +4691,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261215023575018154"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261216665914764298"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4756,7 +4756,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261215001949492567"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261216636910540234"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6189,7 +6189,7 @@
     "AreaValue": 180.0,
     "UseableArea": 215.0,
     "BuildingAge": 8,
-    "GAScore": 65,
+    "GAScore": 64,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6279,7 +6279,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 352,
+    "GAScore": 326,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6376,7 +6376,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 78,
+    "GAScore": 75,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6473,7 +6473,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 85,
+    "GAScore": 84,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8191,7 +8191,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4235,
+    "productCountView": 4237,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8320,7 +8320,7 @@
     "percentYearFlag": "DOWN",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4066,
+    "productCountView": 4068,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8447,7 +8447,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3014,
+    "productCountView": 3016,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -13863,7 +13863,7 @@
     "https://asset.led.go.th/PPKPicture/2569/06-2569/30/35037j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2026-12-17",
+   "auction_date": "2027-01-07",
    "details": {
     "status": "งดขาย",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
@@ -13879,7 +13879,7 @@
      "นัดที่ 2 2026-10-15 งดขาย",
      "นัดที่ 3 2026-11-05 งดขาย",
      "นัดที่ 4 2026-11-26 งดขาย",
-     "นัดที่ 5 2026-12-17 รอขาย",
+     "นัดที่ 5 2026-12-17 งดขาย",
      "นัดที่ 6 2027-01-07 รอขาย"
     ],
     "gov_price_per_sqwa": "15,000",
@@ -13949,7 +13949,7 @@
     "issale2": "10",
     "issale3": "10",
     "issale4": "10",
-    "issale5": "0",
+    "issale5": "10",
     "issale6": "0",
     "issale7": "0",
     "issale8": "0",
@@ -19657,9 +19657,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/56515j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2026-12-24",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "งดขาย",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 1,867,200 บาท"
@@ -19668,19 +19668,19 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "การจำนองติดไป · มัดจำ 50000 บาท · โจทก์ นายอูเว่อ ไฟร์เออร์ (MR.UWE FREYER)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 งดขาย",
+     "นัดที่ 2 2027-01-14 งดขาย",
+     "นัดที่ 3 2027-02-04 งดขาย",
+     "นัดที่ 4 2027-02-25 งดขาย",
+     "นัดที่ 5 2027-03-18 งดขาย",
+     "นัดที่ 6 2027-04-08 งดขาย"
     ],
     "gov_price_per_sqwa": "6,500",
     "zoning": "rural",
     "zoning_draft": "commercial",
     "dist_coast_m": 978,
     "dist_main_road_m": 266,
-    "availability": "available",
+    "availability": "withdrawn",
     "zoning_draft_alt": "rural"
    },
    "raw": {
@@ -19739,12 +19739,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "10",
+    "issale2": "10",
+    "issale3": "10",
+    "issale4": "10",
+    "issale5": "10",
+    "issale6": "10",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "การจำนองติดไป",
@@ -107850,32 +107850,22 @@
    "title": "ขายที่ดินวิวทะเล 180°  พร้อมวิวพระอาทิตย์ตกดิน | อ่างทอง 10 เกาะสมุย\nPanoramic Sea View Land with Stunning Sunset",
    "property_type": "land",
    "price_thb": 6500000.0,
-   "area_sqwa": 394.4,
+   "area_sqwa": 394.5,
    "address": "ต.อ่างทอง อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "อ่างทอง",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.56,
-   "lng": 99.948,
-   "geo_precision": "place",
+   "lat": 9.5235,
+   "lng": 99.947,
+   "geo_precision": "tambon",
    "images": [
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-1.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-2.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-3.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-4.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-5.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-6.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-7.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-8.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-9.jpg"
+    "https://www.thaihometown.com/photo/image_file182/5290874/5290874-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🌅 PANORAMIC SEA VIEW LAND FOR SALE | ANG THONG 10, KOH SAMUI (รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a beautiful plot of land with 180° panoramic sea views and stunning sunset views, ideal for a private residence, luxury pool villa project, or investment.\n📍 Location: Ang Thong Soi 10, Koh Samui\n💰 Sale Price: THB 6,500,000\n🔑 30-Year Long-Term Lease Offer Also Considered\n📜 Chanote ",
      "วิวทะเล",
      "เช่าระยะยาว",
      "ระยะยาว",
@@ -107885,9 +107875,7 @@
      "ตากอากาศ"
     ],
     "verified": "人工核对 2026-10-14（high）：ขายที่ดินวิวทะเล 180° ... ขนาด 1,577.6 ตร.ม. (0-3-94.4 ไร่) (ptype Land)",
-    "place": "บางมะขาม",
     "frontage": [
-     "main_road",
      "road"
     ],
     "availability": "available"
@@ -107898,7 +107886,7 @@
     "price_card": "฿ 6,500,000 บาท",
     "tags": "วิวทะเล, เช่าระยะยาว, ระยะยาว, ติดถนน, ติดถนนสาธารณะ, สนามบิน, ตากอากาศ",
     "posted": "2026-12-05",
-    "description": "🌅 PANORAMIC SEA VIEW LAND FOR SALE | ANG THONG 10, KOH SAMUI (รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a beautiful plot of land with 180° panoramic sea views and stunning sunset views, ideal for a private residence, luxury pool villa project, or investment.\n📍 Location: Ang Thong Soi 10, Koh Samui\n💰 Sale Price: THB 6,500,000\n🔑 30-Year Long-Term Lease Offer Also Considered\n📜 Chanote Title Deed (Freehold)\n✨ Property Highlights\n• Land size: 1,577.6 sqm (0-3-94.4 Rai)\n• 180° panoramic sea view with beautiful sunsets\n• Ideal for a Private Villa / Pool Villa Development\n• Surrounded by quality villas and a peaceful community\n• Public road access\n• Groundwater well can be drilled\n• Electricity connection available\n📍 Nearby\n🚗 5 min → Ring Road\n🏖️ 5 min → Bang Makham Beach\n⛴️ 9 min → Nathon Deep Sea Port\n🌿 13 min → Hin Lad Waterfall\n🏥 14 min → Koh Samui Hospital\n🛍️ 32 min → Central Samui\n✈️ 35 min → Samui International Airport\n📞 For viewing or more information, please contact Bew:\n☎️ Phone / WhatsApp: +66 63 969 3635\n📱 Line ID: barbqbeauty\nProperty sales & rentals across Koh Samui\nProfessional service from viewing to completion.\n______\n🌅 ขายที่ดินวิวทะเล 180° | อ่างทอง 10 \nเกาะสมุย\nPanoramic Sea View Land with Stunning Sunset\nที่ดินทำเลสวยสำหรับผู้ที่มองหาทรัพย์เพื่อ สร้างบ้านพักตากอากาศ พูลวิลล่า หรือการลงทุน พร้อมวิวทะเลแบบพาโนรามา 180° และชมพระอาทิตย์ตกได้ทุกวัน 🌊☀️\n📍 ทำเล: ซอยอ่างทอง 10, \nเกาะสมุย\n💰 ราคาขาย: 6,500,000 บาท\n🔑 เปิดรับข้อเสนอเช่าระยะยาว 30 ปี\n📜 โฉนดที่ด"
+    "description": ""
    },
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-16",
@@ -107913,7 +107901,7 @@
     }
    ],
    "id": "thaihometown:5290874",
-   "price_per_sqwa": 16480.730223123734
+   "price_per_sqwa": 16476.5525982256
   },
   {
    "source": "thaihometown",
@@ -108046,10 +108034,10 @@
    "source": "thaihometown",
    "source_id": "5290890",
    "url": "https://www.thaihometown.com/ที่ดินเกาะสมุยสุราษฎร์ธานี-land-5290890",
-   "title": "180° Sea View Land in Plai Laem, Koh Samui",
+   "title": "For Sale | 180° Sea View Land in Plai Laem, Koh Samui",
    "property_type": "land",
    "price_thb": 35000000.0,
-   "area_sqwa": 552.4,
+   "area_sqwa": 552.5,
    "address": "อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "บ่อผุด",
    "amphoe": "เกาะสมุย",
@@ -108058,21 +108046,13 @@
    "lng": 100.075,
    "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-1.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-2.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-3.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-4.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-5.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-6.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-7.jpg"
+    "https://www.thaihometown.com/photo/image_file182/5290890/5290890-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "For Sale | 180° Sea View Land in Plai Laem, Koh Samui 🌊(รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a premium sea view land plot in Plai Laem Soi 7, surrounded by luxury villas and offering spectacular 180° panoramic sea views. Peaceful and private, yet conveniently located close to the airport, popular restaurants, and all essential amenities.\n📍 Plai Laem Soi 7, Koh Samui\n📐 Land Size",
      "วิวทะเล",
      "แปลงใหญ่",
      "ใกล้สนามบิน",
@@ -108083,9 +108063,6 @@
     ],
     "verified": "人工核对 2026-10-14（high）：Plai Laem Soi 7, Koh Samui / ปลายแหลม ซอย 7, เกาะสมุย",
     "place": "ปลายแหลม",
-    "frontage": [
-     "road"
-    ],
     "availability": "available"
    },
    "raw": {
@@ -108094,7 +108071,7 @@
     "price_card": "฿ 35,000,000 บาท",
     "tags": "วิวทะเล, แปลงใหญ่, ใกล้สนามบิน, สนามบิน, ทะเล, โฉนดครุฑแดง, ถนนล้อมรอบ",
     "posted": "2026-10-13",
-    "description": "For Sale | 180° Sea View Land in Plai Laem, Koh Samui 🌊(รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a premium sea view land plot in Plai Laem Soi 7, surrounded by luxury villas and offering spectacular 180° panoramic sea views. Peaceful and private, yet conveniently located close to the airport, popular restaurants, and all essential amenities.\n📍 Plai Laem Soi 7, Koh Samui\n📐 Land Size: 2,209.6 sqm\n💰 Price: THB 35,000,000\n📄 Freehold Chanote Title\n📌 RE/MAX ID: RO079-73RE\n✨ Highlights\n✔ Stunning 180° sea views\n✔ Large plot with road access on multiple sides\n✔ Public concrete road access\n✔ Government electricity available\n✔ Ideal for a luxury private pool villa or boutique development project\n📞 Contact Bew – RE/MAX Island Real Estate to arrange a private viewing or inquire about this exceptional investment opportunity.\n📱 Tel / WhatsApp: +66 63 969 3635\n💬 Line ID: barbqbeauty\n_________\nขาย | ที่ดินวิวทะเล 180° ปลายแหลม \nเกาะสมุย\n 🌊\nโอกาสครอบครองที่ดินวิวทะเลบนทำเลศักยภาพ ปลายแหลม ซอย 7 รายล้อมด้วยพูลวิลล่าหรู พร้อมวิวทะเลแบบ 180° บรรยากาศเงียบสงบ เป็นส่วนตัว แต่เดินทางสะดวก ใกล้สนามบิน ร้านอาหารชื่อดัง และสิ่งอำนวยความสะดวกครบครัน\n📍 ปลายแหลม ซอย 7, \nเกาะสมุย\n📐 ขนาด 2,209.6 ตร.ม. (1-1-52.4 ไร่)\n💰 ราคา 35,000,000 บาท\n📄 โฉนดครุฑแดง (Freehold)\n📌 RE/MAX ID: RO079-73RE\n✨ จุดเด่น\n✔ วิวทะเล 180° สวยโดดเด่น\n✔ ที่ดินแปลงใหญ่ มีถนนล้อมรอบ\n✔ ถนนคอนกรีตสาธารณะ รถเข้าได้สะดวก\n✔ ไฟฟ้าภาครัฐพร้อมใช้งาน\n✔ เหมาะสำหรับสร้างพูลวิลล่าสุดหรู หรือโครงการเพื่อการลงทุน\n📞 สนใจนัดชมทรัพย์ สอบถา"
+    "description": ""
    },
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-16",
@@ -108105,7 +108082,7 @@
     }
    ],
    "id": "thaihometown:5290890",
-   "price_per_sqwa": 63359.884141926144
+   "price_per_sqwa": 63348.41628959276
   },
   {
    "source": "thaihometown",
@@ -108114,27 +108091,22 @@
    "title": "🌿 ขายที่ดินแปลงสวย | แม่น้ำ ซอย 1 , เกาะสมุย,ทำเลศักยภาพ | ติดถนนสาธารณะ 3 ด้าน | โฉนด Freehold",
    "property_type": "land",
    "price_thb": 16500000.0,
-   "area_sqwa": 1189.6,
+   "area_sqwa": 1189.5,
    "address": "ต.แม่น้ำ อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "แม่น้ำ",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.572,
-   "lng": 100.018,
-   "geo_precision": "place",
+   "lat": 9.562,
+   "lng": 99.993,
+   "geo_precision": "tambon",
    "images": [
-    "https://www.thaihometown.com/photo/image_file182/5290921/5290921-1.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290921/5290921-2.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290921/5290921-3.jpg",
-    "https://www.thaihometown.com/photo/image_file182/5290921/5290921-4.jpg"
+    "https://www.thaihometown.com/photo/image_file182/5290921/5290921-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🌿 ขายที่ดินแปลงสวย | แม่น้ำ ซอย 1 , \nเกาะสมุย\n (English below)\n✨ ทำเลศักยภาพ | ติดถนนสาธารณะ 3 ด้าน | โฉนด Freehold\nโอกาสเป็นเจ้าของที่ดินแปลงใหญ่ในทำเลแม่น้ำ ซอย 1 รายล้อมด้วยวิลล่าหรู ร้านอาหาร และสถานที่ท่องเที่ยว เหมาะสำหรับสร้างบ้านพักส่วนตัว พูลวิลล่า พัฒนาโครงการขนาดเล็ก หรือถือครองเพื่อการลงทุนในระยะยาว\n📍 ทำเล: แม่น้ำ ซอย 1 \nเกาะสมุย\n🌳 ขนาดที่ดิน: 2-3-89.6 ไร่ (4,758.4 ตร.ม.)\n💰 ราคาขาย: 16",
      "แปลงสวย",
      "แปลงใหญ่",
      "ระยะยาว",
@@ -108144,7 +108116,6 @@
      "สนามบิน"
     ],
     "verified": "人工核对 2026-10-14（high）：ขายที่ดินแปลงสวย | แม่น้ำ ซอย 1 ... ขนาดที่ดิน: 2-3-89.6 ไร่ (4,758.4 ตร.ม.) (ptype Land)",
-    "place": "หาดแม่น้ำ",
     "frontage": [
      "road"
     ],
@@ -108156,7 +108127,7 @@
     "price_card": "฿ 16,500,000 บาท",
     "tags": "แปลงสวย, แปลงใหญ่, ระยะยาว, ติดถนน, ทรงสี่เหลี่ยม, ติดถนนสาธารณะ, สนามบิน",
     "posted": "2026-11-02",
-    "description": "🌿 ขายที่ดินแปลงสวย | แม่น้ำ ซอย 1 , \nเกาะสมุย\n (English below)\n✨ ทำเลศักยภาพ | ติดถนนสาธารณะ 3 ด้าน | โฉนด Freehold\nโอกาสเป็นเจ้าของที่ดินแปลงใหญ่ในทำเลแม่น้ำ ซอย 1 รายล้อมด้วยวิลล่าหรู ร้านอาหาร และสถานที่ท่องเที่ยว เหมาะสำหรับสร้างบ้านพักส่วนตัว พูลวิลล่า พัฒนาโครงการขนาดเล็ก หรือถือครองเพื่อการลงทุนในระยะยาว\n📍 ทำเล: แม่น้ำ ซอย 1 \nเกาะสมุย\n🌳 ขนาดที่ดิน: 2-3-89.6 ไร่ (4,758.4 ตร.ม.)\n💰 ราคาขาย: 16,500,000 บาท\n📜 กรรมสิทธิ์: โฉนดที่ดิน (Freehold)\n🆔 RE/MAX ID: RO079-82RE\n✨ จุดเด่นของทรัพย์\n• ที่ดินรูปทรงสี่เหลี่ยมสวย ใช้ประโยชน์ได้หลากหลาย\n• ติดถนนสาธารณะถึง 3 ด้าน\n• มีถนนด้านข้างกว้าง 6 เมตร\n• รายล้อมด้วยวิลล่าหรู ร้านอาหาร และสิ่งอำนวยความสะดวก\n• เดินทางเชื่อมต่อไปยังละไมได้สะดวก\n• เหมาะสำหรับสร้างบ้านส่วนตัว พูลวิลล่า หรือพัฒนาโครงการเพื่อการลงทุน\n📍 สถานที่ใกล้เคียง\n✈️ สนามบินสมุย – 30 นาที\n🏝️ Fisherman’s Village – 15 นาที\n🛍️ Central Festival Samui – 30 นาที\n🌊 หาดแม่น้ำ – 10 นาที\n⛴️ ท่าเรือหน้าทอน – 28 นาที\n🔥 ที่ดินแปลงใหญ่ ทำเลดี พร้อมโฉนด เหมาะสำหรับผู้ที่กำลังมองหาโอกาสลงทุนบน\nเกาะสมุย\n📩 ติดต่อบิวเพื่อขอรายละเอียดเพิ่มเติมหรือนัดชมที่ดิน\n📞 WhatsApp / โทร: +66 63 969 3635\n💬 LINE ID: barbqbeauty\n_________\n🌿 LAND FOR SALE | MAE NAM SOI 1, KOH SAMUI\n✨ Prime Location | Public Road Access on 3 Sides | Freehold Title (รายละเอียดภาษาไทยด้านล่างนะคะ)\nA beautiful, generously sized land plot in a desirable area of Mae Nam, surrounded by luxury villas and popular tourist attractions. An excellent opportunity for a private estate, pool villa development, or long-term investment.\n📍 Loca"
+    "description": ""
    },
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-16",
@@ -108167,38 +108138,31 @@
     }
    ],
    "id": "thaihometown:5290921",
-   "price_per_sqwa": 13870.20847343645
+   "price_per_sqwa": 13871.374527112232
   },
   {
    "source": "thaihometown",
    "source_id": "5301422",
    "url": "https://www.thaihometown.com/ที่ดินเกาะสมุยสุราษฎร์ธานี-land-5301422",
-   "title": "ขายที่ดินวิวทะเลแปลงใหญ่ ทำเลหายาก ใกล้ Four Seasons Resort เกาะสมุย , สุราษฎร์ธานี\nRare Sea View Development Land Near Four Seasons Resort, Koh Samui",
+   "title": "ขายที่ดินวิวทะเลแปลงใหญ่ ทำเลหายาก ใกล้ Four Seasons Resort เกาะสมุย , สุราษฎร์ธานี\nRare Sea View Development Land Near Four Seasons Resort...",
    "property_type": "land",
    "price_thb": 180000000.0,
    "area_sqwa": 9569.0,
-   "address": "ต.อ่างทอง อ.เกาะสมุย จ.สุราษฎร์ธานี",
-   "tambon": "อ่างทอง",
+   "address": "อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "tambon": "บ่อผุด",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.5345,
-   "lng": 99.9345,
+   "lat": 9.548,
+   "lng": 100.062,
    "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-6.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5301422/5301422-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🔥 ขายที่ดินวิวทะเลแปลงใหญ่ ทำเลหายาก ใกล้ Four Seasons Resort \nเกาะสมุย\n , \nสุราษฎร์ธานี\n🌴 (English below)\nโอกาสลงทุนบนหนึ่งในทำเลที่ดีที่สุดของ\nเกาะสมุย\n กับที่ดินวิวทะเลขนาดใหญ่ เหมาะสำหรับพัฒนาโครงการพูลวิลล่าหรู รีสอร์ทระดับพรีเมียม หรือถือครองเพื่อการลงทุนระยะยาว\n📍 อ่างทอง \nเกาะสมุย\n📐 ขนาดที่ดิน 38,276 ตร.ม. (23-3-69 ไร่)\n📄 โฉนดครุฑแดง (Freehold)\n💰 ราคาขาย 180,000,000 บาท\n📌 RE/MAX ID: RO079-6",
      "วิวทะเล",
      "แปลงใหญ่",
      "ระยะยาว",
@@ -108207,13 +108171,11 @@
      "หน้ากว้างติดถนน",
      "สนามบิน"
     ],
-    "place": "หน้าทอน",
+    "place": "สนามบินสมุย",
     "frontage": [
-     "main_road",
      "road"
     ],
-    "availability": "available",
-    "duplicate_of": "thaihometown:5266256"
+    "availability": "available"
    },
    "raw": {
     "ptype": "Land",
@@ -108221,7 +108183,7 @@
     "price_card": "฿ 180,000,000 บาท",
     "tags": "วิวทะเล, แปลงใหญ่, ระยะยาว, ติดถนน, หน้ากว้าง, หน้ากว้างติดถนน, สนามบิน",
     "posted": "2026-11-02",
-    "description": "🔥 ขายที่ดินวิวทะเลแปลงใหญ่ ทำเลหายาก ใกล้ Four Seasons Resort \nเกาะสมุย\n , \nสุราษฎร์ธานี\n🌴 (English below)\nโอกาสลงทุนบนหนึ่งในทำเลที่ดีที่สุดของ\nเกาะสมุย\n กับที่ดินวิวทะเลขนาดใหญ่ เหมาะสำหรับพัฒนาโครงการพูลวิลล่าหรู รีสอร์ทระดับพรีเมียม หรือถือครองเพื่อการลงทุนระยะยาว\n📍 อ่างทอง \nเกาะสมุย\n📐 ขนาดที่ดิน 38,276 ตร.ม. (23-3-69 ไร่)\n📄 โฉนดครุฑแดง (Freehold)\n💰 ราคาขาย 180,000,000 บาท\n📌 RE/MAX ID: RO079-60R\n✨ จุดเด่นทรัพย์\n✔ หน้ากว้างติดถนนรอบเกาะประมาณ 200 เมตร\n✔ วิวทะเล บรรยากาศสงบ เป็นส่วนตัว\n✔ ไฟฟ้าภาครัฐเข้าถึง\n✔ ใกล้ Four Seasons Resort และแหล่งท่องเที่ยวชื่อดัง\n✔ พร้อมพัฒนาโครงการได้ทันที\n📍 สถานที่ใกล้เคียง\n• 9 นาที ถึงท่าเรือหน้าทอน\n• 10 นาที ถึงหาดบ้านใต้\n• 30 นาที ถึงเซ็นทรัลสมุย\n• 35 นาที ถึงสนามบินนานาชาติสมุย\n💡 เหมาะสำหรับ\n• โครงการพูลวิลล่าระดับลักชัวรี\n• รีสอร์ทหรือเวลเนสรีทรีต\n• โครงการเพื่อการท่องเที่ยวและการบริการ\n• การลงทุนระยะยาวในทำเลศักยภาพสูง\nที่ดินขนาดใหญ่ในโซนนี้มีจำนวนจำกัด และหาได้ยากขึ้นเรื่อย ๆ นี่คือโอกาสในการครอบครองทรัพย์คุณภาพบนทำเลระดับพรีเมียมของ\nเกาะสมุย\n📞 สนใจสอบถามข้อมูลเพิ่มเติม หรือนัดชมทรัพย์ส่วนตัว\n📱 Tel / WhatsApp: +66 63 969 3635\n💬 Line ID: barbqbeauty\n______\n🔥 Rare Sea View Development Land Near Four Seasons Resort, Koh Samui 🌴\nAn outstanding opportunity to acquire a large sea view land parcel in one of Koh Samui’s most prestigious locations.\nPositioned near Four Seasons Resort, this prime site offers excellent potential for a luxury villa development, boutique resort, or long-term investment project with strong future value.\n📍 Ang Thong, "
+    "description": ""
    },
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
@@ -108241,33 +108203,22 @@
    "title": "PANORAMIC SEA VIEW LAND FOR SALE | ANG THONG 10, KOH SAMUI\nขายที่ดินวิวทะเล 180° | อ่างทอง 10 เกาะสมุย",
    "property_type": "land",
    "price_thb": 6500000.0,
-   "area_sqwa": 394.4,
+   "area_sqwa": 394.5,
    "address": "ต.อ่างทอง อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "อ่างทอง",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.56,
-   "lng": 99.948,
-   "geo_precision": "place",
+   "lat": 9.5235,
+   "lng": 99.947,
+   "geo_precision": "tambon",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-6.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-7.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-8.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-9.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-10.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5301439/5301439-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🌅 PANORAMIC SEA VIEW LAND FOR SALE | ANG THONG 10, KOH SAMUI (รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a beautiful plot of land with 180° panoramic sea views and stunning sunset views, ideal for a private residence, luxury pool villa project, or investment.\n📍 Location: Ang Thong Soi 10, Koh Samui\n💰 Sale Price: THB 6,500,000\n🔑 30-Year Long-Term Lease Offer Also Considered\n📜 Chanote ",
      "วิวทะเล",
      "เช่าระยะยาว",
      "ระยะยาว",
@@ -108276,9 +108227,7 @@
      "สนามบิน",
      "ตากอากาศ"
     ],
-    "place": "บางมะขาม",
     "frontage": [
-     "main_road",
      "road"
     ],
     "availability": "available",
@@ -108290,7 +108239,7 @@
     "price_card": "฿ 6,500,000 บาท",
     "tags": "วิวทะเล, เช่าระยะยาว, ระยะยาว, ติดถนน, ติดถนนสาธารณะ, สนามบิน, ตากอากาศ",
     "posted": "2026-11-02",
-    "description": "🌅 PANORAMIC SEA VIEW LAND FOR SALE | ANG THONG 10, KOH SAMUI (รายละเอียดภาษาไทยด้านล่างนะคะ)\nA rare opportunity to own a beautiful plot of land with 180° panoramic sea views and stunning sunset views, ideal for a private residence, luxury pool villa project, or investment.\n📍 Location: Ang Thong Soi 10, Koh Samui\n💰 Sale Price: THB 6,500,000\n🔑 30-Year Long-Term Lease Offer Also Considered\n📜 Chanote Title Deed (Freehold)\n✨ Property Highlights\n• Land size: 1,577.6 sqm (0-3-94.4 Rai)\n• 180° panoramic sea view with beautiful sunsets\n• Ideal for a Private Villa / Pool Villa Development\n• Surrounded by quality villas and a peaceful community\n• Public road access\n• Groundwater well can be drilled\n• Electricity connection available\n📍 Nearby\n🚗 5 min → Ring Road\n🏖️ 5 min → Bang Makham Beach\n⛴️ 9 min → Nathon Deep Sea Port\n🌿 13 min → Hin Lad Waterfall\n🏥 14 min → Koh Samui Hospital\n🛍️ 32 min → Central Samui\n✈️ 35 min → Samui International Airport\n📞 For viewing or more information, please contact Bew:\n☎️ Phone / WhatsApp: +66 63 969 3635\n📱 Line ID: barbqbeauty\nProperty sales & rentals across Koh Samui\nProfessional service from viewing to completion.\n________\n🌅 ขายที่ดินวิวทะเล 180° | อ่างทอง 10 \nเกาะสมุย\nPanoramic Sea View Land with Stunning Sunset\nที่ดินทำเลสวยสำหรับผู้ที่มองหาทรัพย์เพื่อ สร้างบ้านพักตากอากาศ พูลวิลล่า หรือการลงทุน พร้อมวิวทะเลแบบพาโนรามา 180° และชมพระอาทิตย์ตกได้ทุกวัน 🌊☀️\n📍 ทำเล: ซอยอ่างทอง 10, \nเกาะสมุย\n💰 ราคาขาย: 6,500,000 บาท\n🔑 เปิดรับข้อเสนอเช่าระยะยาว 30 ปี\n📜 โฉนดที"
+    "description": ""
    },
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
@@ -108301,13 +108250,13 @@
     }
    ],
    "id": "thaihometown:5301439",
-   "price_per_sqwa": 16480.730223123734
+   "price_per_sqwa": 16476.5525982256
   },
   {
    "source": "thaihometown",
    "source_id": "5301451",
    "url": "https://www.thaihometown.com/ที่ดินเกาะสมุยสุราษฎร์ธานี-land-5301451",
-   "title": "🔥 ขายที่ดินแปลงสวย ใกล้หาดบางปอเพียง 750 เมตร | สร้างวิลล่า 2 ชั้น มองเห็นวิวทะเล! เกาะสมุย\n🌴 RARE LAND OPPORTUNITY | SEA VIEW POTENTIAL FROM 2ND FLOOR! KOH SAMUI",
+   "title": "🔥 ขายที่ดินแปลงสวย ใกล้หาดบางปอเพียง 750 เมตร | สร้างวิลล่า 2 ชั้น มองเห็นวิวทะเล! เกาะสมุย\n🌴 RARE LAND OPPORTUNITY | SEA V...",
    "property_type": "land",
    "price_thb": 7900000.0,
    "area_sqwa": 500.0,
@@ -108319,19 +108268,13 @@
    "lng": 99.97,
    "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-5.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5301451/5301451-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🔥 ขายที่ดินแปลงสวย ใกล้หาดบางปอเพียง 750 เมตร | สร้างวิลล่า 2 ชั้น มองเห็นวิวทะเล! 🌊🌴(English Details Below)\n💎 ที่ดิน 1 ไร่ 1 งาน | ทำเลศักยภาพ บางปอ \nเกาะสมุย\n | ราคาเพียง 7.9 ล้านบาท!\nที่ดินแปลงสวย รูปทรงสี่เหลี่ยม ทำเลเงียบสงบ ใกล้หาดบางปอเพียง 750 เมตร จุดเด่นคือสามารถสร้างวิลล่า 2 ชั้น เพื่อเปิดรับวิวทะเลจากชั้นบนได้ 🌅\nเหมาะสำหรับสร้างบ้านพักตากอากาศ พูลวิลล่าหรู หรือพัฒนาโครงการขนาดเล็กเพื่อ",
      "วิวทะเล",
      "ใกล้ทะเล",
      "ใกล้ชายหาด",
@@ -108352,7 +108295,7 @@
     "price_card": "฿ 7,900,000 บาท",
     "tags": "วิวทะเล, ใกล้ทะเล, ใกล้ชายหาด, แปลงสวย, ระยะยาว, ติดถนน, หน้ากว้าง",
     "posted": "2026-11-02",
-    "description": "🔥 ขายที่ดินแปลงสวย ใกล้หาดบางปอเพียง 750 เมตร | สร้างวิลล่า 2 ชั้น มองเห็นวิวทะเล! 🌊🌴(English Details Below)\n💎 ที่ดิน 1 ไร่ 1 งาน | ทำเลศักยภาพ บางปอ \nเกาะสมุย\n | ราคาเพียง 7.9 ล้านบาท!\nที่ดินแปลงสวย รูปทรงสี่เหลี่ยม ทำเลเงียบสงบ ใกล้หาดบางปอเพียง 750 เมตร จุดเด่นคือสามารถสร้างวิลล่า 2 ชั้น เพื่อเปิดรับวิวทะเลจากชั้นบนได้ 🌅\nเหมาะสำหรับสร้างบ้านพักตากอากาศ พูลวิลล่าหรู หรือพัฒนาโครงการขนาดเล็กเพื่อการลงทุน\n💰 ราคาขาย 7,900,000 บาท\n📍 บางปอ \nเกาะสมุย\n📐 ขนาดที่ดิน 2,000 ตร.ม. (1-1-0 ไร่)\n📄 โฉนดครุฑแดง (Freehold)\n🔑 RE/MAX ID: RO079-30\n✨ จุดเด่นที่ดิน\n🌊 สร้าง 2 ชั้น เห็นวิวทะเล! – สามารถออกแบบวิลล่า 2 ชั้น พร้อมพื้นที่พักผ่อนหรือระเบียงชั้นบน เพื่อเปิดรับวิวทะเลได้\n🏖️ ใกล้หาดบางปอเพียง 750 เมตร – ขับรถเพียงประมาณ 2 นาทีถึงชายหาด\n📐 ที่ดินรูปทรงสวย – แปลงสี่เหลี่ยม พื้นที่กว้างถึง 2,000 ตร.ม. หน้ากว้างติดถนนประมาณ 40 เมตร เหมาะสำหรับวางผังพัฒนาโครงการ\n🏡 เหมาะสำหรับสร้างพูลวิลล่าหรู – สามารถวางแผนสร้างบ้านพักส่วนตัวพร้อมสระว่ายน้ำ สวน และพื้นที่พักผ่อนได้อย่างลงตัว\n🌴 ทำเลเงียบสงบ เป็นส่วนตัว – รายล้อมด้วยวิลล่าหรู โครงการที่อยู่อาศัย และธรรมชาติร่มรื่น\n🚗 เดินทางสะดวก – มีถนนคอนกรีตเข้าถึง ใกล้ร้านอาหาร คาเฟ่ 7-Eleven และสิ่งอำนวยความสะดวก\n📍 สถานที่ใกล้เคียง\n• หาดบางปอ – 2 นาที\n• ท่าเรือหน้าทอน – 10 นาที\n• โรงพยาบาล\nเกาะสมุย\n – 16 นาที\n• สนามบินสมุย – 28 นาที\n💎 ทำไมที่ดินแปลงนี้จึงน่าสนใจ?\n✔ ที่ดินขนาดใหญ่ 2,000 ตร.ม. ใกล้ชายหาด\n✔ มีศักยภาพสร้างวิลล่า 2 ชั้น เพื่อชมวิวทะเล\n✔ เหมาะสำหรับบ้านพักตากอากาศหรือโครงการพูลวิลล่า\n✔ โฉนดครุฑแดง ถือครองกรรมสิทธิ์แบบ Freehold\n✔ เหมาะสำหรับผู้ที่มอง"
+    "description": ""
    },
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
@@ -108436,10 +108379,10 @@
    "source": "thaihometown",
    "source_id": "5301477",
    "url": "https://www.thaihometown.com/ที่ดินเกาะสมุยสุราษฎร์ธานี-land-5301477",
-   "title": "🔥 PRIME INVESTMENT OPPORTUNITY | 8.45 RAI LAND FOR SALE IN NATHON, KOH SAMUI \nโอกาสลงทุนที่ดินแปลงใหญ่กว่า 8 ไร่ ทำเลศักยภาพ ติดถนนสายหลัก ใกล้ทะเลหน้าทอน เกาะสมุย",
+   "title": "🔥 PRIME INVESTMENT OPPORTUNITY | 8.45 RAI LAND FOR SALE IN NATHON, KOH SAMUI \nโอกาสลงทุนที่ดินแปลงใหญ่กว่า 8 ไร่ ทำเลศักยภาพ ติดถนน...",
    "property_type": "land",
    "price_thb": 85000000.0,
-   "area_sqwa": 3381.6,
+   "area_sqwa": 3381.5,
    "address": "ต.อ่างทอง อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "อ่างทอง",
    "amphoe": "เกาะสมุย",
@@ -108448,20 +108391,13 @@
    "lng": 99.9345,
    "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-6.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5301477/5301477-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "🔥 โอกาสลงทุนที่ดินแปลงใหญ่กว่า 8 ไร่ ทำเลศักยภาพ ติดถนนสายหลัก ใกล้ทะเลหน้าทอน \nเกาะสมุย\n 🌴(English Details Below)\n💎 ที่ดินแปลงใหญ่ | ทางเข้า 20 เมตร | ห่างทะเลเพียง 700 เมตร\n🏗️ โอกาสสำหรับนักลงทุนและผู้พัฒนาโครงการอสังหาริมทรัพย์ (Developer)\nเปิดโอกาสเป็นเจ้าของที่ดินแปลงใหญ่ในทำเลหน้าทอน \nเกาะสมุย\n ตั้งอยู่ติดถนนสายหลักรอบเกาะ เดินทางสะดวก ใกล้ชายหาด ท่าเรือเฟอร์รี่ และแหล่งชุมชน\nเหมาะสำหรับนักล",
      "ใกล้ทะเล",
      "ใกล้ชายหาด",
      "แปลงสวย",
@@ -108472,7 +108408,6 @@
     ],
     "place": "หน้าทอน",
     "frontage": [
-     "main_road",
      "road"
     ],
     "availability": "available"
@@ -108483,7 +108418,7 @@
     "price_card": "฿ 85,000,000 บาท",
     "tags": "ใกล้ทะเล, ใกล้ชายหาด, แปลงสวย, แปลงใหญ่, แหล่งชุมชน, ระยะยาว, ติดถนน",
     "posted": "2026-11-03",
-    "description": "🔥 โอกาสลงทุนที่ดินแปลงใหญ่กว่า 8 ไร่ ทำเลศักยภาพ ติดถนนสายหลัก ใกล้ทะเลหน้าทอน \nเกาะสมุย\n 🌴(English Details Below)\n💎 ที่ดินแปลงใหญ่ | ทางเข้า 20 เมตร | ห่างทะเลเพียง 700 เมตร\n🏗️ โอกาสสำหรับนักลงทุนและผู้พัฒนาโครงการอสังหาริมทรัพย์ (Developer)\nเปิดโอกาสเป็นเจ้าของที่ดินแปลงใหญ่ในทำเลหน้าทอน \nเกาะสมุย\n ตั้งอยู่ติดถนนสายหลักรอบเกาะ เดินทางสะดวก ใกล้ชายหาด ท่าเรือเฟอร์รี่ และแหล่งชุมชน\nเหมาะสำหรับนักลงทุนที่กำลังมองหาที่ดินเพื่อพัฒนาโครงการอสังหาริมทรัพย์ หรือถือครองเพื่อการลงทุนระยะยาว\n💰 ราคาขาย 85,000,000 บาท\n📍 หน้าทอน \nเกาะสมุย\n จ.\nสุราษฎร์ธานี\n🏝️ รายละเอียดที่ดิน\n• เนื้อที่ 8 ไร่ 1 งาน 81.6 ตารางวา (13,526.4 ตร.ม.)\n• เอกสารสิทธิ์โฉนดครุฑแดง (Freehold)\n• ที่ดินแปลงใหญ่ รูปแปลงสวย\n• ติดถนนสายหลักรอบเกาะ\n• ทางเข้าออกกว้าง 20 เมตร\n• ห่างจากชายหาดหน้าทอนเพียง 700 เมตร\n• ใกล้ร้านอาหาร หน่วยงานราชการ และสิ่งอำนวยความสะดวก\n🏗️ ศักยภาพในการพัฒนาโครงการ\nด้วยขนาดที่ดินกว่า 8 ไร่ และทำเลที่เดินทางสะดวก สามารถนำไปพิจารณาวางแผนพัฒนาโครงการได้หลากหลายรูปแบบ เช่น\n✔ โครงการพูลวิลล่าส่วนตัว\n✔ โครงการบ้านจัดสรรหรือหมู่บ้านพักอาศัย\n✔ บูทีครีสอร์ท หรือธุรกิจที่พัก\n✔ โครงการอสังหาริมทรัพย์แบบผสมผสาน\n✔ ซื้อถือครองที่ดินเพื่อการลงทุนระยะยาว\nทั้งนี้ การพัฒนาโครงการขึ้นอยู่กับข้อกำหนดผังเมือง กฎหมายควบคุมอาคาร และการอนุญาตจากหน่วยงานที่เกี่ยวข้อง\n📍 ทำเลและการเดินทาง\n🌊 หาดหน้าทอน – 700 เมตร | ประมาณ 1 นาที\n⛴️ ท่าเรือเฟอร์รี่หน้าทอน – 1.7 กม. | ประมาณ 6 นาที\n✈️ สนามบินสมุย – 23 กม. | ประมาณ 42 นาที\n💎 ทำไมที่ดินแปลงนี้จึงน่าสนใจสำหรับนักลงทุน?\nเพราะการลงทุนในอสังหาริมทรัพย์ไม่ได้พิจารณาเพียงขนาดที่ดิน แต่"
+    "description": ""
    },
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
@@ -108494,7 +108429,7 @@
     }
    ],
    "id": "thaihometown:5301477",
-   "price_per_sqwa": 25136.03028152354
+   "price_per_sqwa": 25136.773621174034
   },
   {
    "source": "thaihometown",
@@ -108572,26 +108507,17 @@
    "tambon": "อ่างทอง",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.56,
-   "lng": 99.948,
-   "geo_precision": "place",
+   "lat": 9.5235,
+   "lng": 99.947,
+   "geo_precision": "tambon",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-6.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-7.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-8.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5301500/5301500-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "ขายที่ดินเปล่า ทำเลเงียบสงบ ใกล้ทะเล \nเกาะสมุย\n 🌴(English below)\nที่ดินบรรยากาศเป็นส่วนตัว เงียบสงบ เหมาะสำหรับการสร้างบ้านพักตากอากาศหรือพูลวิลล่า\nตั้งอยู่ในย่านอ่างทอง ซอย 10–11 \nเกาะสมุย\n เดินทางสะดวก เพียง 2 นาทีจากถนนหลัก\nใกล้หาดบางมะขาม และร้านอาหารชื่อดังริมทะเลหลายแห่ง\n📍 ทำเล: อ่างทอง ซอย 10–11, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n📐 ขนาดที่ดิน:\n • 1-0-34 ไร่\n • 1,736 ตารางเมตร\n • 434 ตารางวา\n📄 เอกสา",
      "ริมทะเล",
      "ใกล้ทะเล",
      "ใกล้หาด",
@@ -108600,9 +108526,7 @@
      "ตากอากาศ",
      "ถนนหลัก"
     ],
-    "place": "บางมะขาม",
     "frontage": [
-     "main_road",
      "beach"
     ],
     "availability": "available"
@@ -108613,7 +108537,7 @@
     "price_card": "฿ 4,500,000 บาท",
     "tags": "ริมทะเล, ใกล้ทะเล, ใกล้หาด, เปล่า, เอกสารสิทธิ์, ตากอากาศ, ถนนหลัก",
     "posted": "2026-11-03",
-    "description": "ขายที่ดินเปล่า ทำเลเงียบสงบ ใกล้ทะเล \nเกาะสมุย\n 🌴(English below)\nที่ดินบรรยากาศเป็นส่วนตัว เงียบสงบ เหมาะสำหรับการสร้างบ้านพักตากอากาศหรือพูลวิลล่า\nตั้งอยู่ในย่านอ่างทอง ซอย 10–11 \nเกาะสมุย\n เดินทางสะดวก เพียง 2 นาทีจากถนนหลัก\nใกล้หาดบางมะขาม และร้านอาหารชื่อดังริมทะเลหลายแห่ง\n📍 ทำเล: อ่างทอง ซอย 10–11, \nเกาะสมุย\n, \nสุราษฎร์ธานี\n📐 ขนาดที่ดิน:\n • 1-0-34 ไร่\n • 1,736 ตารางเมตร\n • 434 ตารางวา\n📄 เอกสารสิทธิ์: โฉนดที่ดิน (Chanote)\n💰 ราคาขาย: 4,500,000 บาท\n🚦 REMAX ID: RO079-1\n🏡 จุดเด่นของทรัพย์\n✔️ ขนาดเหมาะสำหรับพัฒนาวิลล่าหรือบ้านพักอาศัย\n✔️ รายล้อมด้วยโครงการวิลล่าหรู\n✔️ ใกล้หาดบางมะขาม และร้านอาหารริมชายหาดยอดนิยม\n✔️ เข้า-ออกได้ 2 เส้นทาง (ซอยอ่างทอง 10 และ 11)\n✔️ น้ำบาดาล\n✔️ ไฟฟ้าจากการไฟฟ้า\n📞 นัดชมที่ดิน / มองหาทรัพย์อื่น / ฝากขายอสังหาริมทรัพย์\nติดต่อ บิว (Bew) ได้เลยค่ะ\n☎️ โทร: +66 63 969 3635\n📱 WhatsApp: +66 63 969 3635\n💻 Line ID: barbqbeauty\n⸻\nFor Sale: Peaceful Land Near the Beach – Koh Samui 🌴\nFlat land in a quiet and private area, perfect for building a holiday home or private villa.\nLocated in Ang Thong Soi 10–11, Koh Samui — only 2 minutes from the main road and close to Bang Makham Beach and popular beachfront restaurants.\n📍 Location: Ang Thong Soi 10–11, Koh Samui, Surat Thani\n📐 Land Size:\n • 1-0-34 Rai\n • 1,736 sqm\n • 434 sq.w\n📄 Title Deed: Chanote (Freehold)\n💵 Asking Price: 4,500,000 THB\n🚦 REMAX ID: RO079-1\n🏡 Key Features\n✔️ Ideal land size for villa development\n✔️ Surrounded by luxury villas\n✔️ Close to Bang Makham Beach and well-known beachfront restaurants\n✔️ A"
+    "description": ""
    },
    "first_seen": "2026-11-03",
    "last_seen": "2026-12-16",
@@ -108767,20 +108691,17 @@
    "tambon": "ลิปะน้อย",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.50201989,
-   "lng": 99.94232463,
-   "geo_precision": "exact",
+   "lat": 9.51,
+   "lng": 99.933,
+   "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5310755/5310755-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5310755/5310755-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5310755/5310755-3.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5310755/5310755-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "note": "私人/中介挂牌（非银行 NPA） · 坐标取自帖子中的坐标/Google Maps 链接",
+    "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "รหัสทรัพย์ 12785 : ที่ดินเปล่า ใกล้หาดลิปะน้อย *ค่าพิกัด : 9.50201989,99.94232463\nประเภททรัพย์สิน : ที่ดินเปล่า พื้นที่สีชมพู รูปทรงสี่เหลี่ยมจตุรัส หน้ากว้าง 36 เมตร ความยาว 47 เมตร ใกล้หาดลิปะน้อยเพียง 1 กม. เหมาะสำหรับสร้างพื้นที่อยู่อาศัยหรือลงทุนทำที่พักรีสอร์ท คาเฟ่\nเนื้อที่ : 1-3-23 ไร่\nราคาขาย : 5,500,000 บาท.\nจุดอ้างอิง : ใกล้หาดลิปะน้อย      \n** สอบถามเพิ่มเติม **\nคุณกอล์ฟ 064-824-0929 อ",
      "ใกล้หาด",
      "เปล่า",
      "พื้นที่สีชมพู",
@@ -108789,10 +108710,7 @@
      "สี่เหลี่ยมจตุรัส",
      "โซนสีชมพู"
     ],
-    "zoning": "residential_low",
-    "zoning_draft": "residential_low",
-    "dist_coast_m": 828,
-    "dist_main_road_m": 318,
+    "place": "หาดลิปะน้อย",
     "availability": "available",
     "duplicate_of": "meezub:878270"
    },
@@ -108802,8 +108720,7 @@
     "price_card": "฿ 5,500,000 บาท",
     "tags": "ใกล้หาด, เปล่า, พื้นที่สีชมพู, หน้ากว้าง, ทรงสี่เหลี่ยม, สี่เหลี่ยมจตุรัส, โซนสีชมพู",
     "posted": "2026-11-20",
-    "description": "รหัสทรัพย์ 12785 : ที่ดินเปล่า ใกล้หาดลิปะน้อย *ค่าพิกัด : 9.50201989,99.94232463\nประเภททรัพย์สิน : ที่ดินเปล่า พื้นที่สีชมพู รูปทรงสี่เหลี่ยมจตุรัส หน้ากว้าง 36 เมตร ความยาว 47 เมตร ใกล้หาดลิปะน้อยเพียง 1 กม. เหมาะสำหรับสร้างพื้นที่อยู่อาศัยหรือลงทุนทำที่พักรีสอร์ท คาเฟ่\nเนื้อที่ : 1-3-23 ไร่\nราคาขาย : 5,500,000 บาท.\nจุดอ้างอิง : ใกล้หาดลิปะน้อย      \n** สอบถามเพิ่มเติม **\nคุณกอล์ฟ 064-824-0929 ออฟฟิศ  02-057-5424, 091-778-5424\nที่ตั้ง : ถนนหลัก สามแยกทางหลวงหมายเลข 4174 ตำบลลิปะน้อย อำเภอเกาะสมุย จังหวัดสุราษฎร์ธานี\nจุดเด่น/สถานที่ใกล้เคียง \n- Tops daily\n- หาดลิปะน้อย\n- น้ำตกลาดวานร\n- ศูนย์ศิลปวัฒนธรรมดุสิตเทวา\n- กรมหลวงชุมพร\n- สนงขนส่งจังหวัดสุราษฎร์ธานี สาขาอำเภอเกาะสมุย\n- โรงพยาบาลเกาะสมุย\n- ท่าเรือลิปะน้อย(ราชาเฟอรี่)\nการเดินทางเข้า-ออกสะดวกหลายช่องทาง \n- ถนนสามแยกทางหลวงหมายเลข 4174\n- ถนนทวีราษฎร์ภักดี \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
-    "coords_basis": "post"
+    "description": ""
    },
    "first_seen": "2026-11-20",
    "last_seen": "2026-12-16",
@@ -108823,7 +108740,7 @@
    "title": "ที่นี่่ คิดหาด เกาะสมุย - ขายที่ดิน 4 ไร่  1 งาน ติดหาดหัวถถนน ใกล้ละไม",
    "property_type": "land",
    "price_thb": 125000000.0,
-   "area_sqwa": 1700.0,
+   "area_sqwa": 1600.0,
    "address": "ต.มะเร็ต อ.เกาะสมุย จ.สุราษฎร์ธานี",
    "tambon": "มะเร็ต",
    "amphoe": "เกาะสมุย",
@@ -108832,20 +108749,13 @@
    "lng": 100.047,
    "geo_precision": "place",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-6.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5313815/5313815-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
     "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "เอกสารสิทธิ นส 4 ครับ \nเนื้อที่ 4 ไร่ 1 งาน หัวถนน ใกล้หาดละไม\nรูปที่ดินเกือบสีเหลี่ยมผืนผ้า หน้ากว้างติดหาด ราว 50 เมตร\nลึกราว 135-140 เมตร หลังที่ดินกว้างราว 55 เมตร\nราคายกแปลง 125,000,000 บาท ค่าโอนทั้งหมดคนละครึ่ง\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
      "ติดหาด",
      "ใกล้หาด",
      "ยกแปลง",
@@ -108857,7 +108767,8 @@
     "frontage": [
      "beach"
     ],
-    "availability": "available"
+    "availability": "available",
+    "duplicate_of": "teedin108:4134755"
    },
    "raw": {
     "ptype": "Land",
@@ -108865,7 +108776,7 @@
     "price_card": "฿ 125,000,000 บาท",
     "tags": "ติดหาด, ใกล้หาด, ยกแปลง, หน้ากว้าง, เอกสารสิทธิ์, ค่าโอนคนละครึ่ง",
     "posted": "2026-11-28",
-    "description": "เอกสารสิทธิ นส 4 ครับ \nเนื้อที่ 4 ไร่ 1 งาน หัวถนน ใกล้หาดละไม\nรูปที่ดินเกือบสีเหลี่ยมผืนผ้า หน้ากว้างติดหาด ราว 50 เมตร\nลึกราว 135-140 เมตร หลังที่ดินกว้างราว 55 เมตร\nราคายกแปลง 125,000,000 บาท ค่าโอนทั้งหมดคนละครึ่ง\nโทร 0806348400 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾"
+    "description": ""
    },
    "first_seen": "2026-11-29",
    "last_seen": "2026-12-16",
@@ -108876,7 +108787,7 @@
     }
    ],
    "id": "thaihometown:5313815",
-   "price_per_sqwa": 73529.41176470589
+   "price_per_sqwa": 78125.0
   },
   {
    "source": "thaihometown",
@@ -108968,25 +108879,17 @@
    "tambon": "ลิปะน้อย",
    "amphoe": "เกาะสมุย",
    "province": "สุราษฎร์ธานี",
-   "lat": 9.498974,
-   "lng": 99.957755,
-   "geo_precision": "exact",
+   "lat": 9.479,
+   "lng": 99.942,
+   "geo_precision": "tambon",
    "images": [
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-1.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-2.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-3.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-4.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-5.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-6.jpg",
-    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-7.jpg"
+    "https://www.thaihometown.com/photo/image_file183/5317131/5317131-1.jpg"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
-    "deed": "โฉนด",
-    "note": "私人/中介挂牌（非银行 NPA） · 坐标取自帖子中的坐标/Google Maps 链接",
+    "note": "私人/中介挂牌（非银行 NPA）",
     "highlights": [
-     "ขายที่ดินวิวทะเล 6 ไร่ ทางขึ้นเนินเขา ทางเข้าน้ำตก ติดถนนสาธารณะ บรรยากาศดี ทำเลสวย ตำบลลิปะน้อย เกาะสมุย สุราษฎร์ธานี\n.\nข้อมูลเพิ่มเติม\n● ที่ดินวิวทะเล ทางขึ้นเนินเขา ทางเข้าน้ำตก\n● ตำบลลิปะน้อย เกาะสมุย\n● ติดทางถนนสาธารณะ บรรยากาศดี ทำเลสวย\n● ที่เป็นโฉนด พร้อมโอนกรรมสิทธิ์\n.\nใกล้สถานที่ท่องเทียวสำคัญ\n● น้ำตกลาดวานร\n● น้ำตกตานิ่ม\n● หาดลิปะน้อย\n● ตลาดสดศรีฟ้า\n.\nพิกัด : \nhttps://maps.app.goo.gl/9mm",
      "วิวทะเล",
      "โอนกรรมสิทธิ์",
      "ยกแปลง",
@@ -108995,13 +108898,9 @@
      "ติดทางถนนสาธารณะ",
      "ทะเล"
     ],
-    "zoning": "residential_low",
-    "zoning_draft": "rural",
     "frontage": [
      "road"
     ],
-    "dist_coast_m": 2552,
-    "dist_main_road_m": 1089,
     "availability": "available",
     "duplicate_of": "meezub:872186"
    },
@@ -109010,9 +108909,8 @@
     "zone": "ขายที่ดิน",
     "price_card": "฿ 18,000,000 บาท",
     "tags": "วิวทะเล, โอนกรรมสิทธิ์, ยกแปลง, ติดถนน, ติดถนนสาธารณะ, ติดทางถนนสาธารณะ, ทะเล",
-    "posted": "2026-12-11",
-    "description": "ขายที่ดินวิวทะเล 6 ไร่ ทางขึ้นเนินเขา ทางเข้าน้ำตก ติดถนนสาธารณะ บรรยากาศดี ทำเลสวย ตำบลลิปะน้อย เกาะสมุย สุราษฎร์ธานี\n.\nข้อมูลเพิ่มเติม\n● ที่ดินวิวทะเล ทางขึ้นเนินเขา ทางเข้าน้ำตก\n● ตำบลลิปะน้อย เกาะสมุย\n● ติดทางถนนสาธารณะ บรรยากาศดี ทำเลสวย\n● ที่เป็นโฉนด พร้อมโอนกรรมสิทธิ์\n.\nใกล้สถานที่ท่องเทียวสำคัญ\n● น้ำตกลาดวานร\n● น้ำตกตานิ่ม\n● หาดลิปะน้อย\n● ตลาดสดศรีฟ้า\n.\nพิกัด : \nhttps://maps.app.goo.gl/9mmbEq7L7LjPc77a7\n.\nขายไร่ละ 3 ล้านบาท\nรวมยกแปลง 18 ล้านบาท\n.\nติดต่อสอบถาม (คุณโบว์)\nCall : 099-359-4236\nLine : Nubow8910 \nคลิกเปิด\n อ่านรายละเอียดทั้งหมด\n︾",
-    "coords_basis": "post"
+    "posted": "2026-12-16",
+    "description": ""
    },
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-16",

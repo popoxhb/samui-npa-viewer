@@ -1,5 +1,14 @@
 [
 {
+"date": "2026-12-16",
+"id": "led:2147437-56515",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง มะเร็ต (คดี ยชพ.18/2565 ลำดับ 20 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
 "date": "2026-12-12",
 "id": "thaihometown:5066298",
 "source": "thaihometown",
