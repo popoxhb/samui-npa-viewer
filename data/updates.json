@@ -1,6 +1,51 @@
 [
 {
 "date": "2026-12-18",
+"id": "led:2107027-12859",
+"source": "led",
+"title": "ที่ดินว่างเปล่า หน้าเมือง (คดี 529/2553 ลำดับ 16 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "sold"
+},
+{
+"date": "2026-12-18",
+"id": "led:2104772-22474",
+"source": "led",
+"title": "ห้องชุด แม่น้ำ (คดี ผบE.2080/2568 ลำดับ 24 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "sold"
+},
+{
+"date": "2026-12-18",
+"id": "led:2167351-1994",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง อ่างทอง (คดี ผบ.708/2563 ลำดับ 16 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-18",
+"id": "led:2185713-45179",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง ตลิ่งงาม (คดี ผบ.7519/2559 ลำดับ 11 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-18",
+"id": "led:2188316-52810",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง บ่อผุด (คดี ผบE.271/2565 ลำดับ 28 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-18",
 "id": "teedin108:4164556",
 "source": "teedin108",
 "title": "หายากที่สุดบนเกาะสมุย! ที่ดินติดทะเล 24 ไร่ วิว 180 องศา +   หาดส่วนตัว 100 ม. ใกล้ Conrad Samui",
