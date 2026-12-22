@@ -1,6 +1,159 @@
 [
 {
 "date": "2026-12-22",
+"id": "led:2188387-41257",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง บ่อผุด (คดี ผบ.701/2557 ลำดับ 18 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4936128",
+"source": "thaihometown",
+"title": "ขายที่ดินแปลงใหญ่ ใกล้หาดบางรักษ์ พร้อมบ้าน 5 หลัง 2 หลังติดถนนเพื่อทำธุรกิจ ต.บ่อผุด อ.เกาะสมุย จ.สุราษฏร์ฯ",
+"kind": "price",
+"from": 18000000.0,
+"to": 1800000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4851954",
+"source": "thaihometown",
+"title": "ขายที่ดิน  5-3-71.9 ไร่ ติดทะเลเกาะสมุย บ่อผุด ต.แม่น้ำ สุราษฏร์ธานี",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4744713",
+"source": "thaihometown",
+"title": "ขายถูก ที่นี่ 19 ไร่ ติดหาด เกาะสมุย ยาวกว่า 100 เมตร",
+"kind": "price",
+"from": 475000000.0,
+"to": 25000000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4743169",
+"source": "thaihometown",
+"title": "Land for sale on the mountain, Samui 2 Rai municipal area",
+"kind": "price",
+"from": 17186750.0,
+"to": 7000000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4674659",
+"source": "thaihometown",
+"title": "ที่ดิน ที่ดิน ใกล้หาดหน้าทอน เกาะสมุย 1800000 BAHT.  ใหญ่ขนาด 124 sq.wa ใกล้กับ ห่างหาดหน้าทอน 1.5 กม. และท่าเรือซีทรานเฟอร์รี่ ประมาณ 2 กม....",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4637481",
+"source": "thaihometown",
+"title": "พื้นที่ดิน ที่ดิน ใกล้หาดหน้าทอน เกาะสมุย 1800000 THAI BAHT  ขนาด 24 sq.wa 1 งาน 0 Rai ไม่ไกลจาก ห่างหาดหน้าทอน 1.5 กม. และท่าเรือซีทรานเฟอร...",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4593137",
+"source": "thaihometown",
+"title": "ขายที่ดิน เกาะสมุย หาดบางรักษ์ บ่อผุด ขนาด 12 ไร่ 3 งาน 40 ตารางวา",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4579718",
+"source": "thaihometown",
+"title": "พื้นที่ดิน ที่ดิน ใกล้หาดหน้าทอน เกาะสมุย 0 ไร่ 1 ngan 24 SQ.WA  1800000 บาท.   ราคาสุดพิเศษ สุราษฎร์ธานี",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4550026",
+"source": "thaihometown",
+"title": "ขายที่ดินบนเนินเขา (มองเห็นทะเล) ใกล้หาดหน้าทอน เกาะสมุย 0-1-24.4 ไร่ (124.4 ตร.ว.) ราคา 1.8 ล้านบาทเท่านั้น!!!",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4477614",
+"source": "thaihometown",
+"title": "ที่ดินแบ่งขาย พื้นที่สีชมพู เกาะสมุย สุราษฎร์ธานี",
+"kind": "price",
+"from": 15600000.0,
+"to": 1300000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4437129",
+"source": "thaihometown",
+"title": "ที่ดิน ที่ดิน ใกล้หาดหน้าทอน เกาะสมุย 1800000 บาท  ใหญ่ 0 Rai 1 NGAN 24 ตร.ว.   DEALS! ลับ ที่ดินอยู่บนเนินเขา (สร้างบ้านจะมองเห็นทะเล) อยู่...",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4435840",
+"source": "thaihometown",
+"title": "ที่ดิน ที่ดิน ใกล้หาดหน้าทอน เกาะสมุย  พื้นที่ =  0 RAI 1 Ngan 24 ตารางวา 1800000 บาท   ราคาสุดคุ้ม สุราษฎร์ธานี",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4304828",
+"source": "thaihometown",
+"title": "ขายด่วน!! ขายที่ดินวิวทะเล เหมาะสร้างวิลล่าหรู",
+"kind": "price",
+"from": 25506000.000000004,
+"to": 12000000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4650227",
+"source": "thaihometown",
+"title": "ขายด่วน ที่ดินพร้อมบ้านพักตากอากาศเนินเขา วิวทะเล บ้านปลายแหลม เกาะสมุย เหมาะทำ Pool Villa หรือ Boutique hotel  ใกล้สนามบินและเฉวง",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4589015",
+"source": "thaihometown",
+"title": "ขายบ้านเดี่ยว 2 นอน 2น้ำ 95ตร.ว. บ้านเดี่ยวหลังใหญ่ ต.แม่น้ำ ซอย 7ใกล้สนามกล๊อฟสันติบุรี มีพื้นที่ทำสระว่ายน้ำ",
+"kind": "price",
+"from": 3990000.0,
+"to": 399000.0
+},
+{
+"date": "2026-12-22",
+"id": "thaihometown:4372253",
+"source": "thaihometown",
+"title": "Town House With a complete set of furniture Foraville Maenam Project, Koh Samui",
+"kind": "relisted",
+"from": "withdrawn",
+"to": "available"
+},
+{
+"date": "2026-12-22",
 "id": "teedin108:4166576",
 "source": "teedin108",
 "title": "ขายที่ดินติดทะเลแปลงสวย ตลิ่งงาม เกาะสมุย 7 ไร่ 1 งาน 34 ตารางวา  หน้ากว้างติดทะเล 130 เมตร",
