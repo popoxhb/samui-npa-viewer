@@ -1,5 +1,14 @@
 [
 {
+"date": "2026-12-24",
+"id": "led:2179230-15028",
+"source": "led",
+"title": "ที่ดินพร้อมสิ่งปลูกสร้าง ลิปะน้อย (คดี ผบE.696/2568 ลำดับ 26 - 1)",
+"kind": "offmarket",
+"from": "available",
+"to": "withdrawn"
+},
+{
 "date": "2026-12-23",
 "id": "kbank:018812949",
 "source": "kbank",

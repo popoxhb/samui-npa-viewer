@@ -8,60 +8,60 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 7.8,
+    "seconds": 12.3,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "ValueError: gsb: __NEXT_DATA__ missing (site changed?)"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x1083dc550>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 2.8,
+    "seconds": 2.9,
     "verified": true
    },
    "kbank": {
     "status": "ok",
     "fetched": 27,
     "samui": 27,
-    "seconds": 10.2,
+    "seconds": 9.6,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.1,
+    "seconds": 2.0,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 18.1,
+    "seconds": 21.5,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.7,
+    "seconds": 2.6,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 1.4,
+    "seconds": 2.5,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 4.7,
+    "seconds": 5.3,
     "verified": true
    },
    "smebank": {
@@ -72,77 +72,77 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 41.6,
+    "seconds": 41.7,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.0,
+    "seconds": 10.5,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 107,
     "samui": 107,
-    "seconds": 11.0,
+    "seconds": 11.5,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 17.6,
+    "seconds": 15.1,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 16.3,
+    "seconds": 16.4,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 1.9,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.7,
+    "seconds": 1.6,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.1,
+    "seconds": 2.4,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.0,
+    "seconds": 2.1,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 478,
     "samui": 451,
-    "seconds": 657.8,
+    "seconds": 749.4,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 828,
     "samui": 817,
-    "seconds": 1155.7,
+    "seconds": 1204.8,
     "verified": true
    }
   },
@@ -4589,7 +4589,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261223109753965311"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261224740373335523"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4862,7 +4862,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261223141232068303"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261224774841248008"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4931,7 +4931,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261223115434165199"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261224747956387505"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6518,7 +6518,7 @@
     "AreaValue": 419.0,
     "UseableArea": 406.5,
     "BuildingAge": 14,
-    "GAScore": 57,
+    "GAScore": 60,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6705,7 +6705,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 296,
+    "GAScore": 300,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6802,7 +6802,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 102,
+    "GAScore": 103,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6899,7 +6899,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 66,
+    "GAScore": 67,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8616,7 +8616,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4289,
+    "productCountView": 4291,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8748,7 +8748,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4122,
+    "productCountView": 4124,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8878,7 +8878,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3070,
+    "productCountView": 3072,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -24102,9 +24102,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/15028j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2026-12-24",
+   "auction_date": "2027-04-08",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขาย",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 869,904 บาท"
@@ -24113,11 +24113,11 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 50000 บาท · โจทก์ บริษัท บัตรกรุงไทย จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขาย",
+     "นัดที่ 2 2027-01-14 งดขาย",
+     "นัดที่ 3 2027-02-04 งดขาย",
+     "นัดที่ 4 2027-02-25 งดขาย",
+     "นัดที่ 5 2027-03-18 งดขาย",
      "นัดที่ 6 2027-04-08 รอขาย"
     ],
     "gov_price_per_sqwa": "2,000",
@@ -24125,7 +24125,7 @@
     "zoning_draft": "commercial",
     "dist_coast_m": 1211,
     "dist_main_road_m": 105,
-    "availability": "available"
+    "availability": "withdrawn"
    },
    "raw": {
     "str_bid_num": "26 - 1",
@@ -24183,11 +24183,11 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
+    "issale1": "10",
+    "issale2": "10",
+    "issale3": "10",
+    "issale4": "10",
+    "issale5": "10",
     "issale6": "0",
     "issale7": "0",
     "issale8": "0",
