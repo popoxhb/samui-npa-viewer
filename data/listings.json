@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-25",
- "count": 1741,
+ "count": 1743,
  "meta": {
   "last_crawl": "2026-12-25",
   "sources": {
@@ -8,46 +8,46 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 6.7,
+    "seconds": 6.6,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10bf6d450>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10ce25590>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 2.7,
+    "seconds": 2.8,
     "verified": true
    },
    "kbank": {
     "status": "ok",
-    "fetched": 27,
-    "samui": 27,
-    "seconds": 12.9,
+    "fetched": 29,
+    "samui": 29,
+    "seconds": 8.9,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 1.9,
+    "seconds": 1.8,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 21.0,
+    "seconds": 15.9,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.9,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
@@ -61,7 +61,7 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 4.6,
+    "seconds": 4.3,
     "verified": true
    },
    "smebank": {
@@ -72,77 +72,77 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.8,
+    "seconds": 48.6,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.4,
+    "seconds": 10.0,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 115,
     "samui": 115,
-    "seconds": 15.0,
+    "seconds": 11.8,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 17.6,
+    "seconds": 15.0,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 15.3,
+    "seconds": 15.6,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.8,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.5,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.4,
+    "seconds": 2.6,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 1.9,
+    "seconds": 2.5,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 477,
     "samui": 450,
-    "seconds": 693.8,
+    "seconds": 739.0,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
-    "fetched": 226,
-    "samui": 222,
-    "seconds": 356.6,
+    "fetched": 287,
+    "samui": 279,
+    "seconds": 507.0,
     "verified": true
    }
   },
@@ -4589,7 +4589,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261224740373335523"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261225378354652710"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4862,14 +4862,14 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261224774841248008"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261225411399651243"
    ],
    "sale_method": "sale",
    "auction_date": null,
    "details": {
     "deed": "โฉนด 55020",
     "floors": 2.0,
-    "note": "ทรัพย์โปรโมชั่นราคาพิเศษ · ในงาน โครงการทรัพย์ตรงใจ ซื้อทรัพย์แล้วยื่นกู้ได้เลย โดยใช้สินเชื่อสำหรับซื้อทรัพย์ NPA ของธนาคาร อัตราดอกเบี้ย 0% นาน 12 เดือน *เงื่อนไขเป็นไปตามที่ธนาคารกำหนด",
+    "note": "ซื้อทรัพย์แล้วยื่นกู้ได้เลย โดยใช้สินเชื่อสำหรับซื้อทรัพย์ NPA ของธนาคาร อัตราดอกเบี้ย 0% นาน 12 เดือน *เงื่อนไขเป็นไปตามที่ธนาคารกำหนด *เงื่อนไขและโปรโมชั่นนี้ ใช้ได้ในรายการทรัพย์ที่ธนาคารกำหนดเท่านั้น",
     "zoning": "residential_low",
     "zoning_draft": "open_space",
     "dist_coast_m": 1180,
@@ -4882,9 +4882,8 @@
     "title": "ขายบ้านเดี่ยว (บ้านกลางวิลล่า โครงการ7)",
     "location": "ลิปะน้อย, เกาะสมุย, สุราษฎร์ธานี",
     "area": "64.6 ตร.ว.",
-    "badge": "ทรัพย์โปรโมชั่นราคาพิเศษ",
+    "badge": null,
     "type": "บ้านเดี่ยว",
-    "order_no": "638",
     "project": "บ้านกลางวิลล่า โครงการ7",
     "deed": "55020",
     "house_no": "87/23ไม่ติดเลข",
@@ -4894,7 +4893,7 @@
     "amphoe": "เกาะสมุย",
     "province": "สุราษฎร์ธานี",
     "floors": 2.0,
-    "promotion": "ในงาน โครงการทรัพย์ตรงใจ ซื้อทรัพย์แล้วยื่นกู้ได้เลย โดยใช้สินเชื่อสำหรับซื้อทรัพย์ NPA ของธนาคาร อัตราดอกเบี้ย 0% นาน 12 เดือน *เงื่อนไขเป็นไปตามที่ธนาคารกำหนด"
+    "promotion": "ซื้อทรัพย์แล้วยื่นกู้ได้เลย โดยใช้สินเชื่อสำหรับซื้อทรัพย์ NPA ของธนาคาร อัตราดอกเบี้ย 0% นาน 12 เดือน *เงื่อนไขเป็นไปตามที่ธนาคารกำหนด *เงื่อนไขและโปรโมชั่นนี้ ใช้ได้ในรายการทรัพย์ที่ธนาคารกำหนดเท่านั้น"
    },
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-25",
@@ -4931,7 +4930,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261224747956387505"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261225379491239330"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6705,7 +6704,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 300,
+    "GAScore": 301,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6802,7 +6801,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 103,
+    "GAScore": 108,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6899,7 +6898,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 67,
+    "GAScore": 70,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -7013,6 +7012,88 @@
    ],
    "id": "kbank:028818600",
    "price_per_sqwa": 38167.93893129771
+  },
+  {
+   "source": "kbank",
+   "source_id": "031101225",
+   "url": "https://www.kasikornbank.com/th/propertyforsale/detail/031101225.html",
+   "title": "ทาวน์เฮ้าส์ ตลิ่งงาม (03-11-01225)",
+   "property_type": "townhouse",
+   "price_thb": 2160000.0,
+   "area_sqwa": 19.9,
+   "address": "นอกโครงการสุราษฎร์ธานี ต.ตลิ่งงาม อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "tambon": "ตลิ่งงาม",
+   "amphoe": "เกาะสมุย",
+   "province": "สุราษฎร์ธานี",
+   "lat": 9.428969,
+   "lng": 99.942532,
+   "geo_precision": "exact",
+   "images": [
+    "https://pfsapp.kasikornbank.com/pfs-frontend-api/property-images/031101225/IMAGE-PC-01-639076944039643085.jpg"
+   ],
+   "sale_method": "sale",
+   "auction_date": null,
+   "details": {
+    "status": "พร้อมขาย",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "zoning": "rural",
+    "zoning_draft": "rural",
+    "dist_coast_m": 574,
+    "dist_main_road_m": 280,
+    "availability": "available"
+   },
+   "raw": {
+    "AssetInfoTH": null,
+    "AddressNoTH": null,
+    "BuildingTH": null,
+    "FloorTH": null,
+    "VillageTH": "นอกโครงการสุราษฎร์ธานี",
+    "SoiTH": null,
+    "RoadTH": null,
+    "TambonName": "ตลิ่งงาม",
+    "AmphurName": "เกาะสมุย",
+    "ProvinceName": "สุราษฎร์ธานี",
+    "PropertyTypeName": "03 ทาวน์เฮ้าส์",
+    "Bedroom": 3,
+    "Bathroom": 2,
+    "SellPrice": 2160000.0,
+    "PromotionPrice": null,
+    "AdjustPrice": null,
+    "PromotionName": null,
+    "PromotionRemark": null,
+    "PropertyIDFormat": "03-11-01225",
+    "PropertyID": "031101225",
+    "Rai": 0,
+    "Ngan": 0,
+    "SquareArea": 19.9,
+    "Area": "0-0-19.90",
+    "AreaValue": 19.9,
+    "UseableArea": 0.0,
+    "BuildingAge": 0,
+    "GAScore": null,
+    "IsNew": false,
+    "IsHot": false,
+    "PMMaintenanceStatus": "พร้อมขาย",
+    "SourceCode": "11",
+    "SourceImageLogo": "npa-partner_logo-jk.jpg",
+    "SourceSaleType": "Partner",
+    "Latitude": "9.428969",
+    "Longtitude": "99.942532",
+    "AIFlag": false,
+    "IsReserve": false,
+    "IsSoldOut": false
+   },
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price_thb": 2160000.0
+    }
+   ],
+   "id": "kbank:031101225",
+   "price_per_sqwa": 108542.71356783921
   },
   {
    "source": "kbank",
@@ -8013,6 +8094,93 @@
   },
   {
    "source": "kbank",
+   "source_id": "051101527",
+   "url": "https://www.kasikornbank.com/th/propertyforsale/detail/051101527.html",
+   "title": "คอนโดมิเนียม แม่น้ำ (05-11-01527)",
+   "property_type": "condo",
+   "price_thb": 2374288.0,
+   "area_sqwa": null,
+   "address": "อเวนต้า ต.แม่น้ำ อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "tambon": "แม่น้ำ",
+   "amphoe": "เกาะสมุย",
+   "province": "สุราษฎร์ธานี",
+   "lat": 9.56148,
+   "lng": 100.004282,
+   "geo_precision": "exact",
+   "images": [
+    "https://pfsapp.kasikornbank.com/pfs-frontend-api/property-images/051101527/IMAGE-PC-01-639089330226255803.jpg",
+    "https://pfsapp.kasikornbank.com/pfs-frontend-api/property-images/051101527/IMAGE-PC-02-639089330233915202.jpg",
+    "https://pfsapp.kasikornbank.com/pfs-frontend-api/property-images/051101527/IMAGE-PC-03-639089330234892539.jpg",
+    "https://pfsapp.kasikornbank.com/pfs-frontend-api/property-images/051101527/IMAGE-PC-04-639089330235889284.jpg"
+   ],
+   "sale_method": "sale",
+   "auction_date": null,
+   "details": {
+    "status": "พร้อมขาย",
+    "usable_m2": 49.88,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "zoning": "rural",
+    "zoning_draft": "residential_low",
+    "dist_coast_m": 915,
+    "dist_main_road_m": 496,
+    "availability": "available",
+    "zoning_draft_alt": "open_space"
+   },
+   "raw": {
+    "AssetInfoTH": null,
+    "AddressNoTH": null,
+    "BuildingTH": null,
+    "FloorTH": null,
+    "VillageTH": "อเวนต้า",
+    "SoiTH": null,
+    "RoadTH": null,
+    "TambonName": "แม่น้ำ",
+    "AmphurName": "เกาะสมุย",
+    "ProvinceName": "สุราษฎร์ธานี",
+    "PropertyTypeName": "05 คอนโดมิเนียม",
+    "Bedroom": 1,
+    "Bathroom": 1,
+    "SellPrice": 2374288.0,
+    "PromotionPrice": null,
+    "AdjustPrice": null,
+    "PromotionName": null,
+    "PromotionRemark": null,
+    "PropertyIDFormat": "05-11-01527",
+    "PropertyID": "051101527",
+    "Rai": 0,
+    "Ngan": 0,
+    "SquareArea": 0.0,
+    "Area": "0-0-0.00",
+    "AreaValue": null,
+    "UseableArea": 49.88,
+    "BuildingAge": 0,
+    "GAScore": null,
+    "IsNew": false,
+    "IsHot": false,
+    "PMMaintenanceStatus": "พร้อมขาย",
+    "SourceCode": "11",
+    "SourceImageLogo": "npa-partner_logo-jk.jpg",
+    "SourceSaleType": "Partner",
+    "Latitude": "9.56148",
+    "Longtitude": "100.004282",
+    "AIFlag": false,
+    "IsReserve": false,
+    "IsSoldOut": false
+   },
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    {
+     "date": "2026-12-25",
+     "price_thb": 2374288.0
+    }
+   ],
+   "id": "kbank:051101527",
+   "price_per_sqwa": null
+  },
+  {
+   "source": "kbank",
    "source_id": "058802964",
    "url": "https://www.kasikornbank.com/th/propertyforsale/detail/058802964.html",
    "title": "คอนโดมิเนียม บ่อผุด (05-88-02964)",
@@ -8616,7 +8784,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4294,
+    "productCountView": 4296,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8748,7 +8916,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4127,
+    "productCountView": 4129,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8878,7 +9046,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3077,
+    "productCountView": 3079,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -20228,9 +20396,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/39035j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2027-01-14",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "ขายได้",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "prices": [
      "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์ 1,680,000 บาท",
@@ -20240,19 +20408,19 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 150000 บาท · โจทก์ ธนาคารอาคารสงเคราะห์",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 ขายได้",
+     "นัดที่ 2 2027-01-14 ขายได้",
+     "นัดที่ 3 2027-02-04 ขายได้",
+     "นัดที่ 4 2027-02-25 ขายได้",
+     "นัดที่ 5 2027-03-18 ขายได้",
+     "นัดที่ 6 2027-04-08 ขายได้"
     ],
     "gov_price_per_sqwa": "8,000",
     "zoning": "rural",
     "zoning_draft": "residential_low",
     "dist_coast_m": 1204,
     "dist_main_road_m": 1123,
-    "availability": "available",
+    "availability": "sold",
     "zoning_draft_alt": "open_space"
    },
    "raw": {
@@ -20311,12 +20479,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "1",
+    "issale2": "1",
+    "issale3": "1",
+    "issale4": "1",
+    "issale5": "1",
+    "issale6": "1",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "ปลอดการจำนอง",
@@ -22630,7 +22798,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "prices": [
      "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์ 161,000 บาท",
@@ -22640,7 +22808,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ไม่มีภาระจำนอง · มัดจำ 10000 บาท · โจทก์ ธนาคารกรุงไทย  จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -22710,7 +22878,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -22764,9 +22932,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/51289j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2027-01-14",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "ขายได้",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 509,000 บาท"
@@ -22775,19 +22943,19 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 50000 บาท · โจทก์ บริษัท โลตัสส์ มันนี่ เซอร์วิสเซส จำกัด",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 ขายได้",
+     "นัดที่ 2 2027-01-14 ขายได้",
+     "นัดที่ 3 2027-02-04 ขายได้",
+     "นัดที่ 4 2027-02-25 ขายได้",
+     "นัดที่ 5 2027-03-18 ขายได้",
+     "นัดที่ 6 2027-04-08 ขายได้"
     ],
     "gov_price_per_sqwa": "500",
     "zoning": "residential_low",
     "zoning_draft": "residential_low",
     "dist_coast_m": 1324,
     "dist_main_road_m": 891,
-    "availability": "available"
+    "availability": "sold"
    },
    "raw": {
     "str_bid_num": "14 - 1",
@@ -22845,12 +23013,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "1",
+    "issale2": "1",
+    "issale3": "1",
+    "issale4": "1",
+    "issale5": "1",
+    "issale6": "1",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "ปลอดการจำนอง",
@@ -22899,9 +23067,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/4978j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2027-01-14",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "ขายได้",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 9,712,560 บาท"
@@ -22910,14 +23078,14 @@
     "occupancy": "ผู้ถือสิทธิครอบครอง",
     "note": "ปลอดการจำนอง · มัดจำ 500000 บาท · โจทก์ ธนาคารพัฒนาวิสาหกิจขนาดกลางและขนาดย่อมแห่งประเทศไทย",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 ขายได้",
+     "นัดที่ 2 2027-01-14 ขายได้",
+     "นัดที่ 3 2027-02-04 ขายได้",
+     "นัดที่ 4 2027-02-25 ขายได้",
+     "นัดที่ 5 2027-03-18 ขายได้",
+     "นัดที่ 6 2027-04-08 ขายได้"
     ],
-    "availability": "available"
+    "availability": "sold"
    },
    "raw": {
     "str_bid_num": "3 - 1",
@@ -22975,12 +23143,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "น.ส. 3 ก. เลขที่",
     "landdesc": "",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "1",
+    "issale2": "1",
+    "issale3": "1",
+    "issale4": "1",
+    "issale5": "1",
+    "issale6": "1",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "ปลอดการจำนอง",
@@ -23159,7 +23327,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "lot_deeds": "13 แปลง: โฉนด 47847, 47848, 47849, 47850, 47851, 47852, 47853, 47854, 48422, 48423, 47846, 48424, 2524",
     "prices": [
@@ -23171,7 +23339,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 10000000 บาท · โจทก์ ธนาคารกรุงไทย จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -23241,7 +23409,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -23297,7 +23465,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "prices": [
      "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์ 29,780,000 บาท",
@@ -23308,7 +23476,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 2500000 บาท · โจทก์ ธนาคารอิสลามแห่งประเทศไทย",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -23378,7 +23546,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -23434,7 +23602,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "lot_deeds": "7 แปลง: โฉนด 11605, 14338, 14339, 20072, 21680, 23700, 1526",
     "prices": [
@@ -23445,7 +23613,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 5000000 บาท · โจทก์ ธนาคารซีไอเอ็มบี ไทย จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -23515,7 +23683,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -23695,7 +23863,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาที่กำหนดโดยคณะกรรมการกำหนดราคาทรัพย์",
     "lot_deeds": "2 แปลง: โฉนด 17576, 17588",
     "prices": [
@@ -23707,7 +23875,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 1000000 บาท · โจทก์ บริษัท ธนาคารกสิกรไทย จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -23777,7 +23945,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -23833,7 +24001,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 676,000 บาท"
@@ -23842,7 +24010,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ไม่มีภาระจำนอง · มัดจำ 50000 บาท · โจทก์ บริษัทบริหารสินทรัพย์เจ จำกัด",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -23912,7 +24080,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -23968,7 +24136,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 1,224,000 บาท"
@@ -23977,7 +24145,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ไม่มีภาระจำนอง · มัดจำ 150000 บาท · โจทก์ บริษัท ซิตี้ลิสซิ่ง จำกัด",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -24048,7 +24216,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -24375,7 +24543,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 3,851,800 บาท"
@@ -24384,7 +24552,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 250000 บาท · โจทก์ บริษัท บริหารสินทรัพย์ เจเค จำกัด",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -24454,7 +24622,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -25459,7 +25627,7 @@
    "sale_method": "auction",
    "auction_date": "2027-01-14",
    "details": {
-    "status": "รอขาย",
+    "status": "งดขายไม่มีผู้สู้ราคา",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 767,830 บาท"
@@ -25468,7 +25636,7 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ไม่มีภาระจำนอง · มัดจำ 50000 บาท · โจทก์ บริษัท  อยุธยา แคปปิตอล เซอร์วิสเซส  จำกัด",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
+     "นัดที่ 1 2026-12-24 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2027-01-14 รอขาย",
      "นัดที่ 3 2027-02-04 รอขาย",
      "นัดที่ 4 2027-02-25 รอขาย",
@@ -25538,7 +25706,7 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "ตามสำเนาโฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
+    "issale1": "3",
     "issale2": "0",
     "issale3": "0",
     "issale4": "0",
@@ -25863,9 +26031,9 @@
     "https://asset.led.go.th/PPKPicture/2569/09-2569/30/32016j.jpg"
    ],
    "sale_method": "auction",
-   "auction_date": "2027-01-14",
+   "auction_date": null,
    "details": {
-    "status": "รอขาย",
+    "status": "ขายได้",
     "price_basis": "ราคาประเมินของเจ้าพนักงานบังคับคดี",
     "prices": [
      "ราคาประเมินของเจ้าพนักงานบังคับคดี 943,380 บาท"
@@ -25874,19 +26042,19 @@
     "occupancy": "ผู้ถือกรรมสิทธิ์",
     "note": "ปลอดการจำนอง · มัดจำ 50000 บาท · โจทก์ บริษัท อิออน ธนสินทรัพย์ (ไทยแลนด์) จำกัด (มหาชน)",
     "highlights": [
-     "นัดที่ 1 2026-12-24 รอขาย",
-     "นัดที่ 2 2027-01-14 รอขาย",
-     "นัดที่ 3 2027-02-04 รอขาย",
-     "นัดที่ 4 2027-02-25 รอขาย",
-     "นัดที่ 5 2027-03-18 รอขาย",
-     "นัดที่ 6 2027-04-08 รอขาย"
+     "นัดที่ 1 2026-12-24 ขายได้",
+     "นัดที่ 2 2027-01-14 ขายได้",
+     "นัดที่ 3 2027-02-04 ขายได้",
+     "นัดที่ 4 2027-02-25 ขายได้",
+     "นัดที่ 5 2027-03-18 ขายได้",
+     "นัดที่ 6 2027-04-08 ขายได้"
     ],
     "gov_price_per_sqwa": "8,000",
     "zoning": "residential_low",
     "zoning_draft": "commercial",
     "dist_coast_m": 1114,
     "dist_main_road_m": 60,
-    "availability": "available",
+    "availability": "sold",
     "zoning_alt": "education",
     "zoning_draft_alt": "residential_low"
    },
@@ -25946,12 +26114,12 @@
     "deedcity": "สุราษฎร์ธานี",
     "landtype": "โฉนดเลขที่",
     "landdesc": "ตามโฉนด",
-    "issale1": "0",
-    "issale2": "0",
-    "issale3": "0",
-    "issale4": "0",
-    "issale5": "0",
-    "issale6": "0",
+    "issale1": "1",
+    "issale2": "1",
+    "issale3": "1",
+    "issale4": "1",
+    "issale5": "1",
+    "issale6": "1",
     "issale7": "0",
     "issale8": "0",
     "saletypename": "ปลอดการจำนอง",
@@ -68587,7 +68755,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -68640,7 +68808,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -68680,9 +68848,9 @@
     "availability": "available",
     "zoning": "rural",
     "zoning_draft": "residential_low",
+    "zoning_draft_alt": "open_space",
     "dist_coast_m": 528,
-    "dist_main_road_m": 64,
-    "zoning_draft_alt": "open_space"
+    "dist_main_road_m": 64
    },
    "raw": {
     "ptype": "Townhome",
@@ -68693,7 +68861,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -68731,9 +68899,9 @@
     "availability": "available",
     "zoning": "rural",
     "zoning_draft": "residential_low",
+    "zoning_draft_alt": "open_space",
     "dist_coast_m": 573,
-    "dist_main_road_m": 150,
-    "zoning_draft_alt": "open_space"
+    "dist_main_road_m": 150
    },
    "raw": {
     "ptype": "Townhome",
@@ -68744,7 +68912,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -69185,7 +69353,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -71691,7 +71859,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -72962,7 +73130,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -73013,7 +73181,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -73381,7 +73549,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -73642,7 +73810,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -75017,7 +75185,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -75063,7 +75231,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -75110,7 +75278,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -75557,7 +75725,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -78415,7 +78583,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -78464,7 +78632,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -78671,7 +78839,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -78718,7 +78886,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -80032,7 +80200,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -80082,7 +80250,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -83086,7 +83254,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -83138,7 +83306,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -83337,7 +83505,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -84460,7 +84628,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -84568,7 +84736,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85047,7 +85215,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85098,7 +85266,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85823,7 +85991,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85876,7 +86044,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85931,7 +86099,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -85978,7 +86146,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -86377,7 +86545,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -86424,7 +86592,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -86823,7 +86991,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -86870,7 +87038,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -86925,7 +87093,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -87071,7 +87239,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -87123,7 +87291,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -87585,7 +87753,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -87964,7 +88132,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88016,7 +88184,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88122,7 +88290,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88174,7 +88342,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88388,7 +88556,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88498,7 +88666,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88548,7 +88716,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88705,7 +88873,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88813,7 +88981,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88923,7 +89091,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -88975,7 +89143,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -89859,7 +90027,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90174,7 +90342,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90279,7 +90447,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90334,7 +90502,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90546,7 +90714,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90752,7 +90920,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90807,7 +90975,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -90968,7 +91136,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91121,7 +91289,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91176,7 +91344,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91334,7 +91502,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91436,7 +91604,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91541,7 +91709,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91598,7 +91766,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91650,7 +91818,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91755,7 +91923,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91812,7 +91980,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91864,7 +92032,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -91967,7 +92135,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92071,7 +92239,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92128,7 +92296,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92180,7 +92348,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92283,7 +92451,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92388,7 +92556,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92445,7 +92613,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92500,7 +92668,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92605,7 +92773,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92662,7 +92830,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92710,7 +92878,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92764,7 +92932,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92815,7 +92983,7 @@
     "description": ""
    },
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -92863,7 +93031,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -92910,7 +93078,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93016,7 +93184,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93069,7 +93237,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93119,7 +93287,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93176,7 +93344,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93224,7 +93392,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93282,7 +93450,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93334,7 +93502,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93391,7 +93559,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93440,7 +93608,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93498,7 +93666,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93548,7 +93716,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93604,7 +93772,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93653,7 +93821,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93710,7 +93878,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93758,7 +93926,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93815,7 +93983,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93867,7 +94035,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93919,7 +94087,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -93970,7 +94138,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94019,7 +94187,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94070,7 +94238,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94118,7 +94286,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94175,7 +94343,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94226,7 +94394,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94388,7 +94556,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94435,7 +94603,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94592,7 +94760,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94699,7 +94867,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94746,7 +94914,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -94953,7 +95121,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95008,7 +95176,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95061,7 +95229,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95099,9 +95267,9 @@
     "availability": "available",
     "zoning": "residential_low",
     "zoning_draft": "open_space",
+    "zoning_draft_alt": "residential_low",
     "dist_coast_m": 1498,
-    "dist_main_road_m": 1036,
-    "zoning_draft_alt": "residential_low"
+    "dist_main_road_m": 1036
    },
    "raw": {
     "ptype": "Land",
@@ -95112,7 +95280,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95160,7 +95328,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95211,7 +95379,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95269,7 +95437,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95324,7 +95492,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95378,7 +95546,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95429,7 +95597,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95482,7 +95650,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95538,7 +95706,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95646,7 +95814,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95703,7 +95871,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95755,7 +95923,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95803,7 +95971,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -95859,7 +96027,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96108,7 +96276,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96167,7 +96335,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96225,7 +96393,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96283,7 +96451,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96436,7 +96604,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96495,7 +96663,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96563,7 +96731,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96621,7 +96789,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96673,7 +96841,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96730,7 +96898,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96779,7 +96947,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96836,7 +97004,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96884,7 +97052,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96940,7 +97108,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -96991,7 +97159,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97042,7 +97210,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97099,7 +97267,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97158,7 +97326,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97206,7 +97374,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97260,7 +97428,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97354,9 +97522,9 @@
     "availability": "available",
     "zoning": "residential_low",
     "zoning_draft": "open_space",
+    "zoning_draft_alt": "residential_low",
     "dist_coast_m": 1498,
     "dist_main_road_m": 1036,
-    "zoning_draft_alt": "residential_low",
     "duplicate_of": "thaihometown:4910493"
    },
    "raw": {
@@ -97368,7 +97536,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97581,7 +97749,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97632,7 +97800,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97688,7 +97856,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97793,7 +97961,7 @@
     "description": ""
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -97901,7 +98069,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -97951,7 +98119,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98052,7 +98220,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98100,7 +98268,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98156,7 +98324,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98209,7 +98377,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98374,7 +98542,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98431,7 +98599,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98630,7 +98798,7 @@
     "description": ""
    },
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-12",
@@ -98681,7 +98849,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98734,7 +98902,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98807,7 +98975,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98853,7 +99021,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -98905,7 +99073,7 @@
     "description": ""
    },
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-01",
@@ -99144,7 +99312,7 @@
     "description": ""
    },
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-07",
@@ -99262,7 +99430,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -99563,7 +99731,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -99972,7 +100140,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100067,7 +100235,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100271,7 +100439,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100376,7 +100544,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100433,7 +100601,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100603,7 +100771,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100746,7 +100914,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100796,7 +100964,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100842,7 +101010,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100889,7 +101057,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100936,7 +101104,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -100983,7 +101151,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -101088,7 +101256,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -101146,7 +101314,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -101198,7 +101366,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -101298,7 +101466,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102039,7 +102207,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102083,7 +102251,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102349,7 +102517,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102506,7 +102674,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102564,7 +102732,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102615,7 +102783,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102668,7 +102836,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102720,7 +102888,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102772,7 +102940,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102827,7 +102995,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -102939,7 +103107,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -103100,7 +103268,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -103156,7 +103324,7 @@
     "description": ""
    },
    "first_seen": "2026-10-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-10-14",
@@ -103213,7 +103381,7 @@
     "description": ""
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -103269,7 +103437,7 @@
     "description": ""
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -103325,7 +103493,7 @@
     "description": ""
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -103432,7 +103600,7 @@
     "description": ""
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -103537,7 +103705,7 @@
     "description": ""
    },
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-03",
@@ -103693,7 +103861,7 @@
     "description": ""
    },
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-20",
@@ -103749,7 +103917,7 @@
     "description": ""
    },
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-11-29",
@@ -103856,7 +104024,7 @@
     "description": ""
    },
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-08",
@@ -103910,7 +104078,7 @@
     "description": ""
    },
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     {
      "date": "2026-12-22",
