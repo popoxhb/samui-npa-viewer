@@ -8,17 +8,17 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 9.4,
+    "seconds": 6.4,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x109e01590>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10bf91590>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
-    "fetched": 2,
-    "samui": 2,
+    "fetched": 1,
+    "samui": 1,
     "seconds": 2.7,
     "verified": true
    },
@@ -26,7 +26,7 @@
     "status": "ok",
     "fetched": 29,
     "samui": 29,
-    "seconds": 15.1,
+    "seconds": 9.2,
     "verified": true
    },
    "pamco": {
@@ -40,21 +40,21 @@
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 17.7,
+    "seconds": 21.1,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.8,
+    "seconds": 2.7,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.4,
+    "seconds": 1.4,
     "verified": true
    },
    "ktb": {
@@ -72,49 +72,49 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 41.4,
+    "seconds": 38.9,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.1,
+    "seconds": 9.8,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 123,
     "samui": 123,
-    "seconds": 10.9,
+    "seconds": 11.2,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 15.1,
+    "seconds": 14.6,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 15.1,
+    "seconds": 14.5,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.9,
+    "seconds": 1.7,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.6,
+    "seconds": 2.4,
     "verified": true
    },
    "meezub": {
@@ -128,21 +128,21 @@
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 1.9,
+    "seconds": 1.7,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 471,
     "samui": 444,
-    "seconds": 742.5,
+    "seconds": 652.6,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 852,
     "samui": 833,
-    "seconds": 1097.6,
+    "seconds": 1103.0,
     "verified": true
    }
   },
@@ -4589,7 +4589,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261226018455329553"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261227658115187710"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4862,7 +4862,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261226054961964066"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261227689987013903"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4930,7 +4930,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261226020928353106"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261227664646244423"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6418,7 +6418,7 @@
     "AreaValue": 366.0,
     "UseableArea": 566.0,
     "BuildingAge": 14,
-    "GAScore": 52,
+    "GAScore": 56,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6517,7 +6517,7 @@
     "AreaValue": 419.0,
     "UseableArea": 406.5,
     "BuildingAge": 14,
-    "GAScore": 69,
+    "GAScore": 83,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6704,7 +6704,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 293,
+    "GAScore": 289,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6801,7 +6801,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 108,
+    "GAScore": 100,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6898,7 +6898,7 @@
     "AreaValue": 31.5,
     "UseableArea": 70.0,
     "BuildingAge": 17,
-    "GAScore": 66,
+    "GAScore": 64,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -8784,7 +8784,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4306,
+    "productCountView": 4308,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8916,7 +8916,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4141,
+    "productCountView": 4142,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -9046,7 +9046,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3093,
+    "productCountView": 3095,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -105283,7 +105283,7 @@
     "zone": "ขายที่ดิน",
     "price_card": "฿ 18,000,000 บาท",
     "tags": "วิวทะเล, โอนกรรมสิทธิ์, ยกแปลง, ติดถนน, ติดถนนสาธารณะ, ติดทางถนนสาธารณะ, ทะเล",
-    "posted": "2026-12-23",
+    "posted": "2026-12-27",
     "description": ""
    },
    "first_seen": "2026-12-08",
