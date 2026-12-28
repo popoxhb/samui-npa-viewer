@@ -8,12 +8,12 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 6.4,
+    "seconds": 10.1,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10ca61590>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x108cdd590>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
@@ -26,42 +26,42 @@
     "status": "ok",
     "fetched": 29,
     "samui": 29,
-    "seconds": 14.4,
+    "seconds": 8.1,
     "verified": true
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.0,
+    "seconds": 2.1,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 20.6,
+    "seconds": 17.2,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.5,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.4,
+    "seconds": 1.4,
     "verified": true
    },
    "ktb": {
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 5.1,
+    "seconds": 4.5,
     "verified": true
    },
    "smebank": {
@@ -72,21 +72,21 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 40.5,
+    "seconds": 39.7,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.2,
+    "seconds": 9.9,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 123,
     "samui": 123,
-    "seconds": 10.8,
+    "seconds": 11.1,
     "verified": true
    },
    "ghb": {
@@ -100,49 +100,49 @@
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 14.7,
+    "seconds": 14.5,
     "verified": true
    },
    "lhbank": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.8,
+    "seconds": 2.0,
     "verified": true
    },
    "cimb": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.6,
+    "seconds": 1.2,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.3,
+    "seconds": 2.2,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.2,
+    "seconds": 1.8,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 466,
     "samui": 439,
-    "seconds": 643.0,
+    "seconds": 732.0,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 851,
     "samui": 832,
-    "seconds": 1106.6,
+    "seconds": 1093.4,
     "verified": true
    }
   },
@@ -4589,7 +4589,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261227658115187710"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261228311428622208"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4862,7 +4862,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261227689987013903"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261228343394019790"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4930,7 +4930,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261227664646244423"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261228317760176458"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -6418,7 +6418,7 @@
     "AreaValue": 366.0,
     "UseableArea": 566.0,
     "BuildingAge": 14,
-    "GAScore": 56,
+    "GAScore": 57,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6517,7 +6517,7 @@
     "AreaValue": 419.0,
     "UseableArea": 406.5,
     "BuildingAge": 14,
-    "GAScore": 83,
+    "GAScore": 82,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -6704,7 +6704,7 @@
     "AreaValue": 194.1,
     "UseableArea": 756.57,
     "BuildingAge": 11,
-    "GAScore": 289,
+    "GAScore": 288,
     "IsNew": false,
     "IsHot": true,
     "PMMaintenanceStatus": "พร้อมขาย",
@@ -6801,7 +6801,7 @@
     "AreaValue": 35.0,
     "UseableArea": 116.0,
     "BuildingAge": 13,
-    "GAScore": 100,
+    "GAScore": 101,
     "IsNew": false,
     "IsHot": false,
     "PMMaintenanceStatus": "มีผู้บุกรุก",
@@ -8784,7 +8784,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4308,
+    "productCountView": 4309,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8916,7 +8916,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4143,
+    "productCountView": 4144,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -9046,7 +9046,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3095,
+    "productCountView": 3096,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
