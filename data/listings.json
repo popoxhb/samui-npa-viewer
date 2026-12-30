@@ -8,12 +8,12 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 10.6,
+    "seconds": 6.8,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10bfc8f50>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x107c38f50>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
@@ -30,28 +30,28 @@
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.0,
+    "seconds": 1.8,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 21.4,
+    "seconds": 21.8,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.3,
+    "seconds": 2.5,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 1.4,
+    "seconds": 1.5,
     "verified": true
    },
    "ktb": {
@@ -69,35 +69,35 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.4,
+    "seconds": 40.0,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 9.9,
+    "seconds": 10.1,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 123,
     "samui": 123,
-    "seconds": 11.0,
+    "seconds": 10.9,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 13.9,
+    "seconds": 13.8,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 14.2,
+    "seconds": 14.5,
     "verified": true
    },
    "lhbank": {
@@ -111,35 +111,32 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.5,
+    "seconds": 1.6,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.5,
+    "seconds": 2.3,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 3.1,
+    "seconds": 1.6,
     "verified": true
    },
    "teedin108": {
-    "status": "ok",
-    "fetched": 466,
-    "samui": 439,
-    "seconds": 645.8,
-    "verified": true
+    "status": "error",
+    "reason": "RuntimeError: request failed after 3 attempts: POST https://www.teedin108.com/post/loadmore/: HTTPSConnectionPool(host='www.teedin108.com', port=443): Read timed out. (read timeout=30.0)"
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 851,
     "samui": 832,
-    "seconds": 1153.6,
+    "seconds": 1100.1,
     "verified": true
    }
   },
@@ -4586,7 +4583,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261229948991097063"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261230590212234220"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4859,7 +4856,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261229979448178865"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261230621229120050"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4927,7 +4924,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261229955973342599"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261230596890548254"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -8781,7 +8778,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4310,
+    "productCountView": 4311,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -8913,7 +8910,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 4145,
+    "productCountView": 4146,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
@@ -9043,7 +9040,7 @@
     "percentYearFlag": "UP",
     "percentMinMax": 0.0,
     "percentMinMaxFlag": null,
-    "productCountView": 3098,
+    "productCountView": 3099,
     "assetCount": 0,
     "linkVdo": null,
     "openBiddingPrice": null,
