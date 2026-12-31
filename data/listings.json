@@ -8,12 +8,12 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 6.5,
+    "seconds": 10.1,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x108244f50>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10a5a0cd0>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
@@ -24,34 +24,34 @@
    },
    "kbank": {
     "status": "error",
-    "reason": "TimeoutError: Page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://www.kasikornbank.com/th/propertyforsale/search/?province=84&district=8404\", waiting until \"domcontentloaded\"\n"
+    "reason": "JSONDecodeError: Expecting value: line 3 column 1 (char 4)"
    },
    "pamco": {
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 1.9,
+    "seconds": 1.8,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 21.6,
+    "seconds": 14.9,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.7,
+    "seconds": 2.8,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 2.6,
+    "seconds": 2.5,
     "verified": true
    },
    "ktb": {
@@ -66,35 +66,35 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 39.0,
+    "seconds": 38.7,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 9.0,
+    "seconds": 8.8,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 123,
     "samui": 123,
-    "seconds": 10.8,
+    "seconds": 12.4,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 13.6,
+    "seconds": 13.7,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 13.7,
+    "seconds": 15.0,
     "verified": true
    },
    "lhbank": {
@@ -108,35 +108,35 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.5,
+    "seconds": 1.3,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.2,
+    "seconds": 2.3,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 1.8,
+    "seconds": 2.5,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 456,
     "samui": 429,
-    "seconds": 649.8,
+    "seconds": 707.0,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 851,
     "samui": 832,
-    "seconds": 1095.8,
+    "seconds": 1097.2,
     "verified": true
    }
   },
@@ -4586,7 +4586,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261230590212234220"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261231220151862096"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4859,7 +4859,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261230621229120050"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261231250965995848"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4927,7 +4927,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261230596890548254"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/261231222741796335"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -13799,7 +13799,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -13870,7 +13870,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -17328,7 +17328,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -17398,7 +17398,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -17463,7 +17463,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -17533,7 +17533,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -17736,7 +17736,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -17807,7 +17807,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -17872,7 +17872,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -17942,7 +17942,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -19455,7 +19455,7 @@
      "นัดที่ 1 2026-10-29 งดขาย",
      "นัดที่ 2 2026-11-19 งดขาย",
      "นัดที่ 3 2026-12-09 รอขาย",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขาย",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -19525,7 +19525,7 @@
     "issale1": "10",
     "issale2": "10",
     "issale3": "0",
-    "issale4": "0",
+    "issale4": "10",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
@@ -19864,7 +19864,7 @@
      "นัดที่ 1 2026-10-29 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 2 2026-11-19 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 3 2026-12-09 งดขายไม่มีผู้สู้ราคา",
-     "นัดที่ 4 2026-12-30 รอขาย",
+     "นัดที่ 4 2026-12-30 งดขายไม่มีผู้สู้ราคา",
      "นัดที่ 5 2027-01-21 รอขาย",
      "นัดที่ 6 2027-02-11 รอขาย"
     ],
@@ -19934,7 +19934,7 @@
     "issale1": "3",
     "issale2": "3",
     "issale3": "3",
-    "issale4": "0",
+    "issale4": "3",
     "issale5": "0",
     "issale6": "0",
     "issale7": "0",
