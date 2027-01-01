@@ -8,12 +8,12 @@
     "status": "ok",
     "fetched": 3,
     "samui": 3,
-    "seconds": 13.0,
+    "seconds": 6.6,
     "verified": true
    },
    "gsb": {
     "status": "error",
-    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x108410cd0>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
+    "reason": "RuntimeError: request failed after 3 attempts: GET https://npa-assets.gsb.or.th/asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50: HTTPSConnectionPool(host='npa-assets.gsb.or.th', port=443): Max retries exceeded with url: /asset/npa/all?province_code=84&district_code=8404&page=1&page_size=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='npa-assets.gsb.or.th', port=443) at 0x10bf98cd0>, 'Connection to npa-assets.gsb.or.th timed out. (connect timeout=30.0)'))"
    },
    "dcash": {
     "status": "ok",
@@ -30,28 +30,28 @@
     "status": "ok",
     "fetched": 4,
     "samui": 4,
-    "seconds": 2.0,
+    "seconds": 2.2,
     "verified": true
    },
    "fin4luck": {
     "status": "ok",
     "fetched": 2,
     "samui": 2,
-    "seconds": 20.9,
+    "seconds": 21.2,
     "verified": true
    },
    "smartfinn": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.7,
+    "seconds": 2.9,
     "verified": true
    },
    "bbl": {
     "status": "ok",
     "fetched": 9,
     "samui": 9,
-    "seconds": 1.4,
+    "seconds": 2.5,
     "verified": true
    },
    "ktb": {
@@ -66,35 +66,35 @@
     "status": "ok",
     "fetched": 17,
     "samui": 17,
-    "seconds": 38.4,
+    "seconds": 38.7,
     "verified": true
    },
    "scb": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 10.4,
+    "seconds": 8.9,
     "verified": true
    },
    "led": {
     "status": "ok",
     "fetched": 123,
     "samui": 123,
-    "seconds": 10.8,
+    "seconds": 11.3,
     "verified": true
    },
    "ghb": {
     "status": "ok",
     "fetched": 5,
     "samui": 5,
-    "seconds": 13.7,
+    "seconds": 14.2,
     "verified": true
    },
    "sam": {
     "status": "ok",
     "fetched": 6,
     "samui": 6,
-    "seconds": 14.4,
+    "seconds": 15.0,
     "verified": true
    },
    "lhbank": {
@@ -108,35 +108,35 @@
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 1.7,
+    "seconds": 1.3,
     "verified": true
    },
    "meezub": {
     "status": "ok",
     "fetched": 0,
     "samui": 0,
-    "seconds": 2.4,
+    "seconds": 2.5,
     "verified": true
    },
    "baania": {
     "status": "ok",
     "fetched": 39,
     "samui": 39,
-    "seconds": 2.2,
+    "seconds": 1.7,
     "verified": true
    },
    "teedin108": {
     "status": "ok",
     "fetched": 456,
     "samui": 429,
-    "seconds": 637.2,
+    "seconds": 695.3,
     "verified": true
    },
    "thaihometown": {
     "status": "ok",
     "fetched": 851,
     "samui": 832,
-    "seconds": 1098.1,
+    "seconds": 1097.3,
     "verified": true
    }
   },
@@ -3190,7 +3190,7 @@
     "status": "ทรัพย์พร้อมขาย",
     "grade": "B",
     "list_price": 7150000.0,
-    "promo_until": "2026-12-31",
+    "promo_until": "2027-12-31",
     "zoning": "residential_medium",
     "zoning_draft": "commercial",
     "dist_coast_m": 226,
@@ -3214,7 +3214,7 @@
     "price": 5500000,
     "originalPrice": 7150000,
     "priceType": "special",
-    "validToDate": "2026-12-31",
+    "validToDate": "2027-12-31",
     "imageUrl": "https://bam-bo-fs-prd.bam.co.th/bam/43b6698d-62505-0.jpg",
     "propertySource": "NPA",
     "href": "/npa/property/62505",
@@ -4586,7 +4586,7 @@
    "lng": 99.9386,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261231220151862096"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/270101873672155455"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4859,7 +4859,7 @@
    "lng": 99.944,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261231250965995848"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/270101901324812463"
    ],
    "sale_method": "sale",
    "auction_date": null,
@@ -4927,7 +4927,7 @@
    "lng": 100.007,
    "geo_precision": "exact",
    "images": [
-    "https://www.ghbhomecenter.com/v3/property/api/Media/261231222741796335"
+    "https://www.ghbhomecenter.com/v3/property/api/Media/270101877678154614"
    ],
    "sale_method": "sale",
    "auction_date": null,
